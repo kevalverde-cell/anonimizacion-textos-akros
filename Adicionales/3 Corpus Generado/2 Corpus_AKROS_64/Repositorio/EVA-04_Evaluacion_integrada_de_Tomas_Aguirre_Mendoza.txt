@@ -1,0 +1,60 @@
+EVALUACIÓN INTEGRADA DE TOMÁS AGUIRRE MENDOZA
+=============================================
+Código: EVA-04
+Fecha: 11 de agosto de 2026
+Evaluado: Tomás Aguirre Mendoza
+Fecha y hora: 11 de agosto de 2026, 10:30
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización); Esteban Andrade Solís (infraestructura)
+Vacantes consideradas: VAC-01, VAC-02, VAC-03 y VAC-04
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 78/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 66/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 70/100
+Infraestructura | redes, inventario y configuración de infraestructura | Esteban Andrade Solís | 92/100
+
+
+EVALUACIÓN INTEGRADA DE TOMÁS AGUIRRE MENDOZA
+
+ENTREVISTA
+  - Se procede a la entrevista con Tomás Aguirre Mendoza, pasante de soporte en TI, para evaluar su perfil y habilidades.
+  - Durante la entrevista, se discuten sus conocimientos y experiencias relacionadas con redes y configuración de infraestructura.
+  - También se abordan sus objetivos profesionales y cómo se alinea con las necesidades del equipo.
+
+EVIDENCIAS DE LAS PRUEBAS
+Ámbito | Puntaje
+Soporte | 78/100
+Gestión documental | 66/100
+Automatización | 70/100
+Infraestructura | 92/100
+
+  - Se presentan los resultados de las pruebas realizadas por Tomás Aguirre Mendoza en cada área: soporte, gestión documental, automatización y infraestructura.
+  - Los puntajes reflejan su desempeño en cada una de estas áreas.
+
+OBSERVACIONES
+Se quedan pendientes la evaluación del perfiles de pasantes de soporte y gestión documental.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (infraestructura) (firma simulada)
+
+  ______________________________
+  Tomás Aguirre Mendoza
+  Pasante de infraestructura de TI - Evaluado (firma simulada)
+

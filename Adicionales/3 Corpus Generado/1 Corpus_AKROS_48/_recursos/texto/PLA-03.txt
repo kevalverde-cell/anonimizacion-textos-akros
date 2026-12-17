@@ -1,0 +1,17 @@
+### 2.1 Objetivo
+
+El objetivo del Plan de mantenimiento del equipo EQ-028 es garantizar la continuidad de trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento del equipo, minimizando cualquier interrupción en sus tareas.
+
+### 2.2 Recursos
+
+| Persona | Descripción | Nivel de autorización |
+|---------|-------------|----------------------|
+| Sofía Delgado Núñez | Especialista de TI | Autorizada para realizar mantenimiento y diagnóstico |
+| Diego Romero Silva | Pasante de TI | Supervisado por Sofía Delgado Núñez, autorizado para realizar tareas auxiliares |
+| Fernando Acosta Véliz | Analista de Finanzas | Propietario del equipo EQ-028, responsable de su uso y mantenimiento |
+
+### 2.3 Observaciones
+
+* Se solicita el préstamo del equipo EQ-041 (ACT-02) para realizar el mantenimiento del EQ-028.
+* El equipo EQ-028 se entregará a Fernando Acosta Véliz una vez que se completen las pruebas de funcionamiento post-mantenimiento.
+* Se quedan pendientes la revisión y actualización del manual de atención de TI, así como la capacitación adicional para el pasante Diego Romero Silva.

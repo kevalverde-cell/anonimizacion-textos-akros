@@ -1,0 +1,42 @@
+SOLICITUD DE APERTURA DE PLAZAS DE PASANTÍA
+===========================================
+Código: SOL-01
+Fecha: 3 de agosto de 2026
+Solicitante: Valeria Paredes León, Jefa de TH
+Destinatario: Daniela Cedeño Vargas, Gerente de TH
+Objeto: Apertura de tres plazas de pasantía
+Aprobación: Aprobada el 4 de agosto de 2026 por Daniela Cedeño Vargas
+Estado: Aprobada
+
+
+PLAZAS SOLICITADAS
+Vacante | Cargo | Área | Supervisor
+VAC-01 | Pasante de soporte | TI | Esteban Andrade Solís
+VAC-02 | Pasante de gestión documental | TH | Camila Vera Ríos
+VAC-03 | Pasante de automatización | TI | Paula Benítez Mora
+
+
+SOLICITUD DE APERTURA DE PLAZAS DE PASANTÍA (SOLICITUD)
+Justificación
+El objetivo principal de esta solicitud es reforzar el soporte de TI, la gestión documental de TH y las automatizaciones de TI con apoyo de pasantes supervisados. La incorporación prevista de tres pasantes durante un período de media jornada permitirá a AKROS fortalecer sus capacidades en estos ámbitos críticos.
+La selección de pasantes se realizará entre el 3 y el 14 de agosto de 2026, con la incorporación prevista para el 17 de agosto de 2026, a las 09:00. Las pasantías serán supervisadas por personal capacitado en cada área para asegurar su eficacia.
+
+APROBACIÓN REGISTRADA
+Se solicita la aprobación de esta solicitud y se procede a su registro como parte del procedimiento MAN-01. La misma ha sido revisada y aprobada el 4 de agosto de 2026, con la siguiente justificación:
+Motivo | Descripción
+Número de plazas | 3 pasantes
+Duración de pasantía | Media jornada
+Áreas de apoyo | TI, TH y automatizaciones
+
+Firma:
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Solicita (firma simulada)
+
+  ______________________________
+  Daniela Cedeño Vargas
+  Gerente de TH - Aprueba (firma simulada)
+

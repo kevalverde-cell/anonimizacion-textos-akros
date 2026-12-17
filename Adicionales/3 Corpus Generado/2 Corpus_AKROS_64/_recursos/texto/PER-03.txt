@@ -1,0 +1,27 @@
+### Perfil del pasante de automatización (VAC-03)
+
+#### Objetivo del puesto
+
+El objetivo principal de este puesto es apoyar la implementación de automatizaciones en TI, garantizando la eficiencia y precisión en la gestión documental de TH y el soporte a las áreas de automatización.
+
+### Funciones
+
+- Apoyar la preparación de automatizaciones ficticias para pruebas y evaluaciones.
+- Escribir y probar scripts sencillos utilizando lenguajes de programación como Python u otro de acuerdo con las necesidades del puesto.
+- Documentar los flujos desarrollados, asegurando que estén claros y accesibles para todas las áreas involucradas.
+
+### Formación y conocimientos
+
+- Estudiante de Sistemas o afín, desde quinto semestre.
+- Conocimientos básicos en:
+  • Python u otro lenguaje de programación.
+  • Lógica de programación.
+  • Manejo de archivos y datos.
+
+### Horario
+
+- Pasantía de media jornada: 09:00 a 13:00, de lunes a viernes.
+
+### Supervisión
+
+- Supervisado por Paula Benítez Mora, Especialista en Automatización.

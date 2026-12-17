@@ -1,0 +1,36 @@
+CURRÍCULUM DE TOMÁS AGUIRRE MENDOZA
+===================================
+Nombre: Tomás Aguirre Mendoza
+Teléfono: 0990000004
+Correo: tomas.aguirre@correo-ficticio.example
+Actualizado: 7 de agosto de 2026
+
+
+PERFIL
+Estudiante universitario en curso de Redes con interés en la configuración de infraestructura y el manejo de sistemas.
+
+FORMACIÓN ACADÉMICA
+  - Sexto semestre, Instituto Universitario Ficticio de la Sierra
+[Dato no disponible], [Dato no disponible]
+
+EXPERIENCIA ACADÉMICA
+  - Prácticas de configuración de equipos de red en el laboratorio:
+  - Levantamiento del inventario de equipos del laboratorio.
+  - Documentación de topologías en proyectos de curso.
+  - Redes, inventario y configuración de infraestructura: prácticas de configuración de equipos de red en el laboratorio.
+
+EXPERIENCIA LABORAL
+No tiene experiencia laboral formal.
+
+CONOCIMIENTOS
+  - Redes y direccionamiento
+  - Configuración de equipos de infraestructura
+  - Inventorio de activos
+  - Windows
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Tomás Aguirre Mendoza
+  Pasante de infraestructura de TI - Postulante (firma simulada)
+

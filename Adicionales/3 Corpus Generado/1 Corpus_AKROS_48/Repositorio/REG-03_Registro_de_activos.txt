@@ -1,0 +1,29 @@
+REGISTRO DE ACTIVOS
+===================
+Código: REG-03
+Fecha: 6 de noviembre de 2026
+Elaborado por: Diego Romero Silva, Pasante de TI
+Corte: Al 6 de noviembre de 2026
+
+
+MOVIMIENTOS DE EQUIPOS
+Equipo | Usuario | Movimiento | Fecha | Responsable | Estado
+EQ-017 | Mariana López Cárdenas | Asignación (ACT-01) | 17 de agosto de 2026 | Diego Romero Silva | Completado
+EQ-018 | Luis Ponce Arias | Asignación (ACT-01) | 17 de agosto de 2026 | Diego Romero Silva | Completado
+EQ-019 | Natalia Freire Soto | Asignación (ACT-01) | 17 de agosto de 2026 | Diego Romero Silva | Completado
+EQ-041 | Fernando Acosta Véliz | Préstamo temporal (ACT-02) | 22 de septiembre de 2026 | Diego Romero Silva | Completado
+EQ-028 | Fernando Acosta Véliz | Ingreso a mantenimiento | 22 de septiembre de 2026 | Sofía Delgado Núñez | Completado
+EQ-028 | Fernando Acosta Véliz | Mantenimiento finalizado y entregado (ACT-03) | 25 de septiembre de 2026 | Sofía Delgado Núñez | Completado
+EQ-041 | Fernando Acosta Véliz | Devolución (ACT-03) | 25 de septiembre de 2026 | Diego Romero Silva | Completado
+EQ-033 | Carolina Rivas Ortega | Devolución por desvinculación | 6 de noviembre de 2026 | Diego Romero Silva | Completado
+
+
+OBSERVACIONES
+La devolución del EQ-033 se registra aquí y en el informe INF-03; no se elaboró acta adicional.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Elaborado por (firma simulada)
+

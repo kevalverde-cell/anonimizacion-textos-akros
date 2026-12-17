@@ -1,0 +1,49 @@
+Solicitud de accesos para nuevos pasantes (Solicitud)
+
+Fecha del documento: 13 de agosto de 2026.
+
+Personas involucradas
+
+- Camila Vera Ríos, Generalista de TH
+- Andrés Molina Castro, Gerente de TI
+- Esteban Andrade Solís, Especialista de TI
+- Paula Benítez Mora, Especialista en Automatización
+
+Antecedentes
+
+- [PER-01] Pasante de soporte, área TI, supervisa Esteban Andrade Solís. Pasantía de media jornada, de 17 de agosto a 13:00. Formación: estudiante de Sistemas o afín, desde quinto semestre. Funciones: atender y registrar tickets de usuarios; hacer comprobaciones básicas de equipos y conectividad; apoyar el diagnóstico de fallas bajo supervisión; escalar lo que no pueda resolver. Conocimientos: Windows y paquete ofimático; nociones de
+- [PER-02] Pasante de gestión documental, área TH, supervisa Camila Vera Ríos. Pasantía de media jornada, de 17 de agosto a 13:00. Formación: estudiante de Sistemas o afín, desde quinto semestre. Funciones: organizar y archivar documentos del área; mantener hojas de seguimiento; apoyar el registro de personal; verificar que los expedientes estén completos. Conocimientos: Excel u hojas de cálculo en línea; organización de archivos; red
+- [PER-03] Pasante de automatización, área TI, supervisa Paula Benítez Mora. Pasantía de media jornada, de 17 de agosto a 13:00. Formación: estudiante de Sistemas o afín, desde quinto semestre. Funciones: apoyar la preparación de automatizaciones ficticias; escribir y probar scripts sencillos; documentar los flujos desarrollados. Conocimientos: Python u otro lenguaje; lógica de programación; manejo de archivos y datos. No se exige exp
+
+Objetivo
+
+El objetivo del Manual de Coordinación TH–TI de AKROS es proporcionar una guía clara y concisa para la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI), con el fin de garantizar un proceso de incorporación y desvinculación de personal seguro, eficiente y sin conflictos.
+
+Justificación
+
+La solicitud de accesos de los tres pasantes se ha presentado para garantizar su acceso a las áreas de trabajo correspondientes. Se solicita la aprobación de los responsables para que puedan procedercon el proceso de selección de personal y realizar las pruebas necesarias.
+
+Proceso de Selección
+
+1. El proceso de selección se llevará a cabo en tres etapas: evaluación inicial, entrevista con un panel y pruebas prácticas.
+2. En la primera etapa, los pasantes presentarán sus antecedentes y objetivos profesionales.
+3. En la segunda etapa, el panel de expertos realizará una evaluación más detallada de las habilidades y conocimientos de cada candidato.
+4. En la tercera etapa, se realizarán pruebas prácticas para evaluar las habilidades en un entorno simulado.
+
+Accesos a Áreas de Trabajo
+
+| Área de Trabajo | Responsable |
+| --- | --- |
+| TH | Señor Jaramillo |
+| TI | Señora Gómez |
+| Legal | Señor Rodríguez |
+
+Se procede a
+
+1. La aprobación de los responsables para que puedan autorizar el acceso de los pasantes a las áreas de trabajo correspondientes.
+2. La realización del proceso de selección en las fechas y horarios acordados.
+
+Queda pendiente
+
+* Se solicita la confirmación de la fecha y hora de las pruebas prácticas.
+* Se realizará un seguimiento regular sobre el progreso del proceso de selección.

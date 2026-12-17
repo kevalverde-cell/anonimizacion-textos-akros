@@ -1,0 +1,13 @@
+### A. Préstamo del proyector EQ-050 a Paula Benítez Mora
+
+Se solicita la autorización para que se preste el proyector EQ-050 a Paula Benítez Mora durante la capacitación del 24 de septiembre de 2026, con inicio a las 09:30 y finalización a las 12:00. El mismo día, se procede a devolver el equipo al momento en que termine la sesión.
+
+| Fecha | Hora de inicio | Hora de finalización |
+| ---- | -------------- | ----------------- |
+| 24/09/2026 | 09:30         | 12:00             |
+
+El proyector EQ-050 fue recibido por Diego Romero Silva, Pasante de TI, quien informa que no presenta daños al equipo.
+
+### B. Devolución del proyector EQ-050
+
+Se procede a devolver el proyector EQ-050 a Paula Benítez Mora en las 12:10 del mismo día, sin presentar daños al equipo.

@@ -1,0 +1,28 @@
+### Informe de cierre de desvinculación de Carolina Rivas (Informe)
+
+#### Antecedentes
+
+- COR-03: Se notifica la salida de Carolina Rivas Ortega (Ejecutiva Comercial) con efecto el 6 de noviembre de 2026.
+- REG-03: Registro de activos con corte al 6 de noviembre de 2026. EQ-033 devuelto por Carolina el 6 de noviembre.
+
+#### Actuaciones
+
+- Se solicita a Carolina que devuelva el equipo EQ-033 recibido por Diego Romero (registrado en REG-03) el 6 de noviembre de 2026.
+- Sofía Delgado Núñez, Especialista de TI, verificó el bloqueo de la cuenta a las 17:00 del 6 de noviembre de 2026.
+- La cuenta se desactivó a las 17:00 del 6 de noviembre de 2026.
+- Diego Romero recibirá el equipo EQ-033.
+
+#### Resultados
+
+- Carolina devolvió el equipo EQ-033 el 6 de noviembre de 2026.
+- Se confirmó que la cuenta se desactivó a las 17:00 del 6 de noviembre de 2026.
+
+#### Limitaciones
+
+- Pendiente: cierre final de información laboral a cargo de Lucía Zambrano Ruiz, fuera del alcance de este corpus.
+- El ticket TIC-03 (29 de septiembre) fue un problema de acceso anterior, sin relación con esta desactivación.
+
+#### Conclusiones
+
+- Se ha completado el proceso de cierre de la cuenta y desvinculación de Carolina Rivas Ortega.
+- Es importante confirmar que se han cumplido todos los pasos necesarios para la desvinculación.

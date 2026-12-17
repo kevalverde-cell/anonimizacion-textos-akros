@@ -1,0 +1,21 @@
+### 2.1 Objetivo
+
+El objetivo principal del Plan de revisión de permisos es garantizar la precisión y coherencia en la gestión de los accesos y permisos dentro de AKROS, asegurando que se cumplan las normas establecidas y se evitan conflictos o problemas potenciales.
+
+### 2.2 Recursos
+
+- Andrés Molina Castro: Gerente de TI
+- Esteban Andrade Solís: Especialista de TI
+- Sofía Delgado Núñez: Especialista de TI
+- Camila Vera Ríos: Generalista de TH
+- Documentos previos:
+  | Documento | Descripción |
+  | --- | --- |
+  | [SOL-02] | Solicitud del 13 de agosto de 2026; aprobada el 14 de agosto de 2026. Los accesos rigen desde el ingreso, el 17 de agosto de 2026, de 09:00 a 13:00. |
+  | [SOL-04] | Presentada el 1 de septiembre de 2026 por Elena Sánchez Bravo, que solicita y valida el cambio; aprobada el 2 de septiembre de 2026; vigente desde el 4 de septiembre de 2026. Nuevas funciones: apoyar el control de despachos y recepciones; mantener actualizado el registro de inventario logístico; confirmar novedades con la coordinadora. |
+  | [SOL-05] | Solicitud presentada el 18 de septiembre de 2026 por Camila Vera Ríos, supervisora de Luis, y aprobada el mismo día. Valeria Paredes León, que coordina la capacitación del 24 de septiembre de 2026 (PLA-02), confirma la necesidad y Andrés Molina Castro autoriza el acceso. |
+  | [MAN-04] | Alcance del manual: autorización, asignación, revisión y retiro de cuentas y permisos, y manejo de archivos e información de trabajo; complementa a MAN-01, MAN-02 y MAN-03 sin repetirlos. |
+
+### 2.3 Observaciones
+
+Se procede a la revisión de los permisos de las personas incorporadas el 17 de agosto (EMP-019 a EMP-023), correspondencia entre el nuevo cargo de Jorge Medina y sus accesos, comprobación del acceso temporal de Luis y la identificación de diferencias entre permisos autorizados y registrados.

@@ -1,0 +1,26 @@
+### 1. Antecedentes
+
+- Se solicita revisar [MAN-01] para asegurar que se cumplan los requisitos previstos en la planificación de la capacitación.
+- La evaluación de aprendizaje y el informe de ejecución no han sido realizados debido a la falta de material de capacitación.
+
+### 2. Objetivos
+
+* Proporcionar una comprensión clara sobre la importancia de la protección de información en AKROS.
+* Identificar buenas prácticas para el uso de contraseñas y correos electrónicos.
+* Establecer límites claros sobre qué tipo de datos no deben ser ingresados en herramientas de IA.
+
+### 3. Conceptos
+
+La protección de la información es un aspecto fundamental en AKROS, ya que nos afecta directamente a nosotros mismos y a nuestros clientes. En este sentido, [PLA-02] establece los objetivos básicos para la capacitación del día 24 de septiembre.
+
+### 4. Ejemplos cotidianos
+
+* Se deben evitar datos personales y de nómina en las herramientas de IA.
+* Se debe utilizar contraseñas seguras y únicas para cada cuenta.
+* Se deben verificar los correos electrónicos antes de responder cualquier mensaje importante.
+
+### 5. Recomendaciones
+
+- Los pasantes deben revisar [MAN-01] para asegurar que se cumplan los requisitos previstos en la planificación de la capacitación.
+- El personal debe utilizar contraseñas seguras y únicas para cada cuenta.
+- Debe evitarse el uso de datos personales y de nómina en las herramientas de IA.

@@ -1,0 +1,34 @@
+SOLICITUD DE APERTURA DE PLAZAS DE PASANTÍA
+===========================================
+Código: SOL-01
+Fecha: 3 de agosto de 2026
+Solicitante: Valeria Paredes León, Jefa de TH
+Destinatario: Daniela Cedeño Vargas, Gerente de TH
+Objeto: Apertura de tres plazas de pasantía
+Aprobación: Aprobada el 4 de agosto de 2026 por Daniela Cedeño Vargas
+Estado: Aprobada
+
+
+PLAZAS SOLICITADAS
+Vacante | Cargo | Área | Supervisor
+VAC-01 | Pasante de soporte | TI | Esteban Andrade Solís
+VAC-02 | Pasante de gestión documental | TH | Camila Vera Ríos
+VAC-03 | Pasante de automatización | TI | Paula Benítez Mora
+
+Solicitud de Apertura de Plazas de Pasantía (Solicitud)
+Justificación
+La solicitud de apertura de plazas de pasantía se presenta con el objetivo de reforzar el soporte de TI, la gestión documental de TH y las automatizaciones de TI con apoyo de pasantes supervisados. En este sentido, es fundamental contar con personal capacitado y experimentado para garantizar la eficiencia y efectividad en nuestros procesos.
+La selección de pasantes se realizará de acuerdo con el procedimiento MAN-01, que establece los parámetros y requisitos necesarios para su incorporación. La incorporación prevista es del 17 de agosto de 2026, a partir de las 09:00 horas hasta las 13:00 horas, en horario de media jornada.
+Objetivo
+El objetivo principal de esta solicitud es proporcionar apoyo técnico y administrativo para el desarrollo de nuestras áreas, lo que contribuirá a mejorar la calidad y eficiencia en nuestros procesos.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Solicita (firma simulada)
+
+  ______________________________
+  Daniela Cedeño Vargas
+  Gerente de TH - Aprueba (firma simulada)
+

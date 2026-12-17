@@ -1,0 +1,31 @@
+### Evaluación Integrada de Natalia Freire Soto - EVA-03
+
+#### Entrevista
+
+Natalia Freire Soto se presentó ante la comisión evaluadora, integrada por Esteban Andrade Solís, especialista de TI, y Camila Vera Ríos, generalista de TH. Durante el encuentro, se abordaron temas relacionados con las vacantes VAC-01, VAC-02 y VAC-03.
+
+Durante la entrevista, Natalia Freire Soto demostró conocimientos en programación y automatización, destacando su experiencia en scripts de Python para tareas repetitivas y un proyecto de curso que automatiza la generación de reportes. También se mostró familiarizada con herramientas como Excel u hojas de cálculo en línea.
+
+La entrevista fue breve, pero Natalia Freire Soto logró transmitir su motivación y entusiasmo por las oportunidades laborales disponibles.
+
+#### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+| --- | --- |
+| Soporte | 75/100 |
+| Gestión documental | 70/100 |
+| Automatización | 90/100 |
+
+Natalia Freire Soto presentó los resultados de las pruebas realizadas para cada área. En el soporte, demostró conocimientos básicos sobre equipos y conectividad, aunque no logró resolver todos los problemas presentados. En la gestión documental, mostró habilidades en organización de archivos y uso de herramientas como Excel u hojas de cálculo en línea.
+
+En la prueba de automatización, Natalia Freire Soto demostró una gran habilidad para resolver problemas complejos utilizando scripts de Python. Su puntaje fue el más alto entre las tres áreas evaluadas.
+
+#### Observaciones
+
+La comisión evaluadora se mostró satisfecha con la presentación y comportamiento de Natalia Freire Soto durante la entrevista y pruebas. Se destacan sus conocimientos en programación y automatización, así como su motivación para aplicarlos en un entorno laboral.
+
+Se considera que Natalia Freire Soto tiene potencial para desempeñarse en cualquiera de las vacantes VAC-01, VAC-02 o VAC-03. Se recomienda realizar una segunda etapa de evaluación para confirmar su idoneidad para el puesto seleccionado.
+
+Firma:
+Esteban Andrade Solís
+Camila Vera Ríos

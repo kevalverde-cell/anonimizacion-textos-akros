@@ -1,0 +1,35 @@
+### Entrevista
+
+En la entrevista realizada el 11 de agosto de 2026, se evaluó la capacidad de Mariana López Cárdenas para desempeñar las vacantes de automatización en TI y gestión documental en TH.
+
+- Entrevistador: Camila Vera Ríos (Generalista de TH) y Esteban Andrade Solís (Especialista de TI).
+- Duración: La entrevista tuvo una duración aproximada de 60 minutos, dividida en tres partes: presentación de la candidata, preguntas técnicas y observaciones finales.
+
+Preguntas Técnicas
+
+- Automatización en TI: Se le preguntó a Mariana sobre su experiencia con herramientas de automatización. Aunque no tiene experiencia laboral formal en el área, mencionó sus conocimientos teóricos de programación y su interés en aplicarlos en un proyecto real.
+- Gestión Documental en TH: Se le preguntó a Mariana sobre su experiencia con sistemas de gestión documental. Aunque no tiene experiencia laboral formal en el área, mencionó sus conocimientos de organización de archivos y su habilidad para mantener hojas de seguimiento.
+
+Observaciones Finales
+
+- Capacidad de trabajo: Se observó que Mariana es capaz de trabajar bajo presión y cumplir con plazos. En la pasantía, demostró su capacidad para atender y registrar tickets de usuarios de manera eficiente.
+- Comunicación efectiva: Se observó que Mariana tiene una buena comunicación verbal y escrita. En la entrevista, respondió a las preguntas de manera clara y concisa.
+
+### Evidencias de las Pruebas
+
+| Ámbito | Puntaje |
+| --- | --- |
+| Soporte | 80/100 |
+| Gestión Documental | 72/100 |
+| Automatización | 65/100 |
+
+### Observaciones
+
+- Mejor resultado: El mejor resultado obtenido por Mariana fue en el área de soporte, donde obtuvo un puntaje del 80%.
+- Resultado más bajo: El resultado más bajo obtenido por Mariana fue en la automatización, con un puntaje del 65%.
+- Perfil: Mariana tiene un perfil como estudiante de sexto semestre de la carrera de Sistemas en Universidad Ficticia del Litoral, sin experiencia laboral formal. Sin embargo, ha desarrollado habilidades prácticas a través de prácticas de mantenimiento y diagnóstico básico de equipos en el laboratorio de la carrera, así como atención de consultas técnicas de compañeros en proyectos de curso.
+
+Firma del Evaluador
+
+[Nombre del evaluador]
+[Título del evaluador]

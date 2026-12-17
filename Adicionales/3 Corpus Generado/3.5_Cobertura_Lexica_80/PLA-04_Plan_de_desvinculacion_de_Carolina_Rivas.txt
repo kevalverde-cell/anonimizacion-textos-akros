@@ -1,0 +1,55 @@
+PLAN DE DESVINCULACIÓN DE CAROLINA RIVAS
+========================================
+Código: PLA-04
+Fecha: 3 de noviembre de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Colaboradora: Carolina Rivas Ortega, Ejecutiva Comercial
+Notificación: 2 de noviembre de 2026
+Efecto de la salida: 6 de noviembre de 2026
+Equipo a devolver: EQ-033
+Estado: Planificado
+
+
+1. DESCRIPCIÓN DEL PLAN DE DESVINCULACIÓN
+El presente plan de desvinculación tiene como objetivo formalizar la salida de Carolina Rivas Ortega, Ejecutiva Comercial, con efecto a partir del 6 de noviembre de 2026.
+
+2. RECURSOS ASIGNADOS
+Persona | Función
+Valeria Paredes León | Jefa de TH
+Camila Vera Ríos | Generalista de TH
+Sofía Delgado Núñez | Especialista de TI
+Diego Romero Silva | Pasante de TI
+
+
+3. COMPROBACIONES Y HORARIOS
+  - Se solicita a Valeria Paredes León, Jefa de TH, que coordine con Carolina Rivas Ortega para determinar el momento exacto en que se devolverá el equipo EQ-033.
+  - Se procede a autorizar la desactivación de la cuenta de Carolina Rivas Ortega a las 17:00 del 6 de noviembre de 2026, previamente confirmada por correo electrónico con Sofía Delgado Núñez, Especialista de TI.
+  - Queda pendiente la confirmación por parte de Diego Romero Silva, Pasante de TI, para recibir el equipo EQ-033.
+
+4. OBSERVACIONES
+  - Se ha establecido un cronograma previsto pero no realizado para la implementación del plan de desvinculación.
+  - Es importante cumplir con el procedimiento MAN-03 para garantizar una transición suave y segura en la salida de Carolina Rivas Ortega.
+
+5. FIRMA
+Firmado: [Firma]
+
+ACTIVIDADES Y COMPROBACIONES PREVISTAS
+Fecha y hora | Actividad | Responsable
+6 nov, durante la jornada | Devolución del EQ-033 y revisión de su estado | Diego Romero Silva (recibe)
+6 nov, durante la jornada | Registro de la devolución en el acta individual (ACT-04) y en el registro de activos (REG-03) | Diego Romero Silva
+6 nov, 17:00 | Desactivación de la cuenta, autorizada por TH y no antes de esa hora | Sofía Delgado Núñez
+6 nov, después de las 17:00 | Verificación del bloqueo y confirmación por correo a TH | Sofía Delgado Núñez
+Después del 6 nov | Informe de cierre (INF-03) | Camila Vera Ríos
+Pendiente (fuera del alcance) | Cierre final de información laboral | Lucía Zambrano Ruiz
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elabora (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Autoriza (firma simulada)
+

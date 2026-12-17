@@ -1,0 +1,39 @@
+### 2. Objetivo
+
+El objetivo de este manual es proporcionar una guía clara y concisa para la gestión de cuentas, permisos y manejo de archivos en AKROS.
+
+### 3. Conceptos
+
+#### Cuentas Personales
+
+Una cuenta personal se utiliza para realizar tareas administrativas y de trabajo en su cargo. Se solicita a cada pasante al momento del ingreso si desea crear una cuenta personal. La clave debe ser guardada de manera segura, nunca se comparte ni se anota.
+
+#### Permisos
+
+Los permisos son los aprobados para su cargo y cualquier acceso adicional se pide a su supervisor. Por ejemplo:
+- TH: poder acceder a la base de datos de clientes.
+- TI: poder realizar cambios en el sistema de gestión de proyectos.
+
+### 4. Ejemplos
+
+#### Cuentas Personales
+- Un pasante de TH puede crear una cuenta personal para gestionar sus correos electrónicos y documentos de trabajo.
+- Un pasante de TI puede crear una cuenta personal para almacenar sus archivos personales y proyectos de automatización.
+
+#### Permisos
+- Un pasante de Logística puede solicitar un permiso adicional para acceder a la base de datos de inventario, siempre que sea autorizado por su supervisor.
+- Un pasante de Comercial puede solicitar un permiso adicional para realizar cambios en el sistema de gestión de pedidos.
+
+#### Archivos de Trabajo
+- Los archivos de trabajo deben ser guardados en una carpeta designada y nombradas de manera clara, como "Proyecto XYZ - Documento 1".
+- Un pasante debe guardar todos sus archivos de trabajo en la carpeta de su cuenta personal o en la carpeta compartida según lo autorizado por su supervisor.
+
+### 5. Recomendaciones
+
+#### Permisos
+- Siempre se solicita un permiso adicional para realizar acciones que no están dentro del alcance de su cargo.
+- Nunca se solicita un permiso para realizar acciones que se puedan realizar con la cuenta personal o los permisos aprobados.
+
+#### Archivos de Trabajo
+- Los archivos deben ser nombrados de manera clara y concisa, evitando el uso de nombres genéricos como "Documentos".
+- Un pasante debe revisar periódicamente si tiene archivos que puedan ser eliminados o archivados.

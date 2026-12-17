@@ -1,0 +1,40 @@
+TICKET TIC-01: FALLA DEL EQUIPO EQ-028
+======================================
+ID: TIC-01
+Solicitante: Fernando Acosta Véliz, Analista de Finanzas
+Fecha de reporte: 21 de septiembre de 2026
+Recurso: EQ-028
+Prioridad: Alta
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 25 de septiembre de 2026
+
+
+PROBLEMA
+Falla del equipo EQ-028 con apagón intermitente.
+
+ACCIONES REALIZADAS
+21 sep | Sofía Delgado Núñez - Especialista de TI - Diagnóstico de falla de encendido intermitente.
+22 sep | Mateo Cabrera Flores - Pasante de TI - Se solicita prestado el equipo EQ-041 (ACT-02).
+22 sep | Mateo Cabrera Flores - Pasante de TI - Se solicita prestado el equipo EQ-041 (ACT-02) y se retira el EQ-028.
+25 sep | Sofía Delgado Núñez - Especialista de TI - Termina mantenimiento del EQ-028.
+25 sep | Mateo Cabrera Flores - Pasante de TI - Se devuelve el equipo EQ-041 (ACT-02).
+25 sep | Mateo Cabrera Flores - Pasante de TI - Se entrega el equipo EQ-028.
+
+RESOLUCIÓN
+El equipo EQ-028 ha sido reparado y se encuentra en funcionamiento normal.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Fernando Acosta Véliz
+  Analista de Finanzas - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

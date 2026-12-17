@@ -1,0 +1,41 @@
+PLAN DE CAPACITACIÓN EN PROTECCIÓN DE INFORMACIÓN
+=================================================
+Código: PLA-02
+Fecha: 8 de septiembre de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Actividad: Capacitación sobre protección de información y uso de herramientas de IA
+Fecha prevista: 24 de septiembre de 2026, 10:00 a 12:00
+Modalidad: Presencial
+Estado: Planificada
+
+
+2.1 OBJETIVO
+El objetivo del Plan de Capacitación en Protección de Información es proporcionar a los participantes los conocimientos y habilidades necesarias para proteger la información confidencial de AKROS, garantizando la seguridad y integridad de nuestros activos.
+
+2.2 RECURSOS
+Recurso | Descripción
+Personal capacitado | Los tres pasantes y el personal que convoque TH participarán en la capacitación.
+Material | Paula Benítez Mora preparará el material para la capacitación.
+Equipos de tecnología | Se utilizarán los equipos de tecnología disponibles en AKROS para demostrar conceptos prácticos.
+
+
+2.3 OBSERVACIONES
+Se espera que los participantes adquieran una comprensión profunda de las mejores prácticas en protección de información y puedan aplicarlas en su trabajo diario. La capacitación también servirá como una oportunidad para el personal de AKROS para compartir conocimientos y experiencias sobre seguridad informática.
+
+ACTIVIDADES DE PREPARACIÓN
+Fecha | Actividad | Responsable
+Hasta el 15 sep | Preparar el material técnico (ORI-02) | Paula Benítez Mora
+14 sep | Enviar la convocatoria (COR-02) | Valeria Paredes León con apoyo de Sebastián Rojas Medina
+24 sep | Dictar la capacitación | Paula Benítez Mora
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Prepara el material (firma simulada)
+

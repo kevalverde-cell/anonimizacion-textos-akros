@@ -1,0 +1,37 @@
+TICKET TIC-02: PROBLEMA DE CONECTIVIDAD
+=======================================
+ID: TIC-02
+Solicitante: Jorge Medina López, Asistente de Logística
+Fecha de reporte: 28 de septiembre de 2026
+Recurso: Equipo de trabajo asignado y conexión de red
+Prioridad: Media
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 28 de septiembre de 2026
+
+
+PROBLEMA
+Problema de conectividad en equipo de Jorge Medina López.
+
+ACCIONES REALIZADAS
+  - 28 sep: Mateo Cabrera Flores (Pasante de TI) - Comprueba el cable y el adaptador del equipo, realiza un reinicio y registra los resultados.
+  - 28 sep: Mateo Cabrera Flores (Pasante de TI) - Realiza comprobaciones básicas para determinar la causa del problema.
+  - 28 sep: Sofía Delgado Núñez (Especialista de TI) - Verifica la configuración de red del equipo y realiza ajustes necesarios para solucionar el problema.
+
+RESOLUCIÓN
+La configuración de red del equipo fue incorrecta, lo que causaba la inyección de conectividad. Sofía Delgado Núñez (Especialista de TI) detectó y corrigió el error, confirmando con Jorge Medina López que ya puede navegar y acceder a sus aplicaciones.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Jorge Medina López
+  Asistente de Logística - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

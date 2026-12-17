@@ -1,0 +1,52 @@
+EVALUACIÓN INTEGRADA DE NATALIA FREIRE SOTO
+===========================================
+Código: EVA-03
+Fecha: 12 de agosto de 2026
+Evaluado: Natalia Freire Soto
+Fecha y hora: 12 de agosto de 2026, 10:30
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización)
+Vacantes consideradas: VAC-01, VAC-02 y VAC-03
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 75/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 70/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 90/100
+
+
+ENTREVISTA
+  - Natalia Freire Soto fue entrevistada por Camila Vera Ríos, Generalista de TH.
+  - La entrevista tuvo lugar el 12 de agosto de 2026, desde las 09:00 hasta las 13:00 horas.
+  - Participaron en la entrevista Esteban Andrade Solís, Especialista de TI y Paula Benítez Mora, Especialista en Automatización.
+
+EVIDENCIAS DE LAS PRUEBAS
+Ámbito | Puntaje | Observación
+Soporte | 75/100 | Natalia demostró conocimientos básicos sobre la gestión del soporte y su experiencia como pasante de soporte.
+Gestión documental | 70/100 | La candidata mostró habilidades en la organización y archivado de documentos, aunque con algunas dudas en el manejo de archivos CSV.
+Automatización | 90/100 | Natalia destacó su experiencia en programación y automatización, demostrando conocimientos sólidos en Python y scripts para tareas repetitivas.
+
+
+OBSERVACIONES
+  - La candidata destacó la importancia del trabajo en equipo y la comunicación efectiva en el ámbito de TI.
+  - Se sugiere que Natalia Freire Soto tenga oportunidad de trabajar con Esteban Andrade Solís, Especialista de TI, para profundizar en su conocimiento sobre automatización.
+  - Paula Benítez Mora, Especialista en Automatización, recomendó a la candidata seguir actualizando sus conocimientos en lógica de programación y manejo de archivos CSV.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Natalia Freire Soto
+  Pasante de automatización de TI - Evaluado (firma simulada)
+

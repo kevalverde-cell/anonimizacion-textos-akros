@@ -1,0 +1,19 @@
+### Entrevista
+
+- Natalia Freire Soto fue entrevistada por Camila Vera Ríos, Generalista de TH.
+- La entrevista tuvo lugar el 12 de agosto de 2026, desde las 09:00 hasta las 13:00 horas.
+- Participaron en la entrevista Esteban Andrade Solís, Especialista de TI y Paula Benítez Mora, Especialista en Automatización.
+
+### Evidencias de las pruebas
+
+| Ámbito | Puntaje | Observación |
+| --- | --- | --- |
+| Soporte | 75/100 | Natalia demostró conocimientos básicos sobre la gestión del soporte y su experiencia como pasante de soporte. |
+| Gestión documental | 70/100 | La candidata mostró habilidades en la organización y archivado de documentos, aunque con algunas dudas en el manejo de archivos CSV. |
+| Automatización | 90/100 | Natalia destacó su experiencia en programación y automatización, demostrando conocimientos sólidos en Python y scripts para tareas repetitivas. |
+
+### Observaciones
+
+- La candidata destacó la importancia del trabajo en equipo y la comunicación efectiva en el ámbito de TI.
+- Se sugiere que Natalia Freire Soto tenga oportunidad de trabajar con Esteban Andrade Solís, Especialista de TI, para profundizar en su conocimiento sobre automatización.
+- Paula Benítez Mora, Especialista en Automatización, recomendó a la candidata seguir actualizando sus conocimientos en lógica de programación y manejo de archivos CSV.

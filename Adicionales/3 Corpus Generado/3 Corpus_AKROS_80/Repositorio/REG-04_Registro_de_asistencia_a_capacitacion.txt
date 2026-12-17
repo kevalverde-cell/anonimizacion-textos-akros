@@ -1,0 +1,54 @@
+REGISTRO DE ASISTENCIA A CAPACITACIÓN
+=====================================
+Código: REG-04
+Fecha: 24 de septiembre de 2026
+Elaborado por: Sebastián Rojas Medina, Pasante de TH
+Actividad: Capacitación sobre protección de información y uso de herramientas de IA
+Fecha y hora: 24 de septiembre de 2026, 10:00 a 12:00
+Modalidad: Presencial
+Coordina: Valeria Paredes León, Jefa de TH
+Facilitadora: Paula Benítez Mora, Especialista en Automatización
+Resumen: 21 convocados; 19 asistentes; 2 ausencias
+
+
+ASISTENCIA
+ID | Persona | Cargo | Asistencia
+EMP-001 | Daniela Cedeño Vargas | Gerente de TH | Asistió
+EMP-002 | Valeria Paredes León | Jefa de TH | Asistió
+EMP-003 | Camila Vera Ríos | Generalista de TH | Asistió
+EMP-004 | Nicolás Herrera Paz | Analista de Nómina | Asistió
+EMP-005 | Lucía Zambrano Ruiz | Analista de Nómina | Ausente
+EMP-006 | Andrea Suárez Campos | Pasante de TH | Asistió
+EMP-007 | Sebastián Rojas Medina | Pasante de TH | Asistió
+EMP-008 | Andrés Molina Castro | Gerente de TI | Asistió
+EMP-009 | Esteban Andrade Solís | Especialista de TI | Asistió
+EMP-010 | Sofía Delgado Núñez | Especialista de TI | Asistió
+EMP-011 | Paula Benítez Mora | Especialista en Automatización | Asistió
+EMP-012 | Mateo Cabrera Flores | Pasante de TI | Asistió
+EMP-013 | Diego Romero Silva | Pasante de TI | Asistió
+EMP-015 | Elena Sánchez Bravo | Coordinadora de Logística | Asistió
+EMP-016 | Jorge Medina López | Asistente de Logística | Ausente
+EMP-017 | Carolina Rivas Ortega | Ejecutiva Comercial | Asistió
+EMP-018 | Fernando Acosta Véliz | Analista de Finanzas | Asistió
+EMP-019 | Mariana López Cárdenas | Pasante de soporte de TI | Asistió
+EMP-020 | Luis Ponce Arias | Pasante de gestión documental de TH | Asistió
+EMP-021 | Natalia Freire Soto | Pasante de automatización de TI | Asistió
+EMP-022 | Tomás Aguirre Mendoza | Pasante de infraestructura de TI | Asistió
+
+
+AUSENCIAS
+Persona | Cargo | Observación
+Lucía Zambrano Ruiz | Analista de Nómina | Sin justificación registrada
+Jorge Medina López | Asistente de Logística | Sin justificación registrada
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Sebastián Rojas Medina
+  Pasante de TH - Registra la asistencia (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Coordina (firma simulada)
+

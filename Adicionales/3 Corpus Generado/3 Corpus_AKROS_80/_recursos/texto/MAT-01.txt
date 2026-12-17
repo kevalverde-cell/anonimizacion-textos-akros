@@ -1,0 +1,13 @@
+### Fundamento de la decisión
+
+La selección del pasante de soporte se basa en una comparativa exhaustiva de los tres candidatos que participaron en el proceso, Mariana López Cárdenas, Natalia Freire Soto y Luis Ponce Arias. Para determinar quién obtendrá el puesto, se evaluaron sus puntajes obtenidos durante las entrevistas y ejercicios realizados el 11 y 12 de agosto de 2026.
+
+Mariana López Cárdenas resultó ser la candidata con los mejores puntajes en todos los aspectos evaluados. En la entrevista de soporte, obtuvo un puntaje del 80/100, lo que le valió ser el mejor en este ámbito. Además, en la evaluación de gestión documental, su puntaje fue del 72/100, mientras que en automatización, aunque no alcanzó los mejores resultados, su puntaje fue del 65/100.
+
+En contraste, Natalia Freire Soto tuvo un mejor desempeño en la evaluación de gestión documental con un puntaje del 85/100. Sin embargo, sus puntajes en soporte y automatización fueron menores que los de Mariana López Cárdenas. Por otro lado, Luis Ponce Arias obtuvo los peores resultados en todos los aspectos evaluados.
+
+### Resultado final
+
+Dada la superioridad de Mariana López Cárdenas en todos los aspectos evaluados, se procede a seleccionarla como pasante de soporte para el puesto en el área TI. Se le asignará el puesto y se le proporcionará la información necesaria para su inicio.
+
+Cada candidato quedará en el ámbito donde obtuvo su mejor puntaje: Mariana López Cárdenas en soporte, Natalia Freire Soto en gestión documental y Luis Ponce Arias en automatización.

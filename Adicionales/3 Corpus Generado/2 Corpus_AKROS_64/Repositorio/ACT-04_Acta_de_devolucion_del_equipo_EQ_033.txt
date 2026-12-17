@@ -1,0 +1,42 @@
+ACTA DE DEVOLUCIÓN DEL EQUIPO EQ-033
+====================================
+Código: ACT-04
+Fecha: 6 de noviembre de 2026
+Entrega: Carolina Rivas Ortega, Ejecutiva Comercial
+Recibe (TI): Diego Romero Silva, Pasante de TI
+Autoriza (TH): Valeria Paredes León, Jefa de TH
+Estado: Cerrada
+
+
+RECURSO DEVUELTO
+Equipo | Usuaria | Operación | Estado
+EQ-033 | Carolina Rivas Ortega | Devolución por desvinculación | Devuelto
+
+Operación Realizada
+El equipo EQ-033 fue devuelto por Carolina Rivas Ortega en cumplimiento del Plan elaborado el 3 de noviembre de 2026, previsto en PLA-04. La operación se realizó de acuerdo con el procedimiento MAN-03 y se ajustó al cronograma establecido. El equipo estaba asignado a Carolina desde antes de este proceso y su devolución es prevista en la misma.
+Estado del Equipo
+El equipo EQ-033 ha sido devuelto y está actualmente fuera del servicio. Se espera que su cuenta permanezca activa hasta las 17:00 del día mismo, momento autorizado por Valeria Paredes León para desactivarla.
+Observaciones
+No se presentaron problemas o inconvenientes durante la operación de devolución del equipo. Sin embargo, es importante recordar que la desactivación de la cuenta es posterior y no forma parte de esta acta.
+[Señala el lugar donde se añadirá la firma del administrador]
+
+NOVEDADES
+El equipo se recibe sin daños visibles ni piezas faltantes. Sin otras novedades.
+
+CONFORMIDAD (SIMULADA)
+Carolina Rivas manifiesta su conformidad con la devolución. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Carolina Rivas Ortega
+  Ejecutiva Comercial - Entrega (firma simulada)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Recibe (TI) (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Autoriza (TH) (firma simulada)
+

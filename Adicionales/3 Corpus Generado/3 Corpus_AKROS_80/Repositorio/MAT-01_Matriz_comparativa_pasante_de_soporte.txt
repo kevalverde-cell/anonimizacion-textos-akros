@@ -1,0 +1,38 @@
+MATRIZ COMPARATIVA: PASANTE DE SOPORTE
+======================================
+Código: MAT-01
+Fecha: 13 de agosto de 2026
+Vacante: VAC-01 - Pasante de soporte
+Supervisor: Esteban Andrade Solís, Especialista de TI
+Fuente de los puntajes: EVA-01, EVA-02 y EVA-03
+
+
+COMPARACIÓN
+Candidato | Puntaje en soporte | Posición
+Mariana López Cárdenas | 80/100 | 1.º
+Natalia Freire Soto | 75/100 | 2.º
+Luis Ponce Arias | 68/100 | 3.º
+
+
+FUNDAMENTO DE LA DECISIÓN
+La selección del pasante de soporte se basa en una comparativa exhaustiva de los tres candidatos que participaron en el proceso, Mariana López Cárdenas, Natalia Freire Soto y Luis Ponce Arias. Para determinar quién obtendrá el puesto, se evaluaron sus puntajes obtenidos durante las entrevistas y ejercicios realizados el 11 y 12 de agosto de 2026.
+Mariana López Cárdenas resultó ser la candidata con los mejores puntajes en todos los aspectos evaluados. En la entrevista de soporte, obtuvo un puntaje del 80/100, lo que le valió ser el mejor en este ámbito. Además, en la evaluación de gestión documental, su puntaje fue del 72/100, mientras que en automatización, aunque no alcanzó los mejores resultados, su puntaje fue del 65/100.
+En contraste, Natalia Freire Soto tuvo un mejor desempeño en la evaluación de gestión documental con un puntaje del 85/100. Sin embargo, sus puntajes en soporte y automatización fueron menores que los de Mariana López Cárdenas. Por otro lado, Luis Ponce Arias obtuvo los peores resultados en todos los aspectos evaluados.
+
+RESULTADO FINAL
+Dada la superioridad de Mariana López Cárdenas en todos los aspectos evaluados, se procede a seleccionarla como pasante de soporte para el puesto en el área TI. Se le asignará el puesto y se le proporcionará la información necesaria para su inicio.
+Cada candidato quedará en el ámbito donde obtuvo su mejor puntaje: Mariana López Cárdenas en soporte, Natalia Freire Soto en gestión documental y Luis Ponce Arias en automatización.
+
+DECISIÓN
+Se selecciona a Mariana López Cárdenas para la vacante VAC-01 (Pasante de soporte, supervisa Esteban Andrade Solís). Ingreso previsto: 17 de agosto de 2026, de 09:00 a 13:00.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Supervisor (firma simulada)
+

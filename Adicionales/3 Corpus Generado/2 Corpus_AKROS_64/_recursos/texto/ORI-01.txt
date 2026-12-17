@@ -1,0 +1,43 @@
+### Orientación de Incorporación (Material de Orientación)
+
+Fecha del documento: 14 de agosto de 2026
+
+### Antecedentes
+
+- Se refiere a la documentación previa, específicamente al Plan elaborado el 14 de agosto de 2026 (PLA-01), que establece los pasos y recursos para la incorporación de los pasantes.
+
+### Objetivos
+
+#### Objetivo del Plan de Inducción
+Garantizar que los pasantes reciban una formación adecuada para realizar sus funciones en el área correspondiente, asegurando la continuidad y eficiencia en las operaciones de AKROS.
+
+#### Objetivo del Manual de Coordinación TH–TI
+Proporcionar una guía clara y concisa para la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI), abordando aspectos como la coordinación en la incorporación y desvinculación de personal.
+
+### Conceptos
+
+#### Coordinación entre TH y TI
+La colaboración entre las áreas de Talento Humano y Tecnologías de la Información es fundamental para asegurar la transición efectiva de los pasantes a sus nuevas funciones, garantizando que se cumplan las necesidades específicas de cada área.
+
+### Ejemplos
+
+#### Ejemplo 1: Coordinación en la Incorporación
+- Se solicita a Valeria Paredes León (Jefa de TH) y Esteban Andrade Solís (Especialista de TI) que coordinen el proceso de incorporación para los pasantes, asegurando que se asignen los recursos adecuados y se brinden las capacitaciones necesarias.
+
+#### Ejemplo 2: Coordinación en la Desvinculación
+- Se procede a la desvinculación del personal con la ayuda de Camila Vera Ríos (Generalista de TH) y Sofía Delgado Núñez (Especialista de TI), garantizando que se transfieran los datos y se actualicen las cuentas correspondientes.
+
+### Recomendaciones
+
+#### Recomendación 1: Utilización de Recursos
+- Se recomienda utilizar el equipo EQ-017, EQ-018 o EQ-019 según sea necesario para cada pasante, asegurando que se brinden los recursos adecuados para realizar sus funciones.
+- Se solicita a los pasantes que accedan a su cuenta de correo y a los sistemas de TI con la ayuda de Sofía Delgado Núñez (Especialista de TI) y Esteban Andrade Solís.
+
+#### Recomendación 2: Canales de Ayuda
+- Se procede a utilizar el correo interno como canal de comunicación para cualquier duda o consulta relacionada con la incorporación o desvinculación del personal, con la ayuda de Valeria Paredes León (Jefa de TH) y Camila Vera Ríos.
+
+#### Recomendación 3: Horario de Ayuda
+- Se establece el horario de 09:00 a 13:00 para la incorporación y desvinculación del personal, con la ayuda de Sofía Delgado Núñez (Especialista de TI) y Esteban Andrade Solís.
+
+#### Recomendación 4: Seguimiento
+- Se queda pendiente el seguimiento del proceso de incorporación y desvinculación para asegurar que se cumplan las necesidades específicas de cada pasante y área, con la supervisión continua de Valeria Paredes León (Jefa de TH) y Esteban Andrade Solís.

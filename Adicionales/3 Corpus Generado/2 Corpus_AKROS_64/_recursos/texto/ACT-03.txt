@@ -1,0 +1,28 @@
+### Acta de devolución del equipo EQ-041 y recepción del equipo EQ-028
+
+Devolución del equipo EQ-41 y recepción del equipo EQ-28
+
+El día 25 de septiembre de 2026, se procede a la devolución del equipo EQ-41 y se recibe el equipo EQ-28 en virtud de lo establecido en el Plan del 21 de septiembre de 2026.
+
+Se ha finalizado el mantenimiento del equipo EQ-28, que incluyó una revisión de la fuente de poder y la ventilación, limpieza interna y actualización del sistema. El equipo se ha sometido a pruebas del día 25 de septiembre, en las cuales se confirmó su funcionamiento normal.
+
+En virtud de lo anterior, se procede a la devolución del equipo EQ-41 al Analista de Finanzas, Fernando Acosta Véliz, quien había recibido el equipo en préstamo temporal desde el día 22 de septiembre de 2026.
+
+Personas involucradas
+
+*   Sofía Delgado Núñez (Especialista de TI)
+*   Diego Romero Silva (Pasante de TI)
+*   Fernando Acosta Véliz (Analista de Finanzas)
+
+Antecedentes
+
+Se refiere a la siguiente documentación:
+
+| Fecha | Documento |
+| :------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| 22 de septiembre de 2026 | Préstamo del equipo EQ-41 (Acta) |
+| 21 de septiembre de 2026 | Informe de falla del equipo EQ-28 (INF-02) |
+
+Firma
+
+[Se añade aquí la firma, nombre y título del que firma]

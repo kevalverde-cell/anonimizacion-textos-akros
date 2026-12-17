@@ -1,0 +1,23 @@
+### Fundamento de la decisión
+
+La selección del pasante de automatización se basa en las evaluaciones realizadas durante las entrevistas y ejercicios, así como en los puntajes obtenidos por cada candidato. En primer lugar, es importante destacar que Natalia Freire Soto obtuvo el mejor puntaje general con un total de 90/100, lo que la coloca en una posición ventajosa en comparación con sus competidores.
+
+En segundo lugar, se deben analizar los resultados individuales de cada candidato. Mariana López Cárdenas y Luis Ponce Arias obtuvieron puntajes significativamente más bajos, con 65/100 y 60/100 respectivamente. Aunque ambos obtuvieron buenos resultados en algunas áreas, no lograron igualar la puntuación de Natalia Freire Soto.
+
+### Selección del pasante
+
+En consecuencia, se procede a seleccionar al pasante de automatización como Natalia Freire Soto. Cada candidato queda en el ámbito donde obtuvo su mejor puntaje. En este caso, Natalia Freire Soto quedará en el área TI, supervisada por Paula Benítez Mora.
+
+### Conclusión
+
+La selección de Natalia Freire Soto como pasante de automatización se basa en sus excelentes resultados en las evaluaciones y su capacidad para demostrar habilidades relevantes en el campo de la automatización. Se espera que Natalia Freire Soto aporte valiosa experiencia y conocimientos durante su pasantía.
+
+| Candidato | Área | Puntaje |
+| --- | --- | --- |
+| Natalia Freire Soto | TI | 90/100 |
+| Mariana López Cárdenas | TI | 65/100 |
+| Luis Ponce Arias | TI | 60/100 |
+
+Firmado con autorización,
+[Nombre del firmante]
+[Posición del firmante]

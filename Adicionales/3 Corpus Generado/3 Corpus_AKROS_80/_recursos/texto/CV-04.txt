@@ -1,0 +1,26 @@
+### Perfil
+
+Estudiante universitario en curso de Redes con interés en la configuración de infraestructura y el manejo de sistemas.
+
+### Formación académica
+
+- Sexto semestre, Instituto Universitario Ficticio de la Sierra
+  [Dato no disponible], [Dato no disponible]
+
+### Experiencia académica
+
+- Prácticas de configuración de equipos de red en el laboratorio:
+  - Levantamiento del inventario de equipos del laboratorio.
+  - Documentación de topologías en proyectos de curso.
+- Redes, inventario y configuración de infraestructura: prácticas de configuración de equipos de red en el laboratorio.
+
+### Experiencia laboral
+
+No tiene experiencia laboral formal.
+
+### Conocimientos
+
+- Redes y direccionamiento
+- Configuración de equipos de infraestructura
+- Inventorio de activos
+- Windows

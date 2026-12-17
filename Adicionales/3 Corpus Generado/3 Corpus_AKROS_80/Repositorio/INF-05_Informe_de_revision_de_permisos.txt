@@ -1,0 +1,39 @@
+INFORME DE REVISIÓN DE PERMISOS
+===============================
+Código: INF-05
+Fecha: 21 de octubre de 2026
+Elaborado por: Esteban Andrade Solís, Especialista de TI
+Revisión ejecutada: 20 de octubre de 2026
+Plan: PLA-05
+Registro: REG-05
+Resultado: 8 comprobaciones: 7 coinciden; 1 con diferencia
+
+
+ANTECEDENTES
+  - [PLA-05] Plan elaborado el 19 de octubre de 2026; la revisión se ejecutará el 20 de octubre de 2026.
+  - Alcance: los permisos de las cinco personas incorporadas el 17 de agosto (EMP-019 a EMP-023); la correspondencia entre el nuevo cargo de Jorge Medina y sus accesos; la comprobación de que el acceso temporal de Luis se figura en su cuenta.
+
+ACTUACIONES
+  - Se solicita retirar el acceso de Jorge Medina a una carpeta compartida de solicitudes de transporte de su cargo anterior, previa confirmación de Elena Sánchez Bravo.
+  - Se requiere autorización de Andrés Molina Castro para realizar la acción pendiente.
+
+RESULTADOS
+  - 8 comprobaciones realizadas según REG-05;
+  - 7 coinciden con los permisos autorizados;
+  - Los permisos de los cinco incorporados coinciden con los autorizados.
+  - El acceso temporal de Luis (SOL-05) no figura en su cuenta y sus permisos habituales se conservan.
+  - Diferencia encontrada: Jorge conserva el acceso a una carpeta compartida de solicitudes de transporte de su cargo anterior, que no figura entre los autorizados en SOL-04.
+
+LIMITACIONES
+  - Solo se revisaron las cuentas del alcance; no se revisó el resto de las cuentas.
+  - No se retiró ni modificó ningún acceso durante la revisión.
+
+EMISIÓN
+Informe elaborado por Esteban Andrade Solís, Especialista de TI. Sin firma auténtica.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Elaborado por (firma simulada)
+

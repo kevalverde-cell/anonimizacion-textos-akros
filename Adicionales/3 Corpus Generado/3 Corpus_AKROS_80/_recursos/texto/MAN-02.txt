@@ -1,0 +1,60 @@
+## 2. Objetivo
+El objetivo del Manual de Atención de TI de AKROS es proporcionar una guía clara y concisa para la atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos en las áreas de Tecnologías de la Información (TI) y Talento Humano (TH). Este manual busca lograr la eficiencia y la efectividad en la resolución de problemas tecnológicos, reduciendo el tiempo de respuesta y resolución de tickets.
+
+Al utilizar este manual, AKROS espera mejorar la calidad del servicio al personal y a los clientes, minimizando las interrupciones y garantizando la disponibilidad de los sistemas y equipos críticos. Además, se busca aumentar la confianza en la gestión de TI y TH, lo que contribuye a la eficiencia general de la empresa y a su competitividad en el mercado.
+
+## 3. Alcance
+El Manual de atención de TI de AKROS abarca la atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos en las áreas de Tecnologías de la Información (TI) y Talento Humano (TH). Los cargos cubiertos son:
+
+- Gerente de TI
+- Especialista de TI
+- Especialista de TI
+- Especialista en Automatización
+- Pasante de TI
+- Pasante de TI
+
+El proceso general cubre la atención de tickets y solicitudes de mantenimiento, diagnóstico y reparación de sistemas y equipos. Los procesos incluyen:
+
+- Registro y seguimiento de tickets
+- Diagnóstico y análisis de problemas
+- Realización de mantenimientos preventivos y correctivos
+- Gestión de equipos y accesos
+- Asignación y asignación de recursos
+
+Las áreas no cubiertas son la atención a solicitudes de Talento Humano, como contrataciones, capacitaciones y evaluaciones.
+
+## 4. Definiciones
+- Acceso: se refiere a la capacidad de una persona para acceder a un sistema, aplicación o recurso informático.
+- Automatización: es el proceso de implementar sistemas y procesos que permitan la ejecución de tareas sin intervención humana directa.
+- Diagnóstico: es el proceso de identificar y analizar los problemas o errores en los sistemas y aplicaciones para determinar su causa raíz.
+- Equipo: se refiere a cualquier dispositivo informático, hardware o software que se utiliza para ejecutar tareas específicas.
+- Gestión de accesos: es el proceso de controlar y regular la acceso a los sistemas, aplicaciones y recursos informáticos.
+- Mantenimiento: es el proceso de realizar revisiones periódicas y reparaciones en los equipos y sistemas para garantizar su funcionamiento adecuado.
+- Ticket: se refiere a un registro formalizado de un problema o solicitud de atención en un sistema o aplicación.
+- Tecnologías de la Información (TI): son las herramientas, sistemas y recursos informáticos utilizados para ejecutar tareas y procesos en una organización.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+- Registro del ticket: Se solicita al usuario que registre un ticket en el sistema de gestión de tickets de TI, indicando el problema o solicitud que tiene y la información relevante para su atención.
+
+1. El pasante de TI registra el ticket en el sistema de gestión de tickets de TI y asigna un número de ticket único.
+2. El especialista de TI revisa el registro del ticket y verifica la información proporcionada por el usuario.
+3. Se procede a diagnosticar el problema o solicitud, utilizando herramientas y técnicas de diagnóstico adecuadas para cada caso.
+4. El especialista de TI documenta los pasos tomados durante el diagnóstico en el registro del ticket.
+5. Se solicita al usuario que proporcione información adicional si es necesario, y se procede a realizar ajustes o reparaciones según sea necesario.
+6. Una vez finalizado el trabajo, el especialista de TI verifica que el problema o solicitud esté resuelto y actualiza el registro del ticket con la información de resolución.
+
+Se requiere el uso de los siguientes documentos y registros:
+- Registro del ticket
+- Diario de mantenimiento de TI
+
+[IMAGEN: captura_tickets]
+
+## 7. Autorizaciones y excepciones
+- Autorizaciones y excepciones
+
+El procedimiento de registro y atención de tickets requiere varias autorizaciones para garantizar la seguridad y eficiencia del sistema. Estas autorizaciones se otorgan por el Gerente de TI, quien es responsable de emitir los permisos necesarios.
+
+Para poder realizar una solicitud de autorización, el Especialista de TI debe presentar su petición ante el Gerente de TI, quien revisará la solicitud y emitirá el permiso correspondiente. Existen excepciones para ciertas situaciones, como la necesidad de urgentemente solucionar un problema técnico en un equipo o sistema crítico, o cuando se requiere acceso a información confidencial para realizar una tarea legítima. En estos casos, el Especialista de TI debe documentar la razón de la solicitud y obtener el permiso del Gerente de TI por adelantado.

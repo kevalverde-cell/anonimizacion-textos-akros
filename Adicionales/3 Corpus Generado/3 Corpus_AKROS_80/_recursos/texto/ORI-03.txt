@@ -1,0 +1,66 @@
+### 2.1 Objetivo
+
+El objetivo de la Guía de reporte de incidentes y uso de equipos es proporcionar una guía clara y concisa para que los usuarios puedan reportar fallas en los equipos de manera efectiva, recibir asistencia adecuada y cuidar el equipo asignado.
+
+### 2.2 Conceptos
+
+La siguiente sección describe los conceptos básicos relacionados con la Guía de reporte de incidentes y uso de equipos:
+
+*   Definición de Incidente: Un incidente es cualquier problema o falla que afecte el funcionamiento normal de un equipo.
+*   Categorías de Incidentes:
+    *   Fallas técnicas
+    *   Problemas de hardware
+    *   Problemas de software
+    *   Problemas de seguridad
+*   Urgencia: Los incidentes se clasifican según su urgencia, con prioridades de:
+    *   Alta
+    *   Media
+    *   Baja
+
+### 2.3 Ejemplos
+
+Los siguientes ejemplos ilustran cómo aplicar la Guía de reporte de incidentes y uso de equipos en diferentes situaciones:
+
+*   Ejemplo: Un usuario notifica a la mesa de ayuda de TI que su computadora no se enciende.
+    *   Equipo: Computadora
+    *   Qué pasó: No se enciende
+    *   Urgencia: Alta (necesita ser resuelto rápidamente)
+*   Ejemplo: Un usuario notifica a la mesa de ayuda de TI que su teléfono no conecta a Internet.
+    *   Equipo: Teléfono móvil
+    *   Qué pasó: No conecta a Internet
+    *   Urgencia: Media (puede esperar un poco más para ser resuelto)
+
+### 2.4 Recomendaciones
+
+Las siguientes recomendaciones se aplican cuando se reporta un incidente:
+
+*   Solicitar información: Se solicita al usuario que proporcione la siguiente información:
+    *   Equipo afectado
+    *   Qué pasó exactamente
+    *   Fecha y hora de la ocurrencia del incidente
+*   Asignar un ticket: La mesa de ayuda de TI asigna un ticket único para cada incidente.
+*   Diagnóstico: El especialista de TI realiza un diagnóstico para determinar la causa del incidente.
+*   Mantenimiento: Se realiza el mantenimiento necesario para solucionar el incidente.
+*   Cuidado del equipo: El usuario debe cuidar el equipo asignado y devolverlo o pedir uno prestado de acuerdo con las políticas establecidas.
+
+### 2.5 Procedimientos
+
+Los siguientes procedimientos se aplican cuando se reporta un incidente:
+
+1.  Solicitar información: Se solicita al usuario que proporcione la siguiente información:
+    *   Equipo afectado
+    *   Qué pasó exactamente
+    *   Fecha y hora de la ocurrencia del incidente
+2.  Asignar un ticket: La mesa de ayuda de TI asigna un ticket único para cada incidente.
+3.  Diagnóstico: El especialista de TI realiza un diagnóstico para determinar la causa del incidente.
+4.  Mantenimiento: Se realiza el mantenimiento necesario para solucionar el incidente.
+5.  Cuidado del equipo: El usuario debe cuidar el equipo asignado y devolverlo o pedir uno prestado de acuerdo con las políticas establecidas.
+
+### 2.6 Información adicional
+
+La siguiente información se proporciona al usuario que reporta un incidente:
+
+*   La fecha y hora en que se reportó el incidente
+*   El número del ticket asignado
+*   Las instrucciones para solucionar el problema
+*   La información de contacto de la mesa de ayuda de TI

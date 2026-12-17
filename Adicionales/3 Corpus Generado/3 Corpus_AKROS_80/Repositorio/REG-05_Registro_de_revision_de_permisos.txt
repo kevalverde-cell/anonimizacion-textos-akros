@@ -1,0 +1,32 @@
+REGISTRO DE REVISIÓN DE PERMISOS
+================================
+Código: REG-05
+Fecha: 20 de octubre de 2026
+Elaborado por: Esteban Andrade Solís, Especialista de TI
+Plan: PLA-05
+Corte: Al 20 de octubre de 2026
+Verifica: Camila Vera Ríos, Generalista de TH
+Resumen: 8 comprobaciones: 7 coinciden; 1 con diferencia
+
+
+CONTRASTE DE PERMISOS
+Persona y cuenta | Autorización | Permiso autorizado | Permiso observado | Resultado
+Mariana López Cárdenas (mariana.lopez@akros.example) | SOL-02; habilitación confirmada en COR-04 | Correo corporativo; sistema de tickets (perfil de registro); consulta de inventario de equipos | Los mismos | Coincide
+Luis Ponce Arias (luis.ponce@akros.example), permisos habituales | SOL-02; habilitación confirmada en COR-04 | Correo corporativo; repositorio documental de TH; consulta del registro de personal | Los mismos | Coincide
+Luis Ponce Arias (luis.ponce@akros.example), acceso temporal | SOL-05 (21 al 25 sep, hasta las 13:00); retiro confirmado en COR-05 | Carpeta de organización de la capacitación (temporal) | No figura: acceso retirado | Coincide
+Natalia Freire Soto (natalia.freire@akros.example) | SOL-02; habilitación confirmada en COR-04 | Correo corporativo; entorno de pruebas de automatización; repositorio de scripts | Los mismos | Coincide
+Tomás Aguirre Mendoza (tomas.aguirre@akros.example) | SOL-02; habilitación confirmada en COR-04 | Correo corporativo; consulta de inventario de equipos; herramienta de trabajo en EQ-020 (sin privilegios adicionales) | Los mismos | Coincide
+Victoria Ponce Salinas (victoria.ponce@akros.example) | SOL-02; habilitación confirmada en COR-04 | Correo corporativo; entorno de pruebas de software; registro de defectos (perfil de registro) | Los mismos | Coincide
+Jorge Medina López (jorge.medina@akros.example), cargo nuevo | SOL-04 (vigente desde el 4 sep) | Correo corporativo; despachos y recepciones; registro de inventario logístico | Los mismos | Coincide
+Jorge Medina López (jorge.medina@akros.example), cargo anterior | Sin autorización vigente para el nuevo cargo (SOL-04) | Ninguno | Carpeta compartida de solicitudes de transporte (cargo anterior) | Diferencia
+
+
+OBSERVACIONES
+La única diferencia es un acceso del cargo anterior de Jorge Medina que no figura entre los autorizados en SOL-04. La revisión solo la documenta: no retiró ni modificó ningún acceso. El acceso temporal de Luis Ponce no figura en su cuenta, y sus permisos habituales coinciden con los autorizados.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Elaborado por (firma simulada)
+

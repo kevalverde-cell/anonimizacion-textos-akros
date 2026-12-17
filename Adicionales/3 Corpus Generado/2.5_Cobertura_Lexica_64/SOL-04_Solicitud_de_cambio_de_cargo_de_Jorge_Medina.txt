@@ -1,0 +1,32 @@
+SOLICITUD DE CAMBIO DE CARGO DE JORGE MEDINA
+============================================
+Código: SOL-04
+Fecha: 1 de septiembre de 2026
+Solicitante: Elena Sánchez Bravo, Coordinadora de Logística
+Destinatario: Valeria Paredes León, Jefa de TH
+Colaborador: Jorge Medina López, Asistente de Logística
+Cargo actual: Asistente de Logística
+Cargo solicitado: Asistente de control logístico
+Fecha efectiva: 4 de septiembre de 2026
+Aprobación: Aprobada el 2 de septiembre de 2026 por Valeria Paredes León
+Estado: Aprobada
+
+
+SOLICITUD DE CAMBIO DE CARGO DE JORGE MEDINA (SOLICITUD)
+Justificación
+Jorge Medina López solicita un cambio de cargo para asistir a la función de asistente de control logístico, lo cual es necesario debido al creciente volumen de despachos y recepciones en la empresa. Esta posición le permitirá apoyar la coordinación de los procesos logísticos, mantener actualizado el registro de inventario y confirmar novedades con la coordinadora de la sección.
+Además, este cambio de cargo es necesario debido a las nuevas responsabilidades que Jorge Medina López ha adquirido en su función actual. La Coordinadora de Logística considera que esta posición le proporcionará una mejor oportunidad para contribuir al crecimiento y desarrollo de la empresa.
+
+ANTECEDENTES
+  - [MAN-01] Alcance del manual: selección de personal, revisión de requisitos de candidatos, novedades de personal, vacaciones y capacitación.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Elena Sánchez Bravo
+  Coordinadora de Logística - Solicita y valida (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Aprueba (firma simulada)
+

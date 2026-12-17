@@ -1,0 +1,19 @@
+### Antecedentes
+
+- [PER-01] Pasante de soporte, área TI, supervisa Esteban Andrade Solís.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: atender y registrar tickets de usuarios; hacer comprobaciones básicas de equipos y conectividad; apoyar el diagnóstico de fallas bajo supervisión; escalar lo que no pueda resolver.
+  - Conocimientos: Windows y paquete ofimático; nociones de programación básica.
+
+- [PER-02] Pasante de gestión documental, área TH, supervisa Camila Vera Ríos.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: organizar y archivar documentos del área; mantener hojas de seguimiento; apoyar el registro de personal; verificar que los expedientes estén completos.
+  - Conocimientos: Excel u hojas de cálculo en línea; organización de archivos; red.
+
+- [PER-03] Pasante de automatización, área TI, supervisa Paula Benítez Mora.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: apoyar la preparación de automatizaciones ficticias; escribir y probar scripts sencillos; documentar los flujos desarrollados.
+  - Conocimientos: Python u otro lenguaje; lógica de programación; manejo de archivos y datos.
+
+- [MAN-01] Alcance del manual: selección de personal, revisión de requisitos de candidatos, novedades de personal, vacaciones y capacitación.
+  - Es un documento general; no menciona personas ni casos concretos.

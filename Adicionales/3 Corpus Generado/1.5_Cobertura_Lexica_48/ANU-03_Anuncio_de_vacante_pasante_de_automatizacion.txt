@@ -1,0 +1,36 @@
+ANUNCIO DE VACANTE: PASANTE DE AUTOMATIZACIÓN
+=============================================
+Código: ANU-03
+Fecha: 5 de agosto de 2026
+Vacante: VAC-03
+Publicación: 5 de agosto de 2026
+Cierre de postulaciones: 7 de agosto de 2026
+Postulación: talento.humano@akros.example (simulado)
+
+
+PASANTE DE AUTOMATIZACIÓN
+
+FUNCIONES
+  - Apoyar la preparación de automatizaciones ficticias.
+  - Escribir y probar scripts sencillos para sistemas de automatización.
+  - Documentar los flujos desarrollados.
+
+REQUISITOS
+  - Estudiante de Sistemas o afín desde quinto semestre.
+  - Conocimiento de Python u otro lenguaje.
+  - Bases en lógica de programación.
+  - Manejo de archivos y datos.
+
+HORARIO Y MODALIDAD
+  - Horario: 09:00 a 13:00.
+  - Modalidad: Pasantía media jornada.
+
+CÓMO POSTULAR
+Se solicita que se envíen el currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Publica (firma simulada)
+

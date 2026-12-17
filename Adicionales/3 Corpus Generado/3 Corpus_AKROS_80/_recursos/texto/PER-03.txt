@@ -1,0 +1,15 @@
+### Objetivo del puesto
+
+Reforzar el soporte de TI, la gestión documental de TH y las automatizaciones de TI con apoyo de pasantes supervisados.
+
+### Funciones
+- Apoyar la preparación de automatizaciones ficticias.
+- Escribir y probar scripts sencillos relacionados con automatización de procesos.
+- Documentar los flujos desarrollados.
+
+### Formación y conocimientos
+- Estudiante de Sistemas o afín, desde quinto semestre.
+- Conocimientos en:
+  - Python u otro lenguaje.
+  - Lógica de programación.
+  - Manejo de archivos y datos.

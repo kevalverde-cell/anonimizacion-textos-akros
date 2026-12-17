@@ -1,0 +1,40 @@
+### Solicitud de accesos para nuevos pasantes (Solicitud)
+
+### Antecedentes
+
+| Documento | Fecha de creación | Fecha de aprobación |
+|-----------|-------------------|--------------------|
+| PER-01    | [Fecha no disponible] | 14 de agosto de 2026 |
+| PER-02    | [Fecha no disponible] | 14 de agosto de 2026 |
+| PER-03    | [Fecha no disponible] | 14 de agosto de 2026 |
+
+### Personas involucradas
+
+*   Camila Vera Ríos, Generalista de TH
+*   Andrés Molina Castro, Gerente de TI
+*   Esteban Andrade Solís, Especialista de TI
+*   Paula Benítez Mora, Especialista en Automatización
+
+### Objetivo del procedimiento
+
+El objetivo del Manual de Coordinación TH-TI es proporcionar una guía clara y concisa para garantizar la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI) en la incorporación y desvinculación de personal.
+
+### Justificación
+
+La solicitud de accesos de los tres pasantes se ha realizado con el objetivo de garantizar que cada uno de ellos tenga acceso a las herramientas y sistemas necesarios para realizar sus funciones de manera efectiva. La coordinación entre TH y TI es fundamental para asegurar la integridad de los procesos y evitar problemas en la incorporación o desvinculación de personal.
+
+### Procedimiento
+
+1.  Se solicita a cada responsable que apruebe el acceso del pasante bajo su supervisión.
+2.  Se solicita a TI que autorice finalmente el acceso al pasante.
+3.  El acceso se considera aprobado una vez que los pasantes hayan cumplido con las condiciones de seguridad y privacidad establecidas por la empresa.
+
+### Condiciones
+
+*   Los accesos rigen desde el ingreso, el 17 de agosto de 2026, de 09:00 a 13:00.
+*   Cada responsable aprobó los accesos de su pasante y TI dio la autorización final.
+*   El procedimiento se sigue en el Manual de Coordinación TH-TI.
+
+### Firma
+
+Firmado el 14 de agosto de 2026.

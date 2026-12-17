@@ -1,0 +1,37 @@
+## Fundamento de la decisión
+
+La selección del pasante de infraestructura para esta oportunidad se basa en un conjunto de criterios que evalúan la capacidad, el conocimiento y las habilidades de cada candidato. En primer lugar, es importante considerar los puntajes obtenidos por cada uno de los candidatos en la prueba de infraestructura, donde Tomás Aguirre Mendoza obtuvo un puntaje de 92/100, seguido de Mariana López Cárdenas con 70/100 y Luis Ponce Arias con 62/100.
+
+Sin embargo, el puntaje es solo una parte del proceso de selección. También se consideran los resultados de las entrevistas realizadas a cada uno de los candidatos, donde Tomás Aguirre Mendoza destacó en la soporte, con un puntaje de 80/100, mientras que Luis Ponce Arias obtuvo el resultado más bajo en este aspecto.
+
+Además, se analiza la correspondencia de cada candidato con las funciones del perfil PER-04, lo cual es fundamental para desempeñar el puesto de pasante de infraestructura. En este sentido, Tomás Aguirre Mendoza demostró una mayor afinidad con estas funciones, lo que sugiere que tiene las habilidades y conocimientos necesarios para cumplir con los objetivos del perfil.
+
+En resumen, la selección de Tomás Aguirre Mendoza se basa en un conjunto de criterios que incluyen el puntaje en la prueba de infraestructura, los resultados de las entrevistas y la correspondencia con las funciones del perfil PER-04. Aunque otros candidatos también presentaron habilidades y conocimientos valiosos, Tomás Aguirre Mendoza se destaca como el candidato más adecuado para este puesto.
+
+| Candidato | Puntaje en prueba de infraestructura | Resultados de entrevista | Correspondencia con funciones del perfil PER-04 |
+| --- | --- | --- | --- |
+| Tomás Aguirre Mendoza | 92/100 | Soporte: 80/100, Gestión documental: 72/100, Automatización: 65/100 | Alta correspondencia con las funciones del perfil |
+| Mariana López Cárdenas | 70/100 | Soporte: 75/100, Gestión documental: 70/100, Automatización: 90/100 | Baja correspondencia con las funciones del perfil |
+| Luis Ponce Arias | 62/100 | Soporte: 68/100, Gestión documentEvaluación de la Evaluación
+
+- Mariana López Cárdenas
+  - Alta correspondencia con las funciones del perfil (65/100)
+  - Soporte: 75/100
+  - Gestión documental: 70/100
+  - Automatización: 90/100
+
+Sugerencias para Mejora
+
+- Se solicita que se revisen los resultados de la automatización para asegurar una mayor precisión en el proceso.
+- Se recomienda realizar un seguimiento periódico sobre la gestión documental.
+
+- Luis Ponce Arias
+  - Baja correspondencia con las funciones del perfil (62/100)
+  - Soporte: 68/100
+  - Gestión documental: [dato no disponible]
+  - Automatización: [dato no disponible]
+
+Quedan pendientes
+
+- Se procede a revisar y actualizar la información de gestión documental para Luis Ponce Arias.
+- Se solicita que se remita un informe detallado sobre el estado actual de la automatización.

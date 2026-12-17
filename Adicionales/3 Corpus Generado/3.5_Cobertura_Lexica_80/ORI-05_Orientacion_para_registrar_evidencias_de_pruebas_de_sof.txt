@@ -1,0 +1,36 @@
+ORIENTACIÓN PARA REGISTRAR EVIDENCIAS DE PRUEBAS DE SOFTWARE
+============================================================
+Código: ORI-05
+Fecha: 14 de agosto de 2026
+Elaborado por: Paula Benítez Mora, Especialista en Automatización
+
+
+2.1 OBJETIVO
+El objetivo principal de este manual es proporcionar una guía clara y concisa para la implementación y mantenimiento del control de accesos y manejo de datos en pruebas de software, sin incorporar información personal innecesaria.
+
+2.2 CONCEPTOS
+Una evidencia de prueba es un conjunto de datos que describen un caso específico, incluyendo los pasos a seguir para reproducir el problema o resultado esperado, así como las capturas de pantalla relevantes. La evidencia debe contener solo los datos mínimos necesarios para reproducir el error o resultado, sin incluir información personal como nombres, correos electrónicos, documentos de identidad, datos de nómina ni credenciales.
+
+2.3 EJEMPLOS COTIDIANOS
+  - Un pasante de pruebas de software encuentra un error en una aplicación que no se puede reproducir sin acceder a la cuenta de usuario de un empleado específico. En este caso, el pasante debe capturar solo la pantalla del error y los pasos para reproducirlo sin incluir la información de acceso de la cuenta.
+  - Un pasante de pruebas de software encuentra un problema con una función que requiere datos de prueba ficticios. En este caso, el pasante puede utilizar datos de prueba ficticios en lugar de datos reales.
+
+2.4 RECOMENDACIONES
+1.  Registros: Las evidencias deben ser guardadas en un lugar seguro y accesible solo para aquellos que necesiten revisarlas.
+2.  Nombrado: Las evidencias deben tener un nombre claro y conciso, indicando el caso o problema que se está tratando de reproducir.
+3.  Retiro de datos personales: Si una evidencia ya contiene información personal, debe ser retirada y avisar a la supervisora Paula Benítez Mora.
+
+2.5 USO DE DATOS DE PRUEBA FICTICIOS
+  - Cuando no se tienen datos reales para reproducir un caso o problema.
+  - Para proteger la privacidad de los empleados y usuarios que no están involucrados en el problema.
+
+2.6 RECORTAR O DIFUMINAR CAPTURAS
+  - Para evitar mostrar información personal como nombres, correos electrónicos, documentos de identidad, datos de nómina ni credenciales.
+  - Debe ser lo suficientemente claro para que se pueda entender el problema sin necesidad de acceder a la información personal.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Elaborado por (firma simulada)
+

@@ -1,0 +1,52 @@
+INFORME JURÍDICO SOBRE ANTECEDENTES PENALES
+===========================================
+Código: INF-01
+Fecha: 6 de agosto de 2026
+Elaborado por: Ricardo Salazar Peña, Asesor legal
+Consulta de: Valeria Paredes León, Jefa de TH
+Asunto: Pertinencia de solicitar antecedentes penales a postulantes a pasantía
+
+
+INFORME JURÍDICO SOBRE PERTINENCIA DE SOLICITAR ANTECEDENTES PENALES
+
+1. ANTECEDENTES
+  - Documento previo: [PER-01] Pasante de soporte, área TI, supervisa Esteban Andrade Solís.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: atender y registrar tickets de usuarios; hacer comprobaciones básicas de equipos y conectividad; apoyar el diagnóstico de fallas bajo supervisión; escalar lo que no pueda resolver.
+  - Documento previo: [PER-02] Pasante de gestión documental, área TH, supervisa Camila Vera Ríos.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: organizar y archivar documentos del área; mantener hojas de seguimiento; apoyar el registro de personal; verificar que los expedientes estén completos.
+  - Documento previo: [PER-03] Pasante de automatización, área TI, supervisa Paula Benítez Mora.
+  - Formación: estudiante de Sistemas o afín, desde quinto semestre.
+  - Funciones: apoyar la preparación de automatizaciones ficticias; escribir y probar scripts sencillos; documentar los flujos desarrollados.
+
+2. ACTUACIONES
+  - Se realizó una consulta de TH sobre la pertinencia de solicitar antecedentes penales para las pasantías en cuestión.
+  - Se evaluaron los requisitos de formación y las referencias académicas de cada pasante.
+  - Se compararon estos datos con los antecedentes penales de cada uno.
+
+3. RESULTADOS
+  - No se considera pertinente solicitar antecedentes penales para estas pasantías, porque:
+  - Los perfiles de trabajo no lo exigen y los requisitos de formación son adecuados.
+  - Las referencias académicas demuestran la idoneidad de cada pasante.
+
+4. LIMITACIONES
+  - No se tiene información sobre el historial penal de los pasantes en cuestión.
+  - No se ha solicitado antecedentes penales previamente para estas pasantías.
+
+5. CONCLUSIONES
+  - Se concluye que no es necesario solicitar antecedentes penales para las pasantías en cuestión, debido a la idoneidad de los perfiles y requisitos de formación.
+  - Se recomienda seguir este enfoque para futuras pasantías.
+Firma:
+Ricardo Salazar Peña
+Asesor Legal
+
+EMISIÓN
+Informe ficticio emitido por Ricardo Salazar Peña, Asesor legal. Sin firma auténtica.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Ricardo Salazar Peña
+  Asesor legal - Elaborado por (firma simulada)
+

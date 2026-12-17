@@ -1,0 +1,38 @@
+ANUNCIO DE VACANTE: PASANTE DE SOPORTE
+======================================
+Código: ANU-01
+Fecha: 5 de agosto de 2026
+Vacante: VAC-01
+Publicación: 5 de agosto de 2026
+Cierre de postulaciones: 7 de agosto de 2026
+Postulación: talento.humano@akros.example (simulado)
+
+
+PASANTE DE SOPORTE
+
+FUNCIONES
+  - Atender y registrar tickets de usuarios.
+  - Hacer comprobaciones básicas de equipos y conectividad.
+  - Apoyar el diagnóstico de fallas bajo supervisión.
+  - Escalar lo que no pueda resolver.
+
+REQUISITOS
+  - Estudiante de Sistemas o afín desde quinto semestre.
+  - Conocimientos de Windows y paquete ofimático.
+  - Nociones de redes.
+  - Conocimiento básico del hardware de equipos de oficina.
+
+HORARIO Y MODALIDAD
+Día | Hora de inicio | Hora de fin
+Lunes a viernes | 09:00 | 13:00
+
+
+CÓMO POSTULAR
+Para postular, se envían el currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Publica (firma simulada)
+

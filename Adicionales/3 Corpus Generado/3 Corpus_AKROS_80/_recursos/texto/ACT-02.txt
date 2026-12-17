@@ -1,0 +1,8 @@
+### 2. Objetivo
+
+El objetivo principal del Plan de Mantenimiento del Equipo EQ-028 es garantizar la continuidad del trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento y reparación del equipo.
+
+### 2. Recursos
+
+- Diego Romero Silva, Pasante de TI
+- Fernando Acosta Véliz, Analista de Finanzas

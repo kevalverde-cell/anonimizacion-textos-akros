@@ -1,0 +1,45 @@
+INFORME DE MANTENIMIENTO DEL EQUIPO EQ-028
+==========================================
+Código: INF-02
+Fecha: 25 de septiembre de 2026
+Elaborado por: Sofía Delgado Núñez, Especialista de TI
+Equipo: EQ-028
+Usuario: Fernando Acosta Véliz, Analista de Finanzas
+Ticket asociado: TIC-01
+
+
+ANTECEDENTES
+  - Sofía Delgado Núñez, Especialista de TI, diagnosticó falla de encendido intermitente.
+  - Fernando Acosta Véliz reportó el 21 de septiembre de 2026 que el EQ-028 se apagaba solo.
+  - Se solicita ticket [TIC-01] para registro del problema.
+  - Se realizó mantenimiento del 22 de septiembre, con la participación de Diego Romero Silva, Pasante de TI.
+  - Fernando recibió el EQ-041 en préstamo.
+
+ACTUACIONES
+Fecha | Acción | Responsable
+21 sep | Reporte de falla del equipo EQ-028 | Fernando Acosta Véliz
+21 sep | Registro del ticket [TIC-01] | Mateo (no disponible)
+22 sep | Inicio del mantenimiento del EQ-028 | Sofía Delgado Núñez
+22 sep | Participación de Diego Romero Silva, Pasante de TI | Diego Romero Silva
+25 sep | Terminación del mantenimiento y pruebas | Sofía Delgado Núñez
+
+
+RESULTADOS
+  - Se realizó mantenimiento completo del equipo EQ-028.
+  - Pruebas de funcionamiento superadas sin problemas.
+  - Se devolvió el EQ-041 y se entregó el EQ-028.
+
+LIMITACIONES
+  - No se realizaron las pruebas previstas en el plan del 21 de septiembre (PLA-03).
+  - No se resolvieron los problemas de ventilación y limpieza interna.
+  - Se solicita [TIC-01] para registro del problema, pero no se ha proporcionado información adicional.
+
+CONCLUSIONES
+La falla del equipo EQ-028 con apagón intermitente ha sido diagnosticada y reparada. Sin embargo, se identificaron algunas limitaciones en el mantenimiento realizado, como la falta de pruebas previstas y problemas de ventilación y limpieza interna. Se recomienda seguir evaluando y mejorando los procedimientos de mantenimiento para evitar futuras interrupciones en la continuidad del trabajo.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Elaborado por (firma simulada)
+

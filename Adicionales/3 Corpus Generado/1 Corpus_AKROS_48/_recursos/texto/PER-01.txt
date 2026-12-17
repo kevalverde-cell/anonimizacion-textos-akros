@@ -1,0 +1,19 @@
+### Objetivo del puesto
+
+El objetivo principal del pasante de soporte es apoyar al equipo de TI en la gestión de tickets de usuarios, comprobaciones básicas de equipos y conectividad, diagnóstico de fallas bajo supervisión, y escalado de problemas que no puedan ser resueltos por el personal técnico.
+
+### Funciones
+
+- Atender y registrar tickets de usuarios.
+- Hacer comprobaciones básicas de equipos y conectividad.
+- Apoyar el diagnóstico de fallas bajo supervisión.
+- Escalar lo que no pueda resolver.
+
+### Formación y conocimientos
+
+El pasante de soporte debe tener una formación en Sistemas o afín, desde quinto semestre. Los conocimientos previstos son:
+- Windows y paquete ofimático.
+- Nociones de redes.
+- Hardware de equipos de oficina.
+
+No se exige experiencia laboral; cuenta la experiencia académica.

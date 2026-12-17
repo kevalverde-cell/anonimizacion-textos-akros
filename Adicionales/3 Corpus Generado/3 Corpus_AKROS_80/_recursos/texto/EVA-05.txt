@@ -1,0 +1,26 @@
+### Entrevista
+
+- Se realizó una entrevista con Victoria Ponce Salinas el 10 de agosto de 2026.
+- La entrevista se llevó a cabo en la sede central de AKROS, en la sala de reuniones de TI.
+- Participaron Camila Vera Ríos, Generalista de TH, y Esteban Andrade Solís, Especialista de TI.
+- Victoria Ponce Salinas presentó su currículum y respondió preguntas sobre sus conocimientos y habilidades relacionadas con las cinco vacantes.
+
+### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+| --- | --- |
+| Soporte | 73/100 |
+| Gestión documental | 78/100 |
+| Automatización | 84/100 |
+| Infraestructura | 69/100 |
+| Pruebas de software | 94/100 |
+
+- Se realizaron cinco ejercicios durante la entrevista, que se evaluaron en función de los puntajes obtenidos.
+- El mejor resultado fue en pruebas de software, con un puntaje del 94%.
+- El resultado más bajo fue en infraestructura, con un puntaje del 69%.
+
+### Observaciones
+
+- Se observó que Victoria Ponce Salinas tiene experiencia académica en casos de prueba, documentación de errores y verificación de aplicaciones.
+- También se notó que tiene conocimientos básicos en Windows y paquetes ofimáticos.
+- La pasantía de soporte y la pasantía de gestión documental muestran habilidades en atención al usuario y organización de archivos.

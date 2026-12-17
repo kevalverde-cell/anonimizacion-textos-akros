@@ -1,0 +1,60 @@
+EVALUACIÓN INTEGRADA DE LUIS PONCE ARIAS
+========================================
+Código: EVA-02
+Fecha: 12 de agosto de 2026
+Evaluado: Luis Ponce Arias
+Fecha y hora: 12 de agosto de 2026, 09:00
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización)
+Vacantes consideradas: VAC-01, VAC-02 y VAC-03
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 68/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 85/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 60/100
+
+
+EVALUACIÓN INTEGRADA DE LUIS PONCE ARIAS
+
+ENTREVISTA
+Luis Ponce Arias se presentó ante la comisión compuesta por Esteban Andrade Solís, Especialista de TI, y Camila Vera Ríos, Generalista de TH. La entrevista abordó su experiencia académica, habilidades y conocimientos en relación con las vacantes de soporte, gestión documental y automatización.
+Durante la entrevista, se destacaron sus conocimientos en Excel u hojas de cálculo en línea, organización de archivos y redacción de documentos. También se mencionó su experiencia en proyectos de curso con hojas de cálculo, organización de información y elaboración de documentación de trabajos grupales.
+Luis Ponce Arias destacó que su interés en las vacantes se debe a sus habilidades académicas y experiencia que puede contribuir significativamente al equipo de AKROS. Sin embargo, no se mencionaron específicamente las razones por las que considera que es el candidato adecuado para cada posición.
+
+EVIDENCIAS DE LAS PRUEBAS
+Ámbito | Puntaje
+Soporte | 68/100
+Gestión documental | 85/100
+Automatización | 60/100
+
+Se realizaron tres ejercicios: soporte, gestión documental y automatización. Los resultados fueron los siguientes:
+  - Soporte: Luis Ponce Arias obtuvo un puntaje de 68/100 en el ejercicio de soporte. En este ejercicio se le pidió que resolviera problemas básicos de conectividad y diagnóstico de fallas. Aunque no demostró una gran habilidad técnica, logró resolver algunos problemas con la ayuda del supervisor.
+  - Gestión documental: Luis Ponce Arias obtuvo un puntaje de 85/100 en el ejercicio de gestión documental. En este ejercicio se le pidió que organizar y archivara documentos del área. Demostró una gran habilidad en la organización y seguimiento de documentos, lo que sugiere que podría ser un buen candidato para esta posición.
+  - Automatización: Luis Ponce Arias obtuvo un puntaje de 60/100 en el ejercicio de automatización. En este ejercicio se le pidió que resolviera problemas relacionados con la automatización de procesos. Aunque no demostró una gran habilidad en esta área, logró resolver algunos problemas con la ayuda del supervisor.
+
+OBSERVACIONES
+En general, Luis Ponce Arias demostró habilidades académicas y conocimientos relevantes para las vacantes de soporte, gestión documental y automatización. Sin embargo, también se destacaron algunas áreas en las que necesita mejorar, como la habilidad técnica en el ejercicio de soporte y la automatización.
+Se quedan pendientes:
+  - Seguir evaluando a otros candidatos.
+  - Realizar una segunda entrevista con los candidatos que hayan demostrado las mejores habilidades.
+  - Tomar una decisión final sobre la selección del pasante.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Luis Ponce Arias
+  Pasante de gestión documental de TH - Evaluado (firma simulada)
+

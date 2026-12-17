@@ -1,0 +1,70 @@
+## 2. Objetivo
+El objetivo del Manual de Coordinación TH–TI de AKROS es proporcionar una guía clara y concisa para la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI), con el fin de garantizar la incorporación y desvinculación de personal de manera ordenada y eficiente.
+
+El manual busca lograr un enfoque integral en la gestión del talento humano, asegurando que las necesidades de TI estén alineadas con las demandas de TH. De esta manera, se reduce el riesgo de errores y se maximiza el valor de los recursos humanos y tecnológicos de AKROS. El manual también ofrece beneficios a la empresa, como una mejor gestión del personal, una mayor eficiencia en la incorporación y desvinculación de empleados, y una reducción de costos relacionados con la falta de coordinación.
+
+## 3. Alcance
+La coordinación entre Talento Humano (TH) y Tecnologías de la Información (TI) se enfoca en la gestión de la incorporación y desvinculación de personal relacionada con cuentas, accesos y equipos. Este proceso abarca las siguientes áreas:
+
+- Cuentas: gestión de acceso a sistemas y aplicaciones.
+- Accesos: configuración de permisos y roles para los empleados.
+- Equipos: asignación y devolución de dispositivos tecnológicos.
+
+El alcance de este manual cubre la coordinación entre TH y TI en los siguientes procesos:
+
+- Incorporación de personal: se establecen cuentas, accesos y equipos para los nuevos empleados.
+- Desvinculación de personal: se procede a la eliminación de cuentas, accesos y equipos cuando un empleado deja la empresa.
+- Actualización de permisos y roles: se revisan y actualizan los permisos y roles de los empleados en función de sus cambios de cargo o responsabilidades.
+
+Se quedan fuera de este alcance las siguientes áreas:
+
+- Gestión general de personal (contrataciones, remuneraciones, etc.).
+- Desarrollo y implementación de políticas y procedimientos.
+- Mantenimiento y actualización del software y hardware.
+
+## 4. Definiciones
+- Cuentas: Se refiere a la gestión de información personal y laboral de los empleados, incluyendo datos de contratación, vacaciones, pagos y otros beneficios.
+- Accesos: Se entiende como el proceso de configuración y asignación de permisos y autorizaciones para acceder a sistemas informáticos y aplicaciones de la empresa.
+- Equipo: En este contexto, se refiere a los dispositivos y herramientas tecnológicas utilizadas por los empleados para realizar sus tareas diarias.
+- Contrato: Se entiende como el acuerdo laboral formalizado entre AKROS y un empleado, que establece las condiciones de trabajo, salarios y beneficios.
+- Vacaciones: Se refiere al período de tiempo en el que se permite a los empleados descansar y reponer energías, con la debida autorización previa.
+- Pagos: Se entiende como el proceso de distribución de compensaciones económicas a los empleados por sus servicios prestados a AKROS.
+- Permisos: Se refiere al período de tiempo en el que se permite a los empleados ausentarse del trabajo debido a causas legítimas, con la debida autorización previa.
+- Sustitución: Se entiende como el proceso por el cual un empleado es reemplazado temporal o definitivamente por otro empleado en una posición similar.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita información sobre las necesidades de personal en relación con cuentas, accesos y equipos a través de un formulario específico para este propósito.
+
+2. El Gerente de TH y el Gerente de TI se reúnen para analizar la información recibida y determinar los ajustes necesarios en la configuración de acceso y cuentas para el personal solicitado.
+
+3. Se procede a actualizar los registros de cuenta y acceso en el sistema de gestión de recursos humanos, utilizando el documento "Registro de Actualización de Cuentas y Accesos".
+
+4. El Generalista de TH se encarga de verificar que todos los equipos asignados al personal sean adecuados para sus necesidades y se procede a actualizar el registro de equipo en el sistema de gestión de recursos humanos, utilizando el documento "Registro de Actualización de Equipos".
+
+5. Se solicita la aprobación del Gerente de TI antes de realizar cualquier cambio en la configuración de acceso o en los registros de cuenta y equipo.
+
+6. El Pasante de TI se encarga de implementar los cambios solicitados y verificar que todo esté funcionando correctamente, utilizando el documento "Registro de Implementación".
+
+7. Se procede a generar un informe detallado sobre el proceso de actualización y se envía al Gerente de TH y al Gerente de TI para su revisión y aprobación.
+
+[IMAGEN: diagrama_flujo]
+
+## 7. Autorizaciones y excepciones
+- Autorizaciones y excepciones
+
+Para realizar cualquier operación relacionada con la incorporación o desvinculación de personal, es necesario obtener las siguientes autorizaciones:
+
+| Autorización | Descripción | Emisor |
+| --- | --- | --- |
+| Autorización de Incorporación | Se solicita para la contratación de un nuevo empleado. | Gerente de TH o Gerente de TI |
+| Autorización de Acceso | Se requiere para otorgar acceso a sistemas y aplicaciones. | Gerente de TI |
+| Autorización de Equipo | Se procede a para la asignación de equipo al personal. | Generalista de TH |
+
+Se admiten las siguientes excepciones, que deben ser documentadas en el procedimiento correspondiente:
+
+- Excepción de Urgencia: En casos de emergencia, se puede realizar una operación sin autorización previa, siempre y cuando se documente la razón y se notifique a los responsables inmediatos. Se requiere la firma del Gerente de TH o el Gerente de TI.
+- Excepción de Personal Autorizado: En casos en los que el personal ya tenga acceso a sistemas y aplicaciones, se puede otorgar un nuevo equipo sin autorización previa, siempre y cuando se documente la razón y se notifique a los responsables inmediatos. Se requiere la firma del Gerente de TI.
+- Excepción de Procedimiento: En casos en los que se deba realizar una operación diferente al establecido en el procedimiento, se puede hacer sin autorización previa siempre que se documente la razón y se notifique a los responsables inmediatos. Se requiere la firma del Gerente de TH o el Gerente de TI.

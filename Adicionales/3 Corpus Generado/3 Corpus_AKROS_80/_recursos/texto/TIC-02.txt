@@ -1,0 +1,14 @@
+### 2.1 Problema
+
+El equipo de Jorge Medina López no se conecta a la red de la oficina.
+
+### 2.2 Acciones realizadas
+28 sep | Mateo Cabrera Flores registra el ticket TIC-02 y realiza comprobaciones básicas (cable, adaptador, reinicio) sin éxito.
+28 sep | Mateo Cabrera Flores hace una llamada telefónica a Jorge Medina López para confirmar los síntomas del problema y obtener más información sobre el equipo que no se conecta a la red.
+
+### 2.3 Acciones realizadas
+28 sep | Sofía Delgado Núñez asciende el ticket TIC-02 y realiza una revisión de la configuración de red para detectar posibles causas del problema.
+28 sep | Sofía Delgado Núñez ajusta la configuración de red incorrecta y confirma con Jorge Medina López que ya se puede acceder a sus aplicaciones.
+
+### 2.4 Resolución
+El ticket TIC-02 se cierra el día mismo de su reporte, después de que Sofía Delgado Núñez resolvió el problema de la configuración de red incorrecta.

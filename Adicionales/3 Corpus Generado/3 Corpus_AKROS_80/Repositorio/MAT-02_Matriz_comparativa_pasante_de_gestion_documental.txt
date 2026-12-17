@@ -1,0 +1,35 @@
+MATRIZ COMPARATIVA: PASANTE DE GESTIÓN DOCUMENTAL
+=================================================
+Código: MAT-02
+Fecha: 13 de agosto de 2026
+Vacante: VAC-02 - Pasante de gestión documental
+Supervisor: Camila Vera Ríos, Generalista de TH
+Fuente de los puntajes: EVA-01, EVA-02 y EVA-03
+
+
+COMPARACIÓN
+Candidato | Puntaje en gestión documental | Posición
+Luis Ponce Arias | 85/100 | 1.º
+Mariana López Cárdenas | 72/100 | 2.º
+Natalia Freire Soto | 70/100 | 3.º
+
+
+FUNDAMENTO DE LA DECISIÓN
+La selección del pasante de gestión documental se basa en las evaluaciones realizadas durante las entrevistas y ejercicios, que fueron fundamentales para determinar el desempeño de cada candidato. Los puntajes obtenidos por cada uno de ellos en cada área (soporte, gestión documental y automatización) fueron evaluados en conjunto para determinar su capacidad general en la función.
+En este sentido, es importante destacar que Luis Ponce Arias obtuvo los mejores resultados en la prueba de gestión documental, con un puntaje del 85/100. Además, aunque Mariana López Cárdenas y Natalia Freire Soto también presentaron desempeños sólidos, sus puntajes fueron menores en comparación con Luis Ponce Arias.
+Por otro lado, los resultados de automatización fueron significativamente más altos para el candidato Luis Ponce Arias, con un puntaje del 90/100. Esto sugiere que tiene una gran capacidad para aplicar conocimientos en este área.
+En conclusión, la selección del pasante de gestión documental se basa en los resultados obtenidos durante las evaluaciones y ejercicios, que muestran a Luis Ponce Arias como el candidato más adecuado para esta función.
+
+DECISIÓN
+Se selecciona a Luis Ponce Arias para la vacante VAC-02 (Pasante de gestión documental, supervisa Camila Vera Ríos). Ingreso previsto: 17 de agosto de 2026, de 09:00 a 13:00.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Supervisor (firma simulada)
+

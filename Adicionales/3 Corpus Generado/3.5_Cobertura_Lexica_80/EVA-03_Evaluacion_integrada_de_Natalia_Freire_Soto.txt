@@ -1,0 +1,55 @@
+EVALUACIÓN INTEGRADA DE NATALIA FREIRE SOTO
+===========================================
+Código: EVA-03
+Fecha: 12 de agosto de 2026
+Evaluado: Natalia Freire Soto
+Fecha y hora: 12 de agosto de 2026, 10:30
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización)
+Vacantes consideradas: VAC-01, VAC-02 y VAC-03
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 75/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 70/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 90/100
+
+
+EVALUACIÓN INTEGRADA DE NATALIA FREIRE SOTO (EVALUACIÓN)
+
+ENTREVISTA
+  - Se procede a realizar la entrevista con Natalia Freire Soto, pasante en soporte y gestión documental.
+  - La entrevista se llevó a cabo el 12 de agosto de 2026, y se abordaron los siguientes temas:
+  - Soporte: se discutió su experiencia como pasante de soporte en la área TI, y cómo ha aplicado sus conocimientos para resolver problemas básicos. Se enfatizó la importancia de la atención al usuario y la comunicación efectiva.
+  - Gestión documental: se exploraron sus habilidades en la organización y archivamiento de documentos, así como su experiencia en el mantenimiento de hojas de seguimiento y registro de personal.
+  - Automatización: se discutió su interés en programación y automatización, y cómo ha aplicado estas habilidades en proyectos académicos. Se enfatizó la importancia de la creatividad y la resolución de problemas en este ámbito.
+
+EVIDENCIAS DE LAS PRUEBAS
+Ámbito | Puntaje
+Soporte | 75/100
+Gestión documental | 70/100
+Automatización | 90/100
+
+Se considera que Natalia Freire Soto ha demostrado habilidades sólidas en la automatización, lo que se refleja en su puntaje más alto. Por otro lado, su resultado más bajo en gestión documental sugiere que necesita trabajar en la organización y el mantenimiento de documentos.
+
+OBSERVACIONES
+Se queda pendiente la evaluación de Natalia Freire Soto para determinar si es apta para las vacantes solicitadas. Se recomienda realizar una segunda entrevista o pruebas adicionales para evaluar su habilidad en soporte y gestión documental.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Natalia Freire Soto
+  Pasante de automatización de TI - Evaluado (firma simulada)
+

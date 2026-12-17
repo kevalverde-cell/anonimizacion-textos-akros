@@ -1,0 +1,21 @@
+### Solicitud de acceso temporal de Luis Ponce a la documentación de capacitación
+
+#### Objetivo
+Se solicita el acceso temporal de Luis Ponce a la documentación de capacitación, con el fin de apoyar en la organización de la misma.
+
+#### Justificación
+La capacitación del 24 de septiembre de 2026 está prevista para ser llevada a cabo por los tres pasantes, incluyendo al propio Luis Ponce. Para garantizar su participación activa y eficiente en el proceso, se requiere acceso a la documentación relacionada con la capacitación. Este acceso estará limitado solo a la carpeta de organización de la capacitación, sin incluir expedientes laborales completos o información de nómina.
+
+#### Alcance
+- El acceso rige del 21 al 25 de septiembre de 2026 y vence el 25 de septiembre a las 13:00.
+- Solo se accederá a la carpeta de organización de la capacitación; no incluye expedientes laborales completos, información de nómina ni privilegios de administración.
+- Sus permisos habituales no cambian.
+
+#### Procedimientos
+Se procede a utilizar los procedimientos MAN-04 y MAN-05 para el manejo de la documentación relacionada con la capacitación.
+
+#### Autorización
+La solicitud ha sido aprobada por Camila Vera Ríos, supervisora de Luis Ponce, el mismo día en que se presentó. Andrés Molina Castro, Gerente de TI, autoriza el acceso temporal.
+
+#### Vencimiento
+El acceso temporal vence el 25 de septiembre a las 13:00.

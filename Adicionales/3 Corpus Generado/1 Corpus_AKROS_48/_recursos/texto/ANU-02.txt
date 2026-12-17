@@ -1,0 +1,25 @@
+### Pasante de gestión documental - ANU-02
+
+Funciones
+
+- Organizar y archivar documentos del área.
+- Mantener hojas de seguimiento.
+- Apoyar el registro de personal.
+- Verificar que los expedientes estén completos.
+
+Requisitos
+
+- Estudiante de Sistemas o afín desde quinto semestre.
+- Conocimientos básicos en Excel u hojas de cálculo en línea.
+- Organización de archivos.
+- Redacción básica.
+
+Horario y modalidad
+
+| Lugar | Horario |
+| --- | --- |
+| TH | 09:00 a 13:00 |
+
+Cómo postular
+
+Se solicita que se envíen el currículum y el formulario de postulación al correo simulado de TH hasta el [7 de agosto de 2026].

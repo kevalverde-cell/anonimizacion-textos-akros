@@ -1,0 +1,35 @@
+FORMULARIO DE POSTULACIÓN DE VICTORIA PONCE SALINAS
+===================================================
+Código: FOR-05
+Fecha: 7 de agosto de 2026
+Postulante: Victoria Ponce Salinas
+Fecha de postulación: 7 de agosto de 2026
+
+
+DATOS DE LA POSTULACIÓN
+Campo | Registro | Estado
+Nombre completo | Victoria Ponce Salinas | Registrado
+Correo de contacto | victoria.ponce@correo-ficticio.example | Registrado
+Teléfono | 0990000005 | Registrado
+Formación en curso | Sexto semestre de la carrera de Software, Universidad Ficticia del Austro | Registrado
+VAC-01 - Pasante de soporte | Interés: sí | Registrado
+VAC-02 - Pasante de gestión documental | Interés: sí | Registrado
+VAC-03 - Pasante de automatización | Interés: sí | Registrado
+VAC-04 - Pasante de infraestructura | Interés: sí | Registrado
+VAC-05 - Pasante de pruebas de software | Interés: sí | Registrado
+Disponibilidad | 09:00 a 13:00 | Registrado
+Experiencia laboral formal | - | No aplica
+Currículum adjunto | CV-05 | Registrado
+Cédula de identidad | Sin entregar a la fecha | Pendiente
+Referencia académica | Sin entregar a la fecha | Pendiente
+
+
+MOTIVACIÓN Y OBSERVACIONES
+Me siento atraído por estas cinco vacantes porque me permite aplicar mis conocimientos y habilidades en diferentes áreas de la empresa, lo que me permitirá crecer profesionalmente y contribuir al éxito de AKROS. Estoy seguro de que mi experiencia académica y laboral en casos de prueba, documentación de errores y verificación de aplicaciones serán fundamentales para el éxito en estas posiciones. Me gustaría aprovechar esta oportunidad para aprender más sobre la automatización en TI y cómo puedo mejorar mis habilidades en Python u otro lenguaje. Estoy disponible de 09:00 a 13:00 y estoy seguro de que mi horario coincide con las necesidades de la empresa.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Victoria Ponce Salinas
+  Pasante de pruebas de software de TI - Postulante (firma simulada)
+

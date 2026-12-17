@@ -1,0 +1,23 @@
+### Evaluación Integrada de Tomás Aguirre Mendoza
+
+#### Entrevista
+
+- Se procede a la entrevista con Tomás Aguirre Mendoza, pasante de soporte en TI, para evaluar su perfil y habilidades.
+- Durante la entrevista, se discuten sus conocimientos y experiencias relacionadas con redes y configuración de infraestructura.
+- También se abordan sus objetivos profesionales y cómo se alinea con las necesidades del equipo.
+
+#### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+|--------|---------|
+| Soporte | 78/100 |
+| Gestión documental | 66/100 |
+| Automatización | 70/100 |
+| Infraestructura | 92/100 |
+
+- Se presentan los resultados de las pruebas realizadas por Tomás Aguirre Mendoza en cada área: soporte, gestión documental, automatización y infraestructura.
+- Los puntajes reflejan su desempeño en cada una de estas áreas.
+
+#### Observaciones
+
+Se quedan pendientes la evaluación del perfiles de pasantes de soporte y gestión documental.

@@ -1,0 +1,56 @@
+### Orientación de Incorporación (Material de Orientación)
+
+#### Antecedentes
+
+Se solicita revisar la documentación previa relacionada con el Plan de Inducción para Pasantes (PLA-01), elaborado el 14 de agosto de 2026, y el Manual de Coordinación TH-TI (MAN-03). Estos documentos proporcionan información esencial sobre el alcance del plan y las normas generales para la coordinación entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI).
+
+#### Responsables
+
+Se procede a asignar los siguientes responsables para el proceso de incorporación:
+
+| Área | Responsable |
+| --- | --- |
+| TH | Valeria Paredes León, Jefa de TH |
+| TI | Esteban Andrade Solís, Especialista de TI |
+
+#### Recursos
+
+Se proporcionan los siguientes recursos a cada pasante:
+
+- TH: cuenta de correo y acceso a la mesa de ayuda de TI.
+- TI: equipo EQ-017.
+
+#### Canales Internos Simulados
+
+Se solicita utilizar los siguientes canales internos para comunicarse con las áreas correspondientes:
+
+| Área | Correo Interno |
+| --- | --- |
+| TH | [correo electrónico de Valeria Paredes León] |
+| TI | [correo electrónico de Esteban Andrade Solís] |
+
+#### Horario
+
+El proceso de incorporación se realizará el 17 de agosto de 2026, entre las 09:00 y las 13:00 horas.
+
+### Objetivos
+
+#### Objetivo Principal
+Garantizar una transición suave y efectiva para los tres pasantes recién incorporados a AKROS, asegurando que se familiaricen con sus áreas de trabajo.
+
+#### Objetivo del Manual de Coordinación TH-TI
+Proporcionar una guía clara y concisa para garantizar la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI).
+
+### Conceptos
+
+Se solicita comprender los conceptos generales de la coordinación entre TH y TI, incluyendo la importancia de la comunicación clara y la colaboración en el proceso de incorporación.
+
+### Ejemplos
+
+- Comunicación efectiva: establecer un canal de comunicación claro y rápido para compartir información sobre cambios o necesidades.
+- Colaboración: trabajar juntos para asegurar que las necesidades de cada área sean atendidas de manera eficiente.
+
+### Recomendaciones
+
+- Revisar regularmente los canales de comunicación establecidos para garantizar su efectividad.
+- Proporcionar capacitación adicional a los pasantes sobre la importancia de la coordinación entre TH y TI.

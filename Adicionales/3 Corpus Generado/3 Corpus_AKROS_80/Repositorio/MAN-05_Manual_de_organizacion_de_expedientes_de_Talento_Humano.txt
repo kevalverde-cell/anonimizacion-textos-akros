@@ -1,0 +1,110 @@
+MANUAL DE ORGANIZACIÓN DE EXPEDIENTES DE TALENTO HUMANO
+=======================================================
+
+1. IDENTIFICACIÓN
+Código: MAN-05
+Versión: 1.0
+Fecha de emisión: 31 de julio de 2026
+Fecha de última revisión: 31 de julio de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Aprobado por: Valeria Paredes León, Jefa de TH
+Área responsable: Talento Humano
+
+
+2. OBJETIVO
+El objetivo de este manual es proporcionar una guía clara y concisa para la organización de expedientes de Talento Humano en AKROS, garantizando la eficiencia y coherencia en la gestión de los recursos humanos. A través de este documento, se busca lograr un sistema de clasificación y seguimiento preciso de los expedientes, lo que permitirá una mejor toma de decisiones y una mayor sostenibilidad en el proceso de gestión del personal.
+Este manual complementa las políticas y procedimientos establecidos por la empresa, proporcionando una herramienta práctica para los integrantes del equipo de Talento Humano. Al seguir estas instrucciones, se logra un mejor control de los expedientes, lo que da como resultado una mayor eficiencia en la gestión del personal y una reducción de las posibles pérdidas o errores en el proceso de selección y seguimiento de los talentos humanos.
+
+3. ALCANCE
+El manual de organización de expedientes de Talento Humano de AKROS se enfoca en la recepción, clasificación, revisión de faltantes, consulta autorizada y actualización de los expedientes de personal. Cubre las áreas de Tecnologías de la Información (TI) y Talento Humano (TH), y abarca los siguientes cargos:
+  - Gerente de TH
+  - Jefa de TH
+  - Generalista de TH
+  - Analista de Nómina
+  - Pasante de TH
+  - Pasante de TI
+El proceso general se divide en las siguientes etapas:
+1. Recepción de expedientes: Los expedientes de personal son recibidos y registrados en el sistema de gestión documental.
+2. Clasificación de expedientes: Los expedientes se clasifican según su categoría y prioridad, y se asigna un número de seguimiento.
+3. Revisión de faltantes: Se revisa la lista de faltantes para determinar los expedientes que requieren actualización o complemetación.
+4. Consulta autorizada: Los empleados autorizados consultan los expedientes para obtener información adicional o realizar cambios en la información existente.
+5. Actualización de expedientes: Los expedientes se actualizan y se eliminan según sea necesario, y se mantiene un registro de todos los cambios realizados.
+Se quedan fuera del alcance del manual las siguientes áreas:
+  - Expedientes de pago
+  - Expedientes de vacaciones
+  - Expedientes de licencia
+  - Expedientes de contratación y despidos
+Además, el manual no cubre la gestión de los expedientes en relación con la seguridad de la información y la protección de datos personales.
+
+4. DEFINICIONES
+  - Expediente de Talento Humano: documento que contiene la información personal y profesional de un empleado, utilizado para su gestión y seguimiento dentro de la empresa.
+  - Clasificación: proceso de categorizar los expedientes según su naturaleza o urgencia, con el fin de priorizar su tratamiento.
+  - Revisión de faltantes: acción de identificar y localizar información incompleta o ausente en un expediente, con el objetivo de completarla y asegurar su precisión.
+  - Consulta autorizada: solicitud de información personal de un empleado por parte de un profesional autorizado dentro de la empresa, siempre que se cumplan los requisitos legales y de seguridad.
+  - Actualización del expediente: proceso de revisar y corregir la información contenida en el expediente para asegurar su precisión y relevancia actualizada.
+  - Nominación: procedimiento mediante el cual se selecciona a un empleado para ocupar una posición vacante dentro de la empresa.
+  - Documento de nominación: documento que contiene la decisión de nominar a un empleado para una posición, incluyendo la fecha de inicio y las condiciones de su contratación.
+  - Seguimiento del personal: proceso continuo de monitoreo y evaluación del desempeño de los empleados, con el fin de identificar áreas de mejora y asegurar la satisfacción de las necesidades de la empresa.
+
+5. RESPONSABLES
+Proceso | Autoriza | Ejecuta | Verifica
+Recepción de documentos del expediente | Jefa de TH | Pasante de TH | Generalista de TH
+Clasificación y archivo | Jefa de TH | Pasante de TH | Generalista de TH
+Revisión de faltantes | Jefa de TH | Pasante de TH | Generalista de TH
+Consulta autorizada de expedientes | Gerente de TH | Generalista de TH | Jefa de TH
+Actualización de datos del expediente | Jefa de TH | Analista de Nómina | Generalista de TH
+
+
+6. DESARROLLO DEL PROCEDIMIENTO
+1. Se solicita a los empleados que presenten su expediente de Talento Humano en la zona asignada para recepción de documentos.
+2. El Generalista de TH clasifica y organiza los expedientes recibidos según las categorías establecidas por el departamento, utilizando la tabla de clasificación de expedientes de personal (AN-02).
+Categoría | Descripción
+A | Expediente completo
+B | Expediente incompleto
+C | Expediente pendiente
+
+3. El Generalista de TH revisa los expedientes clasificados para identificar aquellos con faltantes y se procede a notificar al empleado responsable, utilizando el registro de faltantes de expedientes (AN-03).
+4. Se solicita al empleado responsable que complete los datos pendientes en su expediente.
+5. El Analista de Nómina actualiza la información del empleado en la base de datos de nóminas, utilizando el registro de empleados y nóminas (AN-04).
+6. El Generalista de TH revisa nuevamente los expedientes para asegurarse de que todos los datos estén actualizados.
+7. Se solicita a la Jefa de TH que autorice la consulta del expediente de un empleado en caso de necesidad, utilizando el registro de consultas de expedientes (AN-05).
+8. El Pasante de TH actualiza y organiza los expedientes de personal de manera periódica para asegurar su actualización y relevancia, utilizando el registro de actualizaciones de expedientes (AN-06).
+
+7. AUTORIZACIONES Y EXCEPCIONES
+  - Autorizaciones y excepciones
+Para la gestión de los expedientes de Talento Humano, es necesario obtener las siguientes autorizaciones:
+  - Se solicita la aprobación del Gerente de TH para recibir y clasificar nuevos expedientes, así como para realizar cambios en el estado actual de un expediente.
+  - Se requiere la firma de la Jefa de TH para consultar un expediente específico o realizar una investigación adicional.
+  - La Generalista de TH debe obtener la aprobación del Gerente de TH para realizar modificaciones en la información del expediente, como cambios en la información personal o los datos laborales.
+Se admiten las siguientes excepciones:
+  - Si el expediente se encuentra en un estado de "falta de información" y no se tiene acceso a la información necesaria para su actualización, se procede a enviar una solicitud de retroalimentación al titular del expediente con instrucciones para que proporcionar la información requerida.
+  - En casos de emergencia o urgencia, se puede consultar un expediente sin la autorización previa de la Jefa de TH, siempre y cuando se justifique la necesidad inmediata de conocer la información contenida en el expediente.
+
+8. DOCUMENTOS ASOCIADOS
+Código | Documento | Descripción
+MAN-01 | Manual de gestión de Talento Humano | Manual de gestión de Talento Humano.
+MAN-04 | Manual de control de accesos y manejo de información | Manual de control de accesos y manejo de información.
+FOR-01 | Formulario de postulación de Mariana López Cárdenas | Postulación de Mariana López Cárdenas, con vacantes de interés y disponibilidad.
+CER-01 | Representación identificativa de Mariana López | Representación identificativa de Mariana, no válida para trámites.
+CER-02 | Constancia de matrícula de Mariana López | Constancia de matrícula de Mariana con carrera, institución y semestre.
+CER-03 | Referencia académica de Mariana López | Referencia académica de Mariana emitida por un docente ficticio.
+REG-01 | Registro de personal | Registro de personal: incorporaciones, supervisores, estado de requisitos y cambio de cargo de Jorge.
+SOL-05 | Solicitud de acceso temporal de Luis Ponce a la documentación de capacitación | Solicitud de acceso temporal de Luis a la documentación de capacitación, con alcance, autorización y vencimiento el 25 de septiembre a las 13:00.
+
+
+9. CONTROL DE CAMBIOS
+Versión | Fecha | Autor | Descripción del cambio
+0.9 | 24 de julio de 2026 | Camila Vera Ríos | Borrador para revisión
+1.0 | 31 de julio de 2026 | Camila Vera Ríos | Versión aprobada por Valeria Paredes León
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elaborado por (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Aprobado por (firma simulada)
+

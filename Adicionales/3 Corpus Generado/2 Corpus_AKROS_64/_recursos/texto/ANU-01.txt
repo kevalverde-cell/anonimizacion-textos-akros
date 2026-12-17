@@ -1,0 +1,24 @@
+### Pasante de soporte
+
+#### Funciones
+
+- Atender y registrar tickets de usuarios.
+- Hacer comprobaciones básicas de equipos y conectividad.
+- Apoyar el diagnóstico de fallas bajo supervisión.
+- Escalar lo que no pueda resolver.
+
+#### Requisitos
+
+- Estudiante de Sistemas o afín desde quinto semestre.
+- Conocimientos de Windows y paquete ofimático.
+- Nociones básicas de redes.
+- Conocimiento del hardware de equipos de oficina.
+
+#### Horario y modalidad
+
+- Horario: 09:00 a 13:00.
+- Modalidad: Pasante de media jornada.
+
+#### Cómo postular
+
+Se solicita el envío del currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.

@@ -1,0 +1,25 @@
+### Pasante de automatización en TI - ANU-03
+
+#### Funciones
+
+- Apoyar la preparación de automatizaciones ficticias.
+- Escribir y probar scripts sencillos.
+- Documentar los flujos desarrollados.
+
+#### Requisitos
+
+- Estudiante de Sistemas o afín desde quinto semestre.
+- Conocimiento de Python u otro lenguaje.
+- Lógica de programación.
+- Manejo de archivos y datos.
+- No se exige experiencia previa en automatización.
+
+#### Horario y modalidad
+
+| Día | Hora |
+|-----|------|
+| Lunes a viernes | 09:00 - 13:00 |
+
+#### Cómo postular
+
+Se solicita el envío del currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.

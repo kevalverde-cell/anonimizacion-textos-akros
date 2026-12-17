@@ -1,0 +1,293 @@
+TY  - JOUR
+TI  - Striking the Balance: Generalization vs. Memorization in Anonymization and De-anonymization through LLMs
+AU  - Kokmel, Méliane Angèle
+AU  - Abbas, Antragama Ewa
+AU  - Tchappi, Igor
+T2  - Procedia Computer Science
+AB  - Text anonymization aims to enable the secure sharing of information between parties. One of the main challenges in data anonymization is achieving a balance between ensuring data privacy and maintaining data utility. To address these challenges, recent studies have explored the use of Large Language Models (LLMs), which have shown improved performance on datasets from Europe. Based on these findings, this paper aims to create a dataset from less explored parts of the world, specifically Africa, to assess the relevance of LLMs on diverse datasets and to discuss the generalization of the results. Additionally, this paper proposes an evaluation framework for assessing various anonymization techniques, including those utilizing LLMs. The performance of these techniques is assessed using several metrics, such as BERTScore for semantic evaluation and Information Loss for utility preservation.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.procs.2025.03.114
+VL  - 257
+SP  - 888
+EP  - 895
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925008518
+KW  - Anonymization
+KW  - de-anonymization
+KW  - Diversity in AI
+KW  - Generalization
+KW  - LLMs
+ER  - 
+
+TY  - JOUR
+TI  - A Dynamic SDN-Based Address Hopping Model for IoT Anonymization
+AU  - Xi, Zesheng
+AU  - He, Chuan
+AU  - Wang, Yunfan
+AU  - Zhang, Bo
+T2  - CMES - Computer Modeling in Engineering and Sciences
+AB  - The increasing reliance on interconnected Internet of Things (IoT) devices has amplified the demand for robust anonymization strategies to protect device identities and ensure secure communication. However, traditional anonymization methods for IoT networks often rely on static identity models, making them vulnerable to inference attacks through long-term observation. Moreover, these methods tend to sacrifice data availability to protect privacy, limiting their practicality in real-world applications. To overcome these limitations, we propose a dynamic device identity anonymization framework using Moving Target Defense (MTD) principles implemented via Software-Defined Networking (SDN). In our model, the SDN controller periodically reconfigures the network addresses and routes of IoT devices using a constraint-aware backtracking algorithm that constructs new virtual topologies under connectivity and performance constraints. This address-hopping scheme introduces continuous unpredictability at the network layer dynamically changing device identifiers, routing paths, and even network topology which thwarts attacker reconnaissance while preserving normal communication. Experimental results demonstrate that our approach significantly reduces device identity exposure and scan success rates for attackers compared to static networks. Moreover, the dynamic scheme maintains high data availability and network performance. Under attack conditions it reduced average communication delay by approximately 60% vs. an unprotected network, with minimal overhead on system resources.
+DA  - 2025///
+PY  - 2025
+DO  - 10.32604/cmes.2025.066822
+VL  - 144
+IS  - 2
+SP  - 2545
+EP  - 2565
+UR  - https://www.sciencedirect.com/science/article/pii/S1526149225002541
+KW  - address hopping
+KW  - cyber resilience
+KW  - Device anonymization
+KW  - moving target defense
+KW  - software defined networking
+ER  - 
+
+TY  - JOUR
+TI  - A flexible two-stage anonymization framework for narrative medical records adapting to various language models
+AU  - Jia, Jing
+AU  - Nishi, Hiroaki
+T2  - Computers in Biology and Medicine
+AB  - The healthcare sector increasingly relies on Electronic Health Records (EHRs) for efficient and high-quality patient care by providing rapid access to comprehensive medical information. However, these records contain sensitive patient data that must be protected, especially when transferred to cloud environments. Identifying and anonymizing this sensitive information is challenging due to its dispersion across multiple words or phrases in narrative unstructured text. To systematically detect and anonymize unstructured narrative digital medical records, a two-stage k-anonymization framework, combining natural language processing (NLP) methods and privacy-preserving techniques has been proposed in this study. The first stage is to extract the sensitive entities from narrative medical records according to identifiers predefined by existing privacy rules, and the second stage is to generate perturbed data that satisfies k-anonymity. Fine-tuned Bidirectional Encoder Representations from Transformer (BERT) models and prompt-driven Large Language Models (LLMs) were developed and customized in this framework. Experimental results demonstrate that our framework achieves high F1-scores of over 90 % across multiple entity types and the two-stage structure allows for dynamic adjustment of entity categories and anonymization strategies to comply with various privacy regulations. Recognizing the limitations of healthcare environments with minimal computational resources, the proposed framework was optimized for deployment on standard consumer-grade computers with widely available GPUs by using Low-Rank Adaptation (LoRA) instead of full fine-tuning to reduce memory consumption, making it suitable for both large-scale and resource-constrained environments.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.compbiomed.2025.110624
+VL  - 195
+SP  - 110624
+EP  - 110624
+UR  - https://www.sciencedirect.com/science/article/pii/S0010482525009758
+KW  - Electronic health records
+KW  - Electronic medical records
+KW  - K-anonymization
+KW  - Large language models
+KW  - Natural language processing
+KW  - Prompt engineering
+ER  - 
+
+TY  - JOUR
+TI  - Agentic LLM for anonymizing healthcare data with contextual awareness
+AU  - Azzam, Rana
+AU  - Musamih, Ahmad
+AU  - Gebreab, Senay
+AU  - Salah, Khaled
+AU  - Omar, Mohammed
+T2  - Knowledge-Based Systems
+AB  - Large language models (LLMs) are transforming healthcare applications by enhancing data analysis, yet their adoption remains constrained by stringent privacy requirements that limit access to sensitive medical data. Anonymization offers a pathway to address this challenge; however, existing techniques often lack contextual understanding and exhibit low accuracy, compromising either patient privacy or the utility of clinical content. In this paper, we propose an end-to-end, modular agentic LLM system for processing sensitive healthcare data with contextual awareness. The system is orchestrated by a central agent coordinating specialized components for structured data retrieval, clinical narrative generation, anonymization, public LLM querying, and secure deanonymization. Locally hosted LLMs handle all privacy-sensitive steps, including context generation and anonymization, while public LLMs are used exclusively for reasoning on pre-anonymized inputs. We evaluate our system on a synthetic clinical dataset and benchmark it against five state-of-the-art named entity recognition (NER) techniques. Our approach achieves high precision and a recall of 93.6%, significantly outperforming baselines such as spaCy (33% precision, 89% recall) and Presidio (41% precision, 90% recall). Additional evaluation on real-world clinical notes from the MIMIC-III dataset demonstrates strong generalization to unstructured narratives, achieving a clean transformation rate of 98.6%. We further evaluate medical richness, showing that anonymized outputs retain clinically relevant information and semantic structure, preserving downstream utility. Adversarial re-identification experiments confirm that no true identifiers can be reconstructed, highlighting the framework’s effectiveness in balancing privacy, robustness, and clinical usefulness.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1016/j.knosys.2026.116034
+VL  - 343
+SP  - 116034
+EP  - 116034
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705126007604
+KW  - Anonymization
+KW  - Privacy
+KW  - Agentic AI
+KW  - Healthcare data
+KW  - Large language models (LLMs)
+ER  - 
+
+TY  - JOUR
+TI  - A quantitative approach to the GDPR’s anonymisation and “appropriate technical and organisational measures” tests
+AU  - Holzenberger, Nils
+AU  - Maxwell, Winston
+T2  - Computer Law & Security Review
+AB  - This article examines two tests from the European General Data Protection Regulation (GDPR): (1) the test for anonymisation (the “anonymisation test”), and (2) the test for applying “appropriate technical and organisational measures” to protect personal data (the “ATOM test”). Both tests depend on vague legal standards and have given rise to legal disputes and differing interpretations among data protection authorities and courts, including in the context of machine learning. Under the anonymisation test, data are sufficiently anonymised when the risk of identification is “insignificant” taking into account “all means reasonably likely to be used” by an attacker. Under the ATOM test, measures to protect personal data must be “appropriate” with regard to the risks of data loss. Here, we use methods from law and economics to transform these two qualitative tests into quantitative approaches that can be visualized on a graph. For the anonymisation test, we chart different attack efforts and identification probabilities, and propose this as a methodology to help stakeholders discuss what attack efforts are “reasonably likely” to be deployed and their likelihood of success. For the ATOM test, we use the Learned Hand formula from law and economics to chart the incremental costs and benefits of privacy protection measures to identify the point where those measures maximize social welfare. The Hand formula permits the negative effects of privacy protection measures, such as the loss of data utility and negative impacts on model fairness, to be taken into account when defining what level of protection is “appropriate”. We apply our proposed framework to several scenarios, applying the anonymisation test to a Large Language Model, and the ATOM test to a database protected with differential privacy.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.clsr.2025.106173
+VL  - 59
+SP  - 106173
+EP  - 106173
+UR  - https://www.sciencedirect.com/science/article/pii/S2212473X2500046X
+KW  - Machine learning
+KW  - Differential privacy
+KW  - Anonymisation
+KW  - European General Data Protection Regulation
+KW  - Personal data
+KW  - Privacy-enhancing technology
+KW  - Pseudonymisation
+ER  - 
+
+TY  - JOUR
+TI  - Unsupervised utility evaluation of text anonymization methods via neural language models
+AU  - Manzanares-Salor, Benet
+AU  - Sánchez, David
+AU  - Lison, Pierre
+T2  - Neural Networks
+AB  - Text anonymization methods strive to find a balance between privacy protection and utility preservation, where the latter refers to the fact that the anonymized documents are still analytically useful for research or business tasks. The performance of these methods is evaluated empirically, by comparing their outputs with human-based anonymizations through the standard precision and recall metrics. Whereas recall is used as a proxy for the level of privacy attained, precision is interpreted as the amount of utility preserved. Nonetheless, these metrics were not designed for evaluating privacy-oriented tasks and present several drawbacks. First, they assume a unique ground truth whereas, in text anonymization, several masking choices can be equally valid to prevent re-identification. Second, the human annotations used as ground truth are inherently subjective and prone to errors. Third, both metrics weight terms uniformly, thereby ignoring the varied impact that the terms’ semantics have on utility and re-identification risk. To overcome these limitations, in this paper we present the first unsupervised utility metric for anonymized texts. Our metric relies on neural language models to quantify the utility loss incurred by anonymization. Empirical experiments on document clustering show that our metric captures the actual utility of the anonymized outcomes more accurately than precision, while being more sensitive to varying anonymization intensities. Together with a previously proposed privacy metric, our proposal defines a complete evaluation framework for text anonymization that does not require costly human annotations. Using this framework, we also report a comprehensive evaluation of a variety of text anonymization methods.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1016/j.neunet.2026.109079
+VL  - 202
+SP  - 109079
+EP  - 109079
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608026005393
+KW  - Text anonymization
+KW  - Information content
+KW  - Neural language models
+KW  - Utility evaluation
+ER  - 
+
+TY  - JOUR
+TI  - A data anonymization methodology for security operations centers: Balancing data protection and security in industrial systems
+AU  - Longo, Giacomo
+AU  - Lupia, Francesco
+AU  - Merlo, Alessio
+AU  - Pagano, Francesco
+AU  - Russo, Enrico
+T2  - Information Sciences
+AB  - In an era where industrial Security Operations Centers (SOCs) are paramount to enabling cybersecurity, they can unintentionally become enablers of intellectual property theft through the data they analyze and retain. The above issue requires finding solutions to strike a balance between data protection and security. This paper proposes a real-time data anonymization framework designed to operate directly within network devices. Using an extensive case study, our approach demonstrates how valuable intellectual property associated with industrial processes can be protected without compromising the effectiveness of behavioral anomaly detection systems. The methodology is designed to be nonintrusive, reversible, and seamlessly portable on existing security solutions. We evaluated these properties through comprehensive experimental testing, which showed both the method's effectiveness in securing intellectual property and its suitability for continuous real-time operation.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.ins.2024.121534
+VL  - 690
+SP  - 121534
+EP  - 121534
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025524014488
+ER  - 
+
+TY  - JOUR
+TI  - Data Quality– and Utility-Compliant Anonymization of Common Data Model–Harmonized Electronic Health Record Data: Protocol for a Scoping Review
+AU  - Kamdje Wabo, Gaetan
+AU  - Prasser, Fabian
+AU  - Gierend, Kerstin
+AU  - Siegel, Fabian
+AU  - Ganslandt, Thomas
+T2  - JMIR Research Protocols
+AB  - Background
+The anonymization of Common Data Model (CDM)–converted EHR data is essential to ensure the data privacy in the use of harmonized health care data. However, applying data anonymization techniques can significantly affect many properties of the resulting data sets and thus biases research results. Few studies have reviewed these applications with a reflection of approaches to manage data utility and quality concerns in the context of CDM-formatted health care data.
+Objective
+Our intended scoping review aims to identify and describe (1) how formal anonymization methods are carried out with CDM-converted health care data, (2) how data quality and utility concerns are considered, and (3) how the various CDMs differ in terms of their suitability for recording anonymized data.
+Methods
+The planned scoping review is based on the framework of Arksey and O'Malley. By using this, only articles published in English will be included. The retrieval of literature items should be based on a literature search string combining keywords related to data anonymization, CDM standards, and data quality assessment. The proposed literature search query should be validated by a librarian, accompanied by manual searches to include further informal sources. Eligible articles will first undergo a deduplication step, followed by the screening of titles. Second, a full-text reading will allow the 2 reviewers involved to reach the final decision about article selection, while a domain expert will support the resolution of citation selection conflicts. Additionally, key information will be extracted, categorized, summarized, and analyzed by using a proposed template into an iterative process. Tabular and graphical analyses should be addressed in alignment with the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) checklist. We also performed some tentative searches on Web of Science for estimating the feasibility of reaching eligible articles.
+Results
+Tentative searches on Web of Science resulted in 507 nonduplicated matches, suggesting the availability of (potential) relevant articles. Further analysis and selection steps will allow us to derive a final literature set. Furthermore, the completion of this scoping review study is expected by the end of the fourth quarter of 2023.
+Conclusions
+Outlining the approaches of applying formal anonymization methods on CDM-formatted health care data while taking into account data quality and utility concerns should provide useful insights to understand the existing approaches and future research direction based on identified gaps. This protocol describes a schedule to perform a scoping review, which should support the conduction of follow-up investigations.
+International Registered Report Identifier (IRRID)
+PRR1-10.2196/46471
+DA  - 2023///
+PY  - 2023
+DO  - 10.2196/46471
+VL  - 12
+UR  - https://www.sciencedirect.com/science/article/pii/S1929074823003347
+KW  - electronic health record
+KW  - data anonymization
+KW  - common data model
+KW  - data privacy models
+KW  - data quality
+KW  - data standard
+KW  - EHR
+ER  - 
+
+TY  - JOUR
+TI  - AGORA: An intelligent system for the anonymization, information extraction and automatic mapping of sensitive documents
+AU  - Juez-Hernandez, Rodrigo
+AU  - Quijano-Sánchez, Lara
+AU  - Liberatore, Federico
+AU  - Gómez, Jesús
+T2  - Applied Soft Computing
+AB  - Public institutions, such as law enforcement agencies or health centers, have a vast volume of unstructured text documents, e.g. police reports. Currently, before this data can be shared (e.g. with research institutions), it must go through a lengthy and costly human anonymization procedure. This paper addresses this issue by presenting AGORA, a cutting-edge tool that automatically identifies key entities and anonymizes sensitive data in text documents. AGORA has been developed in partnership with the Spanish National Office Against Hate Crimes and validated in the police and medical domains. This tool allows to export both anonymized texts and identified entities to structured files, thus, simplifying its exploitation for analysis purposes. Also, AGORA is capable of plotting the location entities identified in the documents, as well as obtaining and displaying relevant information from their geographical surroundings. Thus, it simplifies the task of generating comprehensive datasets for subsequent data analysis or predictive tasks. Its main goal is to foster cooperation between public institutions and research centers by easing document sharing as well as serving as a foundation for addressing succeeding phases in data science. The paper conducts a comprehensive assessment of the literature on Named Entity Recognition methodologies and technologies. Followed by extensive computational experiments to identify the best configuration for the NER models embedded in AGORA which include both successful state-of-the-art model setups and novelly proposed ones. Finally, the methodology, conclusions and software provided can be easily reused in similar application scenarios.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.asoc.2023.110540
+VL  - 145
+SP  - 110540
+EP  - 110540
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494623005586
+KW  - Natural language processing
+KW  - Document anonymization
+KW  - Document sharing
+KW  - Information extraction
+KW  - Named Entity Recognition
+KW  - Visualization tools
+ER  - 
+
+TY  - JOUR
+TI  - A configurable anonymisation approach for network flow data: Balancing utility and privacy
+AU  - Manocchio, Liam Daly
+AU  - Layeghy, Siamak
+AU  - Gwynne, David
+AU  - Portmann, Marius
+T2  - Computers and Electrical Engineering
+AB  - This paper introduces a novel anonymisation scheme that enables a configurable trade off between the utility of the anonymised network data for Machine Learning (ML)-based Network Intrusion Detection Systems (NIDS) and the level of privacy preservation. The method enhances both the utility and the level of privacy protection of the anonymised network data containing personal information. Current approaches focus on privacy preservation, overlooking the importance of assessing the suitability of anonymised data for ML-based NIDS. In contrast, our proposed method not only strengthens privacy requirements but also generates datasets that significantly enhance the utility for machine learning algorithms and applications. To evaluate the effectiveness of our method, we conducted a thorough assessment using a real-world network dataset in NetFlow format. Comparing the anonymisation performance of our scheme with state-of-the-art techniques, we observed a substantial improvement of up to 50% in terms of reduced information leakage. To facilitate accessibility and evaluation, we are providing the research community with the code for our anonymisation scheme. This open access approach aims to encourage further exploration and validation of our proposed method in diverse research settings.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1016/j.compeleceng.2024.109465
+VL  - 118
+SP  - 109465
+EP  - 109465
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790624003926
+ER  - 
+
+TY  - JOUR
+TI  - Dataset of anonymized discharge summaries of sepsis patients from a Brazilian tertiary hospital for NLP applications.
+AU  - Silva, Rildo Pinto da
+AU  - Pazin-Filho, Antonio
+T2  - Data in Brief
+AB  - The availability of Brazilian Portuguese health record text datasets for Natural Language Processing (NLP) applications is limited, especially for educational purposes. The main reason for this is data sensitivity, which dictates the need for accurate data anonymization. This article describes a new dataset compiled to help bridge the gap in publicly available information in this area. The data were extracted from discharge summaries in the electronic health record system of a tertiary teaching hospital (Hospital das Clínicas, Ribeirão Preto Medical School). Health records were filtered to identify adult patients diagnosed with sepsis (ICD-10). This diagnosis was chosen because patients with sepsis generally require an extended stay in the hospital and, therefore, have discharged summaries with long text. The data were curated manually by a physician to exclude discharge summaries with incomplete descriptions, resulting in 387 cases. The texts were processed to exclude special characters, expand standard medical abbreviations and anonymize the data. The anonymization process was conducted in two steps: unsupervised anonymization using GLiNER, followed by supervised anonymization using a spaCy model trained by the author to identify named entities. Data related to key structured clinical variables (length of hospital stay, number of specialties involved, ICU admission, palliative care status, discharge outcome) were also extracted from the original health records and combined with each summary. A manual medical record review of the selected cases was performed to ensure data quality and the efficacy of anonymization, excluding all records that did not contain relevant medical information. The resulting dataset comprises 200 anonymized Brazilian Portuguese discharge summaries, along with their respective associated variables, displayed in a tabular format. The data provided in this article offers a valuable, practical resource featuring real medical data for teaching and learning basic NLP techniques, such as text preprocessing, named entity recognition, text classification, and topic modeling.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.dib.2025.111804
+VL  - 61
+SP  - 111804
+EP  - 111804
+UR  - https://www.sciencedirect.com/science/article/pii/S2352340925005311
+KW  - Electronic health records
+KW  - Natural language processing
+KW  - Anonymization
+KW  - Clinical notes
+KW  - Education resource
+KW  - Medical informatics
+KW  - Sepsis
+ER  - 
+
+TY  - JOUR
+TI  - ALIIAS: Anonymization/Pseudonymization with LimeSurvey integration and II-factor Authentication for Scientific research
+AU  - Englert, Robert
+AU  - Schedlowski, Manfred
+AU  - Engler, Harald
+AU  - Rief, Winfried
+AU  - Büchel, Christian
+AU  - Bingel, Ulrike
+AU  - Spisak, Tamas
+T2  - SoftwareX
+AB  - As open science principles continue to gain traction, striking a balance between patient privacy and data accessibility has become more crucial in medical research than ever before. Encryption-based pseudonymization is a powerful tool to ensure compliance with data protection regulations from both local institutional guidelines and broader regional regulations, such as the General Data Protection Regulation of the European Union. Employing this type of pseudonymization protects the privacy and security of research participants, and allows researchers to effortlessly comply with data security regulations. The pseudonymization workflow however, can vary significantly across research projects, limiting the usability of supporting software tools. Here we present ALIIAS, a customizable pseudonymization framework that allows easy and flexible deployment of custom pseudonymization software, dedicated to the specific ethical and experimental requirements of individual research projects. Features include compatibility with hardware security tokens paired with two-factor authentication, integration to the survey web application LimeSurvey, as well as custom-format pseudonyms and automatic barcode generation. Collectively, these features make ALIIAS suitable for integration into various research infrastructures and lower the initial barrier to incorporating cutting-edge encryption-based pseudonymization in translational and clinical research practices.
+DA  - 2023/12/01/
+PY  - 2023
+DO  - 10.1016/j.softx.2023.101522
+VL  - 24
+SP  - 101522
+J2  - SoftwareX
+SN  - 2352-7110
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711023002182
+KW  - Pseudonymization
+KW  - Encryption
+KW  - Healthcare
+KW  - LimeSurvey
+KW  - Software
+KW  - Two-factor authentication
+ER  - 
+
+TY  - JOUR
+TI  - TAE: Text anonymization evaluator
+AU  - Manzanares-Salor, Benet
+AU  - Sánchez, David
+AU  - Lison, Pierre
+AU  - Pilán, Ildikó
+T2  - SoftwareX
+AB  - Text anonymization is essential for privacy-compliant data sharing, yet its evaluation remains challenging. Existing evaluation metrics are fragmented, and many rely on manual annotations, which hampers applicability and introduces subjectivity. We present the Text Anonymization Evaluator (TAE), a Python-based package that consolidates both traditional and state-of-the-art metrics for assessing privacy and utility in anonymized text. By integrating these metrics into a unified and extensible toolkit, TAE enables systematic, scalable, and objective evaluation and comparison of text anonymization methods.
+DA  - 2026/09/01/
+PY  - 2026
+DO  - 10.1016/j.softx.2026.102851
+VL  - 35
+SP  - 102851
+J2  - SoftwareX
+SN  - 2352-7110
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711026003432
+KW  - Privacy
+KW  - Text anonymization
+KW  - Evaluation
+KW  - Utility
+ER  - 
+

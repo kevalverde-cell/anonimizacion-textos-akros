@@ -1,0 +1,49 @@
+ACTA DE DEVOLUCIÓN DE EQ-041 Y RECEPCIÓN DE EQ-028
+==================================================
+Código: ACT-03
+Fecha: 25 de septiembre de 2026
+Recibe (TI): Diego Romero Silva, Pasante de TI
+Entrega (TI): Sofía Delgado Núñez, Especialista de TI
+Usuario: Fernando Acosta Véliz, Analista de Finanzas
+Estado: Cerrada
+
+
+MOVIMIENTOS
+Equipo | Operación | Estado
+EQ-041 | Devuelto por el usuario | Devuelto
+EQ-028 | Recibido por el usuario tras mantenimiento | Entregado
+
+
+2.1 OPERACIÓN REALIZADA
+El día 25 de septiembre de 2026, se procedió a la devolución del equipo EQ-041 y recibió el equipo EQ-028 una vez finalizado el mantenimiento. Fernando Acosta Véliz, Analista de Finanzas, asistió a la operación y verificó que el equipo estuviera en buen estado.
+
+2.2 DESCRIPCIÓN DETALLADA DE LA OPERACIÓN
+  - Se devolvió al equipo EQ-041 al pasante Diego Romero Silva.
+  - El equipo EQ-028 fue recibido por Fernando Acosta Véliz, quien lo verificó para asegurarse de que estuviera en funcionamiento correcto.
+
+2.3 VERIFICACIÓN Y APROBACIÓN
+Sofía Delgado Núñez, Especialista de TI, y Diego Romero Silva, Pasante de TI, participaron en la operación y confirmaron que se habían realizado las pruebas programadas para el equipo EQ-028.
+
+2.4 CONCLUSIÓN
+La devolución del equipo EQ-041 y recepción del equipo EQ-028 fueron exitosas, lo que permite continuar con el trabajo regular de Fernando Acosta Véliz sin interrupciones.
+
+NOVEDADES
+El EQ-028 se entrega con las pruebas de funcionamiento superadas (ver INF-02).
+
+CONFORMIDAD (SIMULADA)
+Fernando Acosta manifiesta su conformidad. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Recibe (TI) (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Entrega (TI) (firma simulada)
+
+  ______________________________
+  Fernando Acosta Véliz
+  Analista de Finanzas - Usuario (firma simulada)
+

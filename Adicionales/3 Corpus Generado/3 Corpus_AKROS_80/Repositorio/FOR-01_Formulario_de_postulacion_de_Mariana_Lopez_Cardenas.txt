@@ -1,0 +1,33 @@
+FORMULARIO DE POSTULACIÓN DE MARIANA LÓPEZ CÁRDENAS
+===================================================
+Código: FOR-01
+Fecha: 6 de agosto de 2026
+Postulante: Mariana López Cárdenas
+Fecha de postulación: 6 de agosto de 2026
+
+
+DATOS DE LA POSTULACIÓN
+Campo | Registro | Estado
+Nombre completo | Mariana López Cárdenas | Registrado
+Correo de contacto | mariana.lopez@correo-ficticio.example | Registrado
+Teléfono | 0990000001 | Registrado
+Formación en curso | Sexto semestre de la carrera de Sistemas, Universidad Ficticia del Litoral | Registrado
+VAC-01 - Pasante de soporte | Interés: sí | Registrado
+VAC-02 - Pasante de gestión documental | Interés: sí | Registrado
+VAC-03 - Pasante de automatización | Interés: sí | Registrado
+Disponibilidad | 09:00 a 13:00 | Registrado
+Experiencia laboral formal | - | No aplica
+Currículum adjunto | CV-01 | Registrado
+Cédula de identidad | Sin entregar a la fecha | Pendiente
+Referencia académica | Sin entregar a la fecha | Pendiente
+
+
+MOTIVACIÓN Y OBSERVACIONES
+Me interesa postularme para las tres vacantes porque creo que mis conocimientos en sistemas y mi experiencia académica me permitirían hacer un buen trabajo en cada una de ellas. Estoy dispuesto a aprender y mejorar en cualquier área que necesite, y creo que esta oportunidad sería excelente para desarrollar mis habilidades y ganar experiencia en el campo de la tecnología.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Mariana López Cárdenas
+  Pasante de soporte de TI - Postulante (firma simulada)
+

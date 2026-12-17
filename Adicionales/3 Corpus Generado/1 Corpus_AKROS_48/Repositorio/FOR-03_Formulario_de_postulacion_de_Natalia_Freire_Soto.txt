@@ -1,0 +1,33 @@
+FORMULARIO DE POSTULACIÓN DE NATALIA FREIRE SOTO
+================================================
+Código: FOR-03
+Fecha: 7 de agosto de 2026
+Postulante: Natalia Freire Soto
+Fecha de postulación: 7 de agosto de 2026
+
+
+DATOS DE LA POSTULACIÓN
+Campo | Registro | Estado
+Nombre completo | Natalia Freire Soto | Registrado
+Correo de contacto | natalia.freire@correo-ficticio.example | Registrado
+Teléfono | 0990000003 | Registrado
+Formación en curso | Sexto semestre de la carrera de Sistemas, Universidad Ficticia del Pacífico | Registrado
+VAC-01 - Pasante de soporte | Interés: sí | Registrado
+VAC-02 - Pasante de gestión documental | Interés: sí | Registrado
+VAC-03 - Pasante de automatización | Interés: sí | Registrado
+Disponibilidad | 09:00 a 13:00 | Registrado
+Experiencia laboral formal | - | No aplica
+Currículum adjunto | CV-03 | Registrado
+Cédula de identidad | Sin entregar a la fecha | Pendiente
+Referencia académica | Sin entregar a la fecha | Pendiente
+
+
+MOTIVACIÓN Y OBSERVACIONES
+Me interesa postularme a estas tres vacantes porque creo que mis habilidades en programación y automatización pueden ser útiles para apoyar en la gestión de proyectos, tanto en TI como en TH. Estudio sexto semestre de la carrera de Sistemas y estoy disponible de 09:00 a 13:00. Me gustaría aprovechar esta oportunidad para obtener experiencia práctica y seguir desarrollando mis conocimientos en tecnologías actuales.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Natalia Freire Soto
+  Pasante de automatización de TI - Postulante (firma simulada)
+

@@ -1,0 +1,23 @@
+### Evaluación Integrada de Mariana López Cárdenas (Evaluación)
+
+#### Entrevista
+
+- Preguntas realizadas por Camila Vera Ríos, Generalista de TH: Se discutió sobre las vacantes de soporte, gestión documental y automatización. La entrevistadora destacó la importancia de la experiencia académica y los conocimientos en sistemas para cada posición.
+- Preguntas realizadas por Esteban Andrade Solís, Especialista de TI: Se exploraron las habilidades técnicas de Mariana en cuanto a soporte y automatización. La entrevistadora se centró en cómo abordaría problemas complejos y la capacidad de aprender nuevas tecnologías.
+- Preguntas realizadas por Paula Benítez Mora, Especialista en Automatización: Se evaluaron las habilidades de Mariana en cuanto a la programación y el desarrollo de soluciones automatizadas. La entrevistadora se enfocó en cómo podría aplicar sus conocimientos para mejorar procesos de manera eficiente.
+
+#### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+| --- | --- |
+| Soporte | 80/100 |
+| Gestión documental | 72/100 |
+| Automatización | 65/100 |
+
+#### Observaciones
+
+- Se destacó que Mariana tiene un buen conocimiento en sistemas y puede aplicar sus habilidades para resolver problemas de soporte de manera efectiva.
+- La experiencia académica en prácticas de mantenimiento y diagnóstico básico de equipos es valiosa, aunque se considera que no es suficiente experiencia laboral formal.
+- En el área de automatización, se reconoce la capacidad de Mariana para aprender nuevas tecnologías, pero se considera que su puntaje es más bajo debido a la falta de práctica en este campo.
+
+Firma: _

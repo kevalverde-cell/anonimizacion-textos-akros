@@ -1,0 +1,97 @@
+MANUAL DE GESTIÓN DE TALENTO HUMANO
+===================================
+
+1. IDENTIFICACIÓN
+Código: MAN-01
+Versión: 1.0
+Fecha de emisión: 31 de julio de 2026
+Fecha de última revisión: 31 de julio de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Aprobado por: Daniela Cedeño Vargas, Gerente de TH
+Área responsable: Talento Humano
+
+
+2. OBJETIVO
+El objetivo del Manual de Gestión de Talento Humano de AKROS es proporcionar una guía clara y concisa para la implementación de políticas y procedimientos relacionados con la gestión de personal, lo que permite a la empresa mejorar la eficiencia en la selección, capacitación y desarrollo de sus empleados.
+A través del manual se busca lograr un mejor equilibrio entre las necesidades de la empresa y las expectativas de los empleados, así como una mayor transparencia y comunicación en la gestión de recursos humanos. Esto contribuye a aumentar la productividad, reducir los costos y mejorar la satisfacción laboral de los empleados, lo que a su vez beneficia a la empresa en términos de competitividad y éxito en el mercado.
+El manual ofrece una estructura sólida para la gestión de personal, permitiendo a AKROS tomar decisiones informadas y basadas en datos, lo que ayuda a reducir errores y mejorar la calidad del proceso. Además, proporciona un marco común para la comunicación y la coordinación entre departamentos, lo que facilita la implementación de políticas y procedimientos coherentes.
+
+3. ALCANCE
+El Manual de Gestión de Talento Humano de AKROS abarca las siguientes áreas:
+  - Selección de personal para todos los departamentos (TH, TI, Legal, Logística, Comercial y Finanzas).
+  - Revisión de requisitos de candidatos para cada puesto vacante.
+  - Novedades de personal: actualizaciones en el historial laboral, cambios en la estructura organizacional o nuevos desafíos a los empleados.
+  - Vacaciones: planificación, solicitud y aprobación de días libres.
+  - Capacitación: programación, realización y evaluación de programas de formación para empleados.
+Se quedan fuera de este manual:
+  - Procesos específicos de TI, como implementación de software o mantenimiento de sistemas informáticos.
+  - Asesoramiento jurídico exclusivo, ya que se requiere la intervención del Departamento Legal.
+  - Políticas y procedimientos relacionados con la gestión de riesgos, seguridad y salud en el trabajo.
+
+4. DEFINICIONES
+  - Requisito de Candidato: Se considera que un candidato cumple con los requisitos si posee las calificaciones y habilidades solicitadas por la posición vacante.
+  - Nominación: El proceso de nominación implica la selección de personal para cubrir una vacante en el equipo de Talento Humano.
+  - Revisión de Requisitos: Se procede a revisar los requisitos del puesto vacante y compararlos con las calificaciones y habilidades presentadas por los candidatos.
+  - Vacación: La vacación es un período de descanso laboral que se otorga a los empleados según el número de años de servicio.
+  - Capacitación: La capacitación es un programa educativo diseñado para mejorar las habilidades y conocimientos de los empleados en áreas específicas.
+  - Análisis de Nómina: El análisis de nómina implica la revisión y actualización del sistema de pago de salarios y beneficios para asegurar que se ajuste a las políticas y regulaciones vigentes.
+  - Proceso de Selección: Se procede a evaluar y seleccionar al candidato más adecuado para cubrir una vacante en el equipo de Talento Humano.
+  - Contratación: La contratación implica la formalización del proceso de selección y la firma de un contrato laboral entre la empresa y el nuevo empleado.
+
+5. RESPONSABLES
+Proceso | Autoriza | Ejecuta | Verifica
+Selección de personal | Gerente de TH | Generalista de TH | Jefa de TH
+Revisión de requisitos de candidatos | Jefa de TH | Pasante de TH | Generalista de TH
+Consulta de pertinencia legal de requisitos | Jefa de TH | Asesor legal | Gerente de TH
+Novedades de personal | Jefa de TH | Analista de Nómina | Generalista de TH
+Vacaciones | Jefa de TH | Analista de Nómina | Generalista de TH
+Capacitación | Gerente de TH | Jefa de TH | Generalista de TH
+
+
+6. DESARROLLO DEL PROCEDIMIENTO
+1. Se solicita la creación de un cargo vacante en el sistema de gestión de personal de AKROS, indicando el cargo disponible y la fecha de inicio del proceso de selección.
+2. El Gerente de TH o su designado se procede a revisar los requisitos mínimos y necesarios para el cargo vacante, consultando con las áreas relevantes si es necesario.
+3. Se crea un anuncio público para el puesto vacante, publicándolo en la página web corporativa y en canales de comunicación internos, indicando la fecha límite de presentación de solicitudes.
+4. El Jefa de TH o su designado se encarga de revisar las solicitudes de candidatos recibidas, evaluando si cumplen con los requisitos mínimos y necesarios del cargo vacante.
+5. Se procede a la creación de un expediente para cada candidato seleccionado, donde se registran sus antecedentes, habilidades y experiencia relevantes.
+6. El Analista de Nómina o su designado se encarga de revisar y actualizar el registro de nóminas del personal seleccionado, asegurándose de que se ajusten a las nuevas condiciones laborales.
+7. Se procede a la notificación formal al candidato seleccionado, quien debe aceptar la oferta en un documento específico antes de comenzar su contrato laboral.
+
+7. AUTORIZACIONES Y EXCEPCIONES
+Se requiere la siguiente autorización para realizar cambios en la información del personal:
+  - Se solicita la aprobación del Gerente de TH para cualquier modificación en los requisitos de candidatos, novedades de personal o vacaciones.
+  - Se procede a la aprobación de la Jefa de TH y el Generalista de TH para realizar cambios en las nominales o realizar pagos de vacaciones.
+Se admiten excepciones en los siguientes casos:
+  - En caso de emergencia o imprevisto, se puede realizar un cambio sin autorización previa si se documenta el motivo y se comunica a la Jefa de TH.
+  - Se permite la realización de cambios en las nominales sin autorización previa si se cumple con los siguientes requisitos: se informa al Gerente de TH y se justifica el cambio.
+
+8. DOCUMENTOS ASOCIADOS
+Código | Documento | Descripción
+SOL-01 | Solicitud de apertura de plazas de pasantía | Solicitud de apertura de las tres plazas de pasantía, con justificación y aprobación registrada.
+PER-01 | Perfil del pasante de soporte | Perfil del pasante de soporte (VAC-01).
+ANU-01 | Anuncio de vacante: pasante de soporte | Anuncio de la vacante de pasante de soporte.
+FOR-01 | Formulario de postulación de Mariana López Cárdenas | Postulación de Mariana López Cárdenas, con vacantes de interés y disponibilidad.
+EVA-01 | Evaluación integrada de Mariana López Cárdenas | Evaluación integrada de Mariana López Cárdenas: entrevista y resultados por ámbito.
+MAT-01 | Matriz comparativa: pasante de soporte | Comparación de los tres candidatos para pasante de soporte; selección de Mariana.
+INF-01 | Informe jurídico sobre antecedentes penales | Informe jurídico ficticio sobre la pertinencia de solicitar antecedentes penales.
+SOL-03 | Solicitud de vacaciones de Carolina Rivas | Solicitud de vacaciones de Carolina, con fecha de presentación y aprobación.
+REG-02 | Registro de vacaciones de Carolina Rivas | Registro de vacaciones de Carolina, con solicitud, aprobación y periodo vigente.
+PLA-02 | Plan de capacitación en protección de información | Plan de capacitación sobre protección de información.
+
+
+9. CONTROL DE CAMBIOS
+Versión | Fecha | Autor | Descripción del cambio
+0.9 | 24 de julio de 2026 | Valeria Paredes León | Borrador para revisión
+1.0 | 31 de julio de 2026 | Valeria Paredes León | Versión aprobada por Daniela Cedeño Vargas
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elaborado por (firma simulada)
+
+  ______________________________
+  Daniela Cedeño Vargas
+  Gerente de TH - Aprobado por (firma simulada)
+

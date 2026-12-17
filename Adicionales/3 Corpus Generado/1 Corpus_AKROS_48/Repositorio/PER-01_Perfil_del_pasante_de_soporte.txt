@@ -1,0 +1,37 @@
+PERFIL DEL PASANTE DE SOPORTE
+=============================
+Código: PER-01
+Fecha: 4 de agosto de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Vacante: VAC-01
+Área: TI
+Supervisor: Esteban Andrade Solís, Especialista de TI
+Estado: Vigente
+
+
+OBJETIVO DEL PUESTO
+El objetivo principal del pasante de soporte es apoyar al equipo de TI en la gestión de tickets de usuarios, comprobaciones básicas de equipos y conectividad, diagnóstico de fallas bajo supervisión, y escalado de problemas que no puedan ser resueltos por el personal técnico.
+
+FUNCIONES
+  - Atender y registrar tickets de usuarios.
+  - Hacer comprobaciones básicas de equipos y conectividad.
+  - Apoyar el diagnóstico de fallas bajo supervisión.
+  - Escalar lo que no pueda resolver.
+
+FORMACIÓN Y CONOCIMIENTOS
+El pasante de soporte debe tener una formación en Sistemas o afín, desde quinto semestre. Los conocimientos previstos son:
+  - Windows y paquete ofimático.
+  - Nociones de redes.
+  - Hardware de equipos de oficina.
+No se exige experiencia laboral; cuenta la experiencia académica.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Supervisor (firma simulada)
+

@@ -1,0 +1,34 @@
+ANUNCIO DE VACANTE: PASANTE DE PRUEBAS DE SOFTWARE
+==================================================
+Código: ANU-05
+Fecha: 5 de agosto de 2026
+Vacante: VAC-05
+Publicación: 5 de agosto de 2026
+Cierre de postulaciones: 7 de agosto de 2026
+Postulación: talento.humano@akros.example (simulado)
+
+
+PASANTE DE PRUEBAS DE SOFTWARE - ANU-05
+Funciones
+Diseñar y ejecutar casos de prueba sencillos sobre aplicaciones internas
+Documentar los errores encontrados con los pasos para reproducirlos
+Verificar las correcciones
+Registrar las evidencias de cada prueba
+Requisitos
+Estudiante de Sistemas, Software o afín desde quinto semestre
+Nociones de pruebas de software
+Documentación de errores
+Hojas de cálculo
+Conocimiento básico de Windows
+Horario y modalidad
+  - Horario: 09:00 a 13:00
+  - Modalidad: pasantía de media jornada en el área TI
+Cómo postular
+Se solicita enviar el currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Publica (firma simulada)
+

@@ -1,0 +1,14 @@
+### 2.1 Objetivo
+
+El objetivo del Plan de Capacitación en Protección de Información es proporcionar a los pasantes y al personal involucrado en la implementación y seguimiento de políticas y procedimientos relacionados con la protección de información en AKROS.
+
+### 2.2 Recursos
+
+| Recurso | Descripción |
+|---------|-------------|
+| Personal involucrado | Valeria Paredes León (Jefa de TH), Sebastián Rojas Medina (Pasante de TH) y Paula Benítez Mora (Especialista en Automatización) |
+| Material preparado por especialistas | Paula Benítez Mora (material de capacitación sobre protección de información) |
+
+### 2.3 Observaciones
+
+Se quedan pendientes: evaluación de aprendizaje y informe de ejecución para el Plan de Capacitación en Protección de Información.

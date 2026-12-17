@@ -1,0 +1,41 @@
+INFORME DE CAPACITACIÓN SOBRE PROTECCIÓN DE INFORMACIÓN
+=======================================================
+Código: INF-04
+Fecha: 25 de septiembre de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Actividad: Capacitación sobre protección de información y uso de herramientas de IA
+Fecha de ejecución: 24 de septiembre de 2026, 10:00 a 12:00
+Facilitadora: Paula Benítez Mora, Especialista en Automatización
+Asistencia: 19 de 21 convocados
+
+
+ANTECEDENTES
+Se presentan los antecedentes previos a la capacitación del 24 de septiembre de 2026.
+  - Se encuentra disponible el Plan del 8 de septiembre de 2026 (PLA-02), que prevé la realización de la capacitación en protección de información.
+  - El material para la capacitación fue preparado por Paula Benítez Mora y se encuentra disponible según el documento ORI-02.
+
+ACTUACIONES
+Se describe la actuación realizada durante la capacitación del 24 de septiembre de 2026.
+  - La capacitación tuvo lugar el 24 de septiembre de 2026, de 10:00 a 12:00 horas, en un formato presencial.
+  - Fue coordinada por Valeria Paredes León y dictada por Paula Benítez Mora.
+  - Asistieron 19 personas, mientras que dos convocados no se presentaron (Lucía Zambrano Ruiz y Jorge Medina López).
+
+RESULTADOS
+Se presentan los resultados de la capacitación del 24 de septiembre de 2026.
+  - Se desarrollaron contenidos sobre qué es información sensible, buenas prácticas de contraseñas y correo, qué no pegar en una herramienta de IA (datos personales, datos de nómina, credenciales), ejemplos cotidianos y recomendaciones.
+  - La asistencia fue registrada por Sebastián Rojas Medina según el documento REG-04.
+
+LIMITACIONES
+Se identifican las limitaciones de la capacitación del 24 de septiembre de 2026.
+  - Se encuentra pendiente poner el material a disposición de las personas ausentes.
+  - La versión actual no incluye una prueba de aprendizaje, por lo que solo se registra asistencia y contenidos.
+
+EMISIÓN
+Informe elaborado por Valeria Paredes León, Jefa de TH. Sin firma auténtica.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elaborado por (firma simulada)
+

@@ -1,0 +1,40 @@
+FORMULARIO DE POSTULACIÓN DE TOMÁS AGUIRRE MENDOZA
+==================================================
+Código: FOR-04
+Fecha: 7 de agosto de 2026
+Postulante: Tomás Aguirre Mendoza
+Fecha de postulación: 7 de agosto de 2026
+
+
+DATOS DE LA POSTULACIÓN
+Campo | Registro | Estado
+Nombre completo | Tomás Aguirre Mendoza | Registrado
+Correo de contacto | tomas.aguirre@correo-ficticio.example | Registrado
+Teléfono | 0990000004 | Registrado
+Formación en curso | Sexto semestre de la carrera de Redes, Instituto Universitario Ficticio de la Sierra | Registrado
+VAC-01 - Pasante de soporte | Interés: sí | Registrado
+VAC-02 - Pasante de gestión documental | Interés: sí | Registrado
+VAC-03 - Pasante de automatización | Interés: sí | Registrado
+VAC-04 - Pasante de infraestructura | Interés: sí | Registrado
+Disponibilidad | 09:00 a 13:00 | Registrado
+Experiencia laboral formal | - | No aplica
+Currículum adjunto | CV-04 | Registrado
+Cédula de identidad | Sin entregar a la fecha | Pendiente
+Referencia académica | Sin entregar a la fecha | Pendiente
+
+
+MOTIVACIÓN Y OBSERVACIONES
+Me interesa especialmente postularme para VAC-01 debido a mi experiencia en redes y configuración de infraestructura, adquirida durante mis prácticas en el laboratorio del instituto universitario. Creo que puedo aplicar estas habilidades en un entorno de soporte técnico. Además, me gustaría aprovechar la oportunidad para ampliar mi conocimiento en TI y desarrollar nuevas habilidades.
+
+ANTECEDENTES
+  - [CV-04] Tomás Aguirre Mendoza
+  - [ANU-01] Se publica Pasante de soporte en TI.
+  - [ANU-02] Se publica Pasante de gestión documental en TH.
+  - [ANU-03] Se publica Pasante de automatización en TI.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Tomás Aguirre Mendoza
+  Pasante de infraestructura de TI - Postulante (firma simulada)
+

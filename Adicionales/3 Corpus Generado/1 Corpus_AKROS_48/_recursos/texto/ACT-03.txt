@@ -1,0 +1,19 @@
+### 1. Descripción del mantenimiento realizado
+
+El equipo EQ-028 fue sometido a un mantenimiento integral, que incluyó la revisión de la fuente de poder y la ventilación, así como una limpieza interna y actualización del sistema. Además, se realizaron pruebas para asegurarse de que el equipo estuviera funcionando correctamente.
+
+### 2. Resultados de las pruebas
+
+Se realizaron pruebas repetidas sin apagados y con carga normal de trabajo, lo que indica que el equipo EQ-028 ha sido reparado exitosamente y está listo para su uso.
+
+### 3. Devolución del equipo EQ-041
+
+El equipo EQ-041 fue devuelto a su ubicación original una vez finalizado el mantenimiento del EQ-028. Fernando Acosta Véliz recibió el equipo en préstamo previamente, y se procede a devolverlo.
+
+### 4. Recepción del equipo EQ-028
+
+El equipo EQ-028 fue recibido por Fernando Acosta Véliz una vez finalizado su mantenimiento. Se procede a recibir el equipo y asegurarse de que esté en buen estado.
+
+### 5. Conclusión
+
+La operación realizada ha sido exitosa, y se procede a cerrar este acta como parte del ACT-02.

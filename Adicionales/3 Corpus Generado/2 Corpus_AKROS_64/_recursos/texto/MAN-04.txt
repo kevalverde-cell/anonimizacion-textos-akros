@@ -1,0 +1,64 @@
+## 2. Objetivo
+El Manual de control de accesos y manejo de información de AKROS tiene como objetivo proporcionar una guía clara y concisa para la gestión de la seguridad y la privacidad de la información, así como el control de accesos a sistemas y áreas del edificio. Este manual busca garantizar que se cumplan las políticas y procedimientos establecidos por AKROS para proteger su activo más valioso: la información.
+
+Al utilizar este manual, AKROS logra mejorar la eficiencia en la gestión de sus recursos humanos y tecnológicos, reduciendo el riesgo de errores o pérdidas de información. Además, se garantiza que todos los empleados tengan acceso a la información necesaria para realizar su trabajo de manera segura y efectiva. Este manual proporciona una base sólida para la implementación de políticas y procedimientos que beneficien a AKROS en su crecimiento y desarrollo.
+
+## 3. Alcance
+Este manual aborda los aspectos de control de accesos y manejo de información en AKROS, enfocándose en la gestión de cuentas y permisos, así como en el manejo de archivos e información de trabajo. Cubre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI), abordando los procesos relacionados con la autorización, asignación, revisión y retiro de cuentas y permisos.
+
+Este manual complementa a los manuales MAN-01, MAN-02 y MAN-03, cubriendo aspectos específicos de gestión de información y control de accesos. Se enfoca en proporcionar una guía clara y concisa para la implementación de políticas y procedimientos efectivos en las áreas de TH y TI, garantizando un manejo seguro y eficiente de la información y los recursos.
+
+## 4. Definiciones
+- Autorización: Es el proceso mediante el cual se otorga permiso para acceder a información confidencial o realizar acciones específicas en la empresa.
+- Asignación: Se refiere al proceso de asignar tareas y responsabilidades a los empleados, incluyendo la gestión de cuentas y permisos.
+- Revisión de cuenta: Es el proceso de revisar y actualizar la información de un empleado o contrato para asegurar que se mantenga actualizada y precisa.
+- Retiro de cuenta: Se refiere al proceso de eliminar la información de un empleado o contrato cuando ya no es necesario mantenerla en la empresa.
+- Archivo: Es una unidad de almacenamiento digital donde se guardan documentos, informes y otros tipos de información relacionada con la empresa.
+- Permisos: Son derechos otorgados a los empleados para realizar acciones específicas en la empresa, como acceder a ciertas áreas o realizar cambios en el sistema de gestión.
+- Cuenta: Es un registro único que se asigna a cada empleado o contrato para gestionar su acceso y permisos en la empresa.
+- Contrato: Es un acuerdo formal entre la empresa y un empleado o proveedor, que establece las condiciones y responsabilidades relacionadas con el trabajo.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita la creación de una nueva cuenta de acceso para un empleado que ha sido contratado recientemente, y se procede a asignarle un código de acceso único (CAU) y un nombre de usuario (NU). Este proceso se realiza por el Gerente de TH o su designado.
+
+2. El Generalista de TH o el Pasante de TI verifica la existencia del empleado en la base de datos de personal y verifica que tenga los requisitos necesarios para acceder a la información de trabajo.
+
+3. Se procede a asignar un permiso de acceso al empleado, que se registra en el registro de permisos de acceso (RPA) junto con su CAU y NU. El Gerente de TI o su designado es responsable de realizar este paso.
+
+4. Para los empleados que requieren acceso a información confidencial, se solicita la autorización del Jefa de TH o su designado, quien debe firmar el documento de autorización (DA) correspondiente.
+
+5. Se procede a revisar y actualizar periódicamente la lista de permisos de acceso para asegurarse de que esté al día con los cambios en la estructura organizacional y las necesidades del empleado.
+
+6. Cuando un empleado deja su puesto, se solicita el retiro de sus cuentas de acceso y permisos, y se procede a eliminarlos del registro de personal (RP) y del RPA. El Gerente de TI o su designado es responsable de realizar este paso.
+
+7. Se realiza una revisión periódica del proceso de control de accesos para asegurarse de que esté funcionando correctamente y se actualiza según sea necesario.
+
+[IMAGEN: diagrama_accesos]
+
+## 7. Autorizaciones y excepciones
+Requisitos de autorización
+
+Para solicitar una nueva autorización o modificar una existente, es necesario cumplir con los siguientes requisitos:
+- Presentar la solicitud de autorización completa y firmada por el titular del cargo.
+- Proporcionar razones claras y justificadas para la solicitud.
+- Cumplir con las políticas y procedimientos establecidos en este manual.
+
+Emissiones de autorizaciones
+
+Las autorizaciones se emiten a los siguientes cargos:
+- Gerente de TH
+- Jefa de TH
+- Generalista de TH
+
+### Excepciones admitidas
+
+En casos excepcionales, se admite la autorización para:
+- Situaciones de emergencia o imprevistos.
+- Cambios en las políticas o procedimientos establecidos.
+
+Documentación de excepciones
+
+Las excepciones deben ser documentadas mediante un informe detallado y firmado por el titular del cargo, que debe ser aprobado por el Gerente de TH antes de su implementación.

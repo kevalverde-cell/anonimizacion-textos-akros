@@ -1,0 +1,19 @@
+## Fundamento de la decisión
+
+Para tomar la decisión final sobre la contratación del pasante de gestión documental, se analizaron los resultados de las evaluaciones realizadas durante la proceso de selección. Cada candidato fue evaluado en función de su rendimiento en tres ejercicios: soporte, gestión documental y automatización.
+
+Los puntajes obtenidos por cada candidato fueron los siguientes:
+
+| Candidato | Soporte | Gestión Documental | Automatización |
+|----------|---------|-------------------|---------------|
+| Luis Ponce Arias | 85/100 | 72/100 | 65/100 |
+| Mariana López Cárdenas | 68/100 | 85/100 | 60/100 |
+| Natalia Freire Soto | 75/100 | 70/100 | 90/100 |
+
+Se observa que Luis Ponce Arias obtuvo los mejores puntajes en el soporte y la gestión documental, lo cual es consistente con las habilidades y conocimientos expresados en su perfil. Por otro lado, Mariana López Cárdenas obtuvo los mejores puntajes en la gestión documental, pero su rendimiento en el soporte fue más limitado.
+
+En cuanto a Natalia Freire Soto, aunque no obtuvo los mejores puntajes en ningún ejercicio, su habilidad en automatización fue destacada. Sin embargo, su rendimiento en la gestión documental fue menos consistente con sus conocimientos y habilidades expresados en su perfil.
+
+En función de estos resultados, se consideró que Luis Ponce Arias demostró una mayor coherencia entre sus conocimientos y habilidades expresadas en su perfil y los resultados obtenidos durante las evaluaciones. Por lo tanto, se procede a seleccionar al candidato Luis Ponce Arias como pasante de gestión documental.
+
+Se queda pendiente la contratación del pasante Mariana López Cárdenas y Natalia Freire Soto en un futuro proximo.

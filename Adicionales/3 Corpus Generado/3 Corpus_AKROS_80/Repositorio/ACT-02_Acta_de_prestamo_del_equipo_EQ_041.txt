@@ -1,0 +1,42 @@
+ACTA DE PRÉSTAMO DEL EQUIPO EQ-041
+==================================
+Código: ACT-02
+Fecha: 22 de septiembre de 2026
+Entrega: Diego Romero Silva, Pasante de TI
+Recibe: Fernando Acosta Véliz, Analista de Finanzas
+Autoriza: Andrés Molina Castro, Gerente de TI
+Estado: Préstamo vigente
+
+
+RECURSO PRESTADO
+Equipo | Motivo | Devolución prevista
+EQ-041 | Mantenimiento del EQ-028 (TIC-01) | 25 de septiembre de 2026
+
+
+2. OBJETIVO
+El objetivo principal del Plan de Mantenimiento del Equipo EQ-028 es garantizar la continuidad del trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento y reparación del equipo.
+
+2. RECURSOS
+  - Diego Romero Silva, Pasante de TI
+  - Fernando Acosta Véliz, Analista de Finanzas
+
+NOVEDADES
+Sin novedades en la entrega.
+
+CONFORMIDAD (SIMULADA)
+Fernando Acosta manifiesta su conformidad con el préstamo. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Entrega (firma simulada)
+
+  ______________________________
+  Fernando Acosta Véliz
+  Analista de Finanzas - Recibe (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+

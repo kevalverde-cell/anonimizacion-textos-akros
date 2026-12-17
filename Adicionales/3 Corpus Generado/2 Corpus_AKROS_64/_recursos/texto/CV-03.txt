@@ -1,0 +1,31 @@
+### Perfil
+
+- Estudiante en Sexto semestre de la carrera de Sistemas, Universidad Ficticia del Pacífico
+- Desarrollador de software con experiencia en automatización y programación
+
+### Formación académica
+
+- Carrera de Sistemas, Universidad Ficticia del Pacífico (2024 - 2026)
+- Sexto semestre actualmente cursado
+
+### Experiencia académica
+
+- Programación y automatización:
+  - Desarrollo de scripts en Python para tareas repetitivas
+  - Implementación de un proyecto de curso que automatiza la generación de reportes
+
+### Experiencia laboral
+
+No tiene experiencia laboral formal.
+
+### Conocimientos
+
+- Língua de programación principal: Python
+- Lógica de programación y manejo de estructuras de control
+- Manejo de archivos CSV y bases de datos
+- Control de versiones básico (Git)
+
+### Disponibilidad
+
+- Horarios disponibles: 09:00 a 13:00
+- Disponible para reuniones y proyectos durante este horario

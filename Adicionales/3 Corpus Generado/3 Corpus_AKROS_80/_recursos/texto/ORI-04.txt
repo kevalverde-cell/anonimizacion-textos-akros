@@ -1,0 +1,28 @@
+### 2.1 Objetivo
+
+El objetivo principal de este manual es proporcionar una guía clara y concisa para la implementación y mantenimiento del control de accesos y manejo de archivos en AKROS.
+
+### 2.2 Conceptos básicos sobre cuentas, permisos y archivo
+
+#### Cuentas personales
+La cuenta personal se utiliza para fines administrativos y de trabajo. Se solicita una cuenta personal para cada pasante que ingresa a la empresa. La clave de la cuenta no se comparte ni se anota.
+
+#### Permisos
+Los permisos son los aprobados para su cargo y cualquier acceso adicional se pide a su supervisor. Nunca se solicitan permisos por cuenta propia. Por ejemplo, un pasante que ingresa como pasante de soporte (PER-01) solo necesita el permiso para la cuenta personal del pasante de soporte.
+
+#### Archivos de trabajo
+Los archivos de trabajo deben ser guardados en un lugar seguro y accesible. Se recomienda utilizar una carpeta en la unidad de almacenamiento compartido de AKROS, o un servicio de almacenamiento en la nube (siempre que se haya obtenido la autorización del supervisor). Los archivos deben nombrarse con claridad y concisión, indicando el nombre del pasante y el tipo de archivo.
+
+#### Ejemplos cotidianos
+
+* Un pasante de soporte (PER-01) debe guardar sus archivos en la carpeta "Soporte" de su cuenta personal.
+* Un pasante de TI (SOL-02) debe guardar sus archivos en la carpeta "Automatización" de su cuenta personal.
+
+#### Pérdida o acceso no autorizado
+
+Si se pierde un acceso o se recibe un archivo que no corresponde, se debe informar inmediatamente al supervisor. El pasante debe solicitar una nueva clave y cambiar el nombre del archivo para evitar cualquier problema futuro.
+
+#### Ejemplos cotidianos
+
+* Un pasante de soporte (PER-01) pierde su acceso y debe contactar con Esteban Andrade para obtener una nueva clave.
+* Un pasante de TI (SOL-02) recibe un archivo que no corresponde a su trabajo y debe informar a Paula Benítez, quien se encargará de resolver el problema.

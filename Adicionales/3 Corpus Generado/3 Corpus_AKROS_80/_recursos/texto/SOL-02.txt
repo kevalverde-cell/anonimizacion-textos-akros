@@ -1,0 +1,27 @@
+### Solicitud de accesos para nuevos pasantes (Solicitud)
+
+#### Antecedentes
+
+| Documento | Descripción | Fecha |
+| --- | --- | --- |
+| [PER-01] | Pasante de soporte, área TI | 08/13/2026 |
+| [PER-02] | Pasante de gestión documental, área TH | 08/13/2026 |
+| [PER-03] | Pasante de automatización, área TI | 08/13/2026 |
+
+#### Objetivo
+
+El objetivo de esta solicitud es obtener los accesos necesarios para los tres pasantes incorporados en nuestra empresa, con permisos diferenciados y aprobación de responsables.
+
+#### Justificación
+
+La incorporación de estos pasantes es un paso importante en el proceso de crecimiento y desarrollo de nuestra empresa. Para garantizar su seguridad y eficiencia, es necesario establecer los accesos adecuados para cada área del departamento. Los pasantes tienen las habilidades y conocimientos necesarios para realizar sus funciones, pero es fundamental asegurarnos de que tengan el acceso correcto a la información y recursos requeridos.
+
+Se solicita la aprobación de los responsables de cada área para que se puedan establecer los accesos necesarios. La TI ha proporcionado la autorización final para la implementación de estos accesos, garantizando su seguridad y privacidad.
+
+#### Procedimiento
+
+Este procedimiento se rige por el Manual de Coordinación TH-TI (MAN-03), que establece las normas y protocolos para la coordinación entre los departamentos de Talento Humano y Tecnologías de la Información. Se sigue el procedimiento MAN-03 para garantizar la ejecución de esta solicitud.
+
+#### Conclusión
+
+Se solicita la aprobación inmediata para que se puedan establecer los accesos necesarios para los tres pasantes incorporados en nuestra empresa. La seguridad y eficiencia de nuestros empleados dependen de la implementación de estos accesos, y se garantiza que se siguen las normas y protocolos establecidos en el Manual de Coordinación TH-TI.

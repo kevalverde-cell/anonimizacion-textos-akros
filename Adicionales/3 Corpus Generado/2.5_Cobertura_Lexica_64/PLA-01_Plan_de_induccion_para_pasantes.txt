@@ -1,0 +1,45 @@
+PLAN DE INDUCCIÓN PARA PASANTES
+===============================
+Código: PLA-01
+Fecha: 14 de agosto de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Participantes: Mariana López Cárdenas, Luis Ponce Arias, Natalia Freire Soto
+Periodo: 17 al 18 de agosto de 2026
+Estado: Planificado
+
+
+OBJETIVO
+El objetivo del presente Plan de Inducción es garantizar que los pasantes reciban una formación adecuada para realizar sus funciones en el área correspondiente, asegurando la continuidad y eficiencia en las tareas asignadas.
+
+RECURSOS
+Equipo | Descripción
+EQ-017 | Equipamiento de soporte técnico
+EQ-018 | Computadora para gestión documental
+EQ-019 | Estación de trabajo con acceso a automatización
+
+
+OBSERVACIONES
+Se solicita la colaboración de los supervisores y personal involucrado en el proceso de inducción, así como la disponibilidad de recursos adicionales según sea necesario.
+En las próximas semanas se realizarán reuniones periódicas para evaluar el progreso y ajustar las actividades según sea necesario. Se procederá a monitorear el desempeño de los pasantes y realizar ajustes en su formación según sea necesario.
+Se queda pendiente la revisión del plan de formación para pasantes y se solicita a Valeria Paredes León, Jefa de TH, y Camila Vera Ríos, Generalista de TH, que se comuniquen con los supervisores para coordinar las actividades.
+
+ACTIVIDADES PROGRAMADAS
+Fecha y hora | Actividad | Responsable | Participantes
+17 ago, 09:00 | Bienvenida y presentación del equipo | Camila Vera Ríos | Los tres pasantes
+17 ago, 10:00 | Entrega de equipos y activación de cuentas | Diego Romero Silva y Mateo Cabrera Flores | Los tres pasantes
+17 ago, 11:30 | Recorrido por los procedimientos de TH y TI | Valeria Paredes León | Los tres pasantes
+18 ago, 09:00 | Inducción específica de soporte | Esteban Andrade Solís | Mariana López Cárdenas
+18 ago, 09:00 | Inducción específica de gestión documental | Camila Vera Ríos | Luis Ponce Arias
+18 ago, 09:00 | Inducción específica de automatización | Paula Benítez Mora | Natalia Freire Soto
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elabora (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Revisa (firma simulada)
+

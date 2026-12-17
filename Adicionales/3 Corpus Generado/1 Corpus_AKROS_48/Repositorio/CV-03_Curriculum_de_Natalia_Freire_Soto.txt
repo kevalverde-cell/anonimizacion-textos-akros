@@ -1,0 +1,41 @@
+CURRÍCULUM DE NATALIA FREIRE SOTO
+=================================
+Nombre: Natalia Freire Soto
+Teléfono: 0990000003
+Correo: natalia.freire@correo-ficticio.example
+Actualizado: 7 de agosto de 2026
+
+
+PERFIL
+  - Nacionalidad: Ecuadoriana
+  - Edad: [edad no disponible]
+  - Dirección: [dirección no disponible]
+  - Teléfono: [teléfono no disponible]
+
+FORMACIÓN ACADÉMICA
+Estudios en curso:
+  - Carrera de Sistemas, Universidad Ficticia del Pacífico (Sexto semestre)
+
+EXPERIENCIA ACADÉMICA
+Programación y automatización:
+  - Desarrollo de scripts en Python para tareas repetitivas
+  - Proyecto de curso que automatiza la generación de reportes
+
+EXPERIENCIA LABORAL
+No registra experiencia laboral formal.
+
+CONOCIMIENTOS
+  - Lenguajes de programación: Python
+  - Lógica de programación
+  - Manejo de archivos CSV
+  - Control de versiones básico
+
+DISPONIBILIDAD
+Disponible para trabajar desde el 09 de agosto de 2026.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Natalia Freire Soto
+  Pasante de automatización de TI - Postulante (firma simulada)
+

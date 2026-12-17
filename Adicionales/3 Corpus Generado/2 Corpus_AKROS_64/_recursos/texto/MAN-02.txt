@@ -1,0 +1,77 @@
+## 2. Objetivo
+El objetivo del Manual de Atención de TI de AKROS es proporcionar una guía clara y concisa para la atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos en el ámbito de las Tecnologías de la Información.
+
+Este manual se logra a través de un proceso que busca garantizar la eficiencia y eficacia en la atención de los problemas informáticos, reduciendo así los tiempos de respuesta y resolución. Al tener una guía estándar, el equipo de TI puede enfocarse en resolver los problemas de manera más rápida y precisa, lo que a su vez beneficia a AKROS en términos de productividad y competitividad en el mercado.
+
+El uso de este manual también permite a AKROS cumplir con los estándares de calidad y seguridad informática, reduciendo así el riesgo de incidentes y problemas técnicos. Además, proporciona una base sólida para la capacitación y formación del personal técnico, asegurando que estén siempre actualizados en las últimas tendencias y tecnologías de TI.
+
+## 3. Alcance
+El manual de atención de TI de AKROS tiene como objetivo cubrir la atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos en las áreas de Tecnologías de la Información (TI) y Talento Humano (TH).
+
+Las áreas cubiertas por este manual son: TI, TH, logística y comercial. Los cargos que están dentro del alcance de este manual son: Gerente de TI, Especialista de TI, Especialista en Automatización y Pasante de TI. Las procesos cubiertos incluyen el registro y atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos. Los procesos de automatización están fuera del alcance de este manual.
+
+El proceso general implica la recepción de solicitudes de ayuda (tickets) en un sistema de gestión de tickets, donde se asigna un número de ticket y se crea un registro de la solicitud. Luego, el especialista de TI o pasante de TI se encarga de diagnosticar el problema y realizar las acciones necesarias para resolverlo. El mantenimiento de los equipos y accesos también es parte del proceso, y se incluye en el seguimiento de los tickets.
+
+## 4. Definiciones
+- Ticket: Es un registro formal que describe un problema, solicitud o incidente relacionado con las tecnologías de la información y el talento humano de AKROS. Se utiliza para gestionar y resolver los problemas informáticos y de TI.
+
+- Diagnóstico: Es el proceso de identificar y analizar el origen de un problema técnico para determinar su causa raíz y encontrar soluciones efectivas.
+
+- Mantenimiento: Se refiere a la serie de acciones y actividades realizadas periódicamente o continuas para asegurar que los equipos, sistemas y tecnologías de TI funcionen correctamente y sin interrupciones.
+
+- Equipo: Es una máquina o dispositivo que utiliza tecnología informática para realizar tareas específicas, como computadoras, servidores, routers, entre otros.
+
+- Acceso: Se refiere a la capacidad de una persona para utilizar recursos informáticos y sistemas protegidos por contraseñas, autenticación y autorización.
+
+- Automatización: Es el proceso de implementar algoritmos y técnicas informáticas para realizar tareas repetitivas o complejas de manera eficiente y sin intervención humana.
+
+- Problema técnico: Es un error o fallo en la operación de un sistema, equipo o tecnología que requiere atención e intervención para su solución.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+- Registro del ticket
+  Se solicita al usuario que registre el ticket en el sistema de gestión de tickets (SGT), proporcionando información detallada sobre el problema o solicitud.
+
+  - El Pasante de TI registra el ticket y verifica que se cumplan los requisitos mínimos para su creación.
+  - El ticket se asigna a un especialista de TI, quien recibe notificación de la solicitud de atención.
+
+- Diagnóstico inicial
+  Se procede a realizar una evaluación inicial del problema o solicitud, utilizando herramientas y técnicas de diagnóstico disponibles en el sistema de gestión de tickets (SGT).
+
+  - El especialista de TI realiza el diagnóstico inicial y determina si se requiere intervención técnica.
+  - Se crea un registro de la evaluación inicial en el SGT.
+
+- Atención técnica
+  Se asigna al especialista de TI para realizar las acciones necesarias para resolver el problema o solicitud.
+
+  - El especialista de TI realiza las acciones técnicas requeridas y proporciona una solución.
+  - El ticket se actualiza con la solución proporcionada por el especialista de TI.
+
+- Aprobación del mantenimiento
+  Se solicita aprobación para realizar mantenimiento en los equipos afectados, según sea necesario.
+
+  - El Gerente de TI aprobó o rechazó la solicitud de mantenimiento.
+  - Se registra la decisión en el registro de mantenimiento (RM).
+
+- Gestión de accesos
+  Se solicita actualización del acceso al sistema para garantizar la seguridad y privacidad.
+
+  - El especialista de TI realiza la actualización del acceso según sea necesario.
+  - Se registra la actualización en el registro de accesos (RA).
+
+[IMAGEN: captura_tickets]
+
+## 7. Autorizaciones y excepciones
+- Autorizaciones y excepciones
+
+Para realizar cualquier trabajo relacionado con el sistema de TI de AKROS, es necesario obtener las autorizaciones necesarias. Estas incluyen:
+
+| Tipo de autorización | Requisitos |
+| --- | --- |
+| Acceso a hardware | Deberá ser un empleado autorizado en la empresa y tener un rol que requiera acceso al equipo. |
+| Modificación de configuración | Debe ser el especialista de TI responsable del área correspondiente o el gerente de TI, con la debida autorización de TI. |
+| Instalación de software | Solo se permiten las instalaciones realizadas por el especialista en automatización y el gerente de TI. |
+
+Se admiten excepciones para situaciones de emergencia, como fallas en el sistema o pérdidas de datos importantes, siempre que se documente la situación y se justifique la necesidad de la autorización expedida. En estos casos, se debe presentar una solicitud detallada con los motivos y la solución propuesta para su aprobación.

@@ -1,0 +1,58 @@
+ACTA DE ENTREGA DE EQUIPOS A PASANTES
+=====================================
+Código: ACT-01
+Fecha: 17 de agosto de 2026
+Entrega: Diego Romero Silva, Pasante de TI
+Autoriza: Andrés Molina Castro, Gerente de TI
+Hora: 10:00
+Estado: Entregado
+
+
+APARTADOS DE ENTREGA
+Apartado | Receptor | Equipo | Estado | Conformidad
+A | Mariana López Cárdenas (Pasante de soporte de TI) | EQ-017 | Entregado | Conforme (simulada)
+B | Luis Ponce Arias (Pasante de gestión documental de TH) | EQ-018 | Entregado | Conforme (simulada)
+C | Natalia Freire Soto (Pasante de automatización de TI) | EQ-019 | Entregado | Conforme (simulada)
+
+
+ACTA CONJUNTA DE ENTREGA DE EQUIPOS A PASANTES (ACT-01)
+Operación Realizada
+Se procede a la entrega conjunta de los equipos EQ-017, EQ-018 y EQ-019 a los pasantes Diego Romero Silva y Luis, respectivamente. Natalia recibirá el equipo EQ-019 en un momento posterior, según se acordó con la gerencia.
+
+ANTECEDENTES
+La solicitud para la entrega de estos equipos fue aprobada por la gerencia el 14 de agosto de 2026, mediante la documentación SOL-02. Se solicita que los responsables aprobadores de cada pasante y la TI den su autorización final antes del acceso al área de trabajo.
+El procedimiento para solicitar accesos para nuevos pasantes es el siguiente: MAN-03. Solicitud de accesos para nuevos pasantes (Solicitud).
+
+PERSONAS INVOLUCRADAS
+  - Diego Romero Silva, Pasante de TI
+  - Andrés Molina Castro, Gerente de TI
+  - Camila Vera Ríos, Generalista de TH
+
+NOVEDADES
+Sin novedades en la entrega.
+
+CONFORMIDAD (SIMULADA)
+Los receptores manifiestan su conformidad. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Entrega (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+
+  ______________________________
+  Mariana López Cárdenas
+  Pasante de soporte de TI - Recibe (apartado A) (firma simulada)
+
+  ______________________________
+  Luis Ponce Arias
+  Pasante de gestión documental de TH - Recibe (apartado B) (firma simulada)
+
+  ______________________________
+  Natalia Freire Soto
+  Pasante de automatización de TI - Recibe (apartado C) (firma simulada)
+

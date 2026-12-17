@@ -1,0 +1,41 @@
+PERFIL DEL PASANTE DE AUTOMATIZACIÓN
+====================================
+Código: PER-03
+Fecha: 4 de agosto de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Vacante: VAC-03
+Área: TI
+Supervisor: Paula Benítez Mora, Especialista en Automatización
+Estado: Vigente
+
+
+PERFIL DEL PASANTE DE AUTOMATIZACIÓN (PERFIL DE PUESTO)
+
+OBJETIVO DEL PUESTO
+El objetivo principal de este puesto es apoyar la gestión documental de TH, las automatizaciones de TI y reforzar el soporte de TI mediante la implementación de scripts sencillos y la preparación de automatizaciones ficticias.
+
+FUNCIONES
+  - Apoyar la preparación de automatizaciones ficticias.
+  - Escribir y probar scripts sencillos para automatizar tareas y procesos.
+  - Documentar los flujos desarrollados mediante scripts y automatizaciones.
+
+FORMACIÓN Y CONOCIMIENTOS
+El pasante debe tener una formación en Sistemas o afín desde quinto semestre. Se requiere conocimiento básico de:
+  - Lenguajes de programación (Python u otro).
+  - Lógica de programación.
+  - Manejo de archivos y datos.
+No se exige experiencia laboral; la experiencia académica es valorada en su lugar.
+
+HORARIO
+La pasantía será de media jornada, desde las 09:00 hasta las 13:00, de lunes a viernes.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Supervisor (firma simulada)
+

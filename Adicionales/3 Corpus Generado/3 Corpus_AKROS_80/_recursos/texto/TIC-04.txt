@@ -1,0 +1,12 @@
+### ## Problema
+
+Una herramienta de trabajo instalada en el EQ-020 quedó con la configuración incompleta y no puede ser utilizada por Tomás Aguirre Mendoza.
+
+### ## Acciones realizadas
+- 18 ago: Mateo Cabrera Flores registra el ticket TIC-04.
+- 18 ago: Sofía Delgado Núñez verifica que los accesos correspondientes a la solicitud de Tomás estén autorizados y completos según el manual MAN-02.
+- 18 ago: Sofía Delgado Núñez completa la configuración dentro de los accesos autorizados.
+
+### ## Resolución
+
+La herramienta de trabajo se ha configurado correctamente, y Tomás Aguirre Mendoza confirma que ya puede utilizarla.

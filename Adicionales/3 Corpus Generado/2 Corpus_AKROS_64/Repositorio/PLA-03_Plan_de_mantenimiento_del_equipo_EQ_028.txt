@@ -1,0 +1,42 @@
+PLAN DE MANTENIMIENTO DEL EQUIPO EQ-028
+=======================================
+Código: PLA-03
+Fecha: 21 de septiembre de 2026
+Elaborado por: Sofía Delgado Núñez, Especialista de TI
+Equipo: EQ-028 (usuario: Fernando Acosta Véliz, Finanzas)
+Equipo de reemplazo: EQ-041 (préstamo temporal)
+Estado: Planificado
+
+
+2.1 OBJETIVO
+El objetivo del Plan de Mantenimiento del Equipo EQ-028 es garantizar la continuidad de trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento y reparación del equipo, minimizando las interrupciones en su labor.
+
+2.2 RECURSOS
+Persona | Responsabilidad
+Sofía Delgado Núñez | Especialista de TI responsable del mantenimiento y diagnóstico del equipo EQ-028.
+Diego Romero Silva | Pasante de TI que asistirá a Sofía en el mantenimiento y reparación del equipo, según las instrucciones previamente recibidas.
+Fernando Acosta Véliz | Analista de Finanzas que realizará las pruebas finales del equipo después de su reparación.
+
+
+2.3 OBSERVACIONES
+  - Se solicita la colaboración activa y constante de Sofía Delgado Núñez y Diego Romero Silva para asegurar el cumplimiento del plan de mantenimiento.
+  - Fernando Acosta Véliz debe informar a Sofía sobre cualquier cambio o inquietud relacionada con el equipo EQ-028 durante las pruebas finales.
+
+CRONOGRAMA PREVISTO
+Fecha | Actividad | Responsable
+21 sep | Diagnóstico inicial del EQ-028 | Sofía Delgado Núñez
+22 sep | Préstamo del EQ-041 al usuario y retiro del EQ-028 | Diego Romero Silva
+22 al 25 sep | Mantenimiento del EQ-028 | Sofía Delgado Núñez
+25 sep | Pruebas, devolución del EQ-041 y entrega del EQ-028 | Sofía Delgado Núñez y Diego Romero Silva
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Elabora (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+

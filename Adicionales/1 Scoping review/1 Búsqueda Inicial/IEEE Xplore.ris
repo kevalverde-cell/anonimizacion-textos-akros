@@ -1,0 +1,447 @@
+TY  - JOUR
+TI  - Corrections to “Toward Privacy Preservation Using Clustering Based Anonymization: Recent Advances and Future Research Outlook”
+AU  - Majeed, A
+AU  - Khan, S
+AU  - Hwang, S Oun
+T2  - IEEE Access
+AB  - Presents corrections to the paper, Corrections to “Toward Privacy Preservation Using Clustering Based Anonymization: Recent Advances and Future Research Outlook”.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ACCESS.2024.3523116
+VL  - 13
+SP  - 10883
+EP  - 10883
+UR  - https://ieeexplore.ieee.org/document/10847618
+KW  - Privacy
+ER  - 
+
+TY  - JOUR
+TI  - Toward Secure and Anonymous Patient Monitoring: An Authenticated Key Agreement Protocol With Secure De-Anonymization
+AU  - Nezamdoust, M
+AU  - Alizadeh, M
+T2  - IEEE Access
+AB  - Smart homes equipped with Internet of Things (IoT)–based remote patient monitoring (RPM) systems significantly improve healthcare delivery for vulnerable populations. However, the transmission of sensitive health data over public networks presents critical privacy and security challenges. Existing authenticated key agreement (AKA) protocols often fall short. They either rely on trusted third parties or lack support for secure patient re-identification. This paper proposes a novel lightweight AKA protocol based on zero-trust security principles. It integrates hash functions and exclusive OR (XOR) operations to ensure mutual authentication, session key (SK) confidentiality, and computational efficiency. We verified the protocol’s security through formal analysis using the ProVerif tool, demonstrating correctness of authentication and session key secrecy. The informal analysis confirmed the resilience to impersonation, replay, man-in-the-middle (MITM), session key, and ephemeral secret leakage (ESL) attacks. A prototype implementation using Python validated the practicality of the reversible anonymization mechanism. Performance analysis showed that the protocol achieved a computational cost of 3.9 milliseconds (ms), a communication cost of 2112 bits, and a storage overhead of 2528 bits. These features make it well-suited for real-time RPM on resource-limited medical IoT devices. Compared to existing lightweight protocols, the proposed protocol offers both stronger security guarantees and more efficient performance metrics. These results demonstrate that the proposed protocol is a secure, efficient, and privacy-aware solution to safeguard patient data in RPMs.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3630350
+VL  - 13
+SP  - 193978
+EP  - 193996
+KW  - Data privacy
+KW  - Privacy
+KW  - Security
+KW  - authenticated key agreement
+KW  - Authentication
+KW  - Internet of Things
+KW  - Logic gates
+KW  - Medical services
+KW  - Patient monitoring
+KW  - Protocols
+KW  - Remote patient monitoring
+KW  - reversible anonymization
+KW  - Servers
+KW  - zero-trust security
+ER  - 
+
+TY  - JOUR
+TI  - On the Impact of Voice Anonymization on Speech Diagnostic Applications: A Case Study on COVID-19 Detection
+AU  - Zhu, Y
+AU  - Imoussaïne-Aïkous, M
+AU  - Côté-Lussier, C
+AU  - Falk, T H
+T2  - IEEE Transactions on Information Forensics and Security
+AB  - With advances seen in deep learning, voice-based applications are burgeoning, ranging from personal assistants, affective computing, to remote disease diagnostics. As the voice contains both linguistic and para-linguistic information (e.g., vocal pitch, intonation, speech rate, loudness), there is growing interest in voice anonymization to preserve speaker privacy and identity. Voice privacy challenges have emerged over the last few years and focus has been placed on removing speaker identity while keeping linguistic content intact. For affective computing and disease monitoring applications, however, the para-linguistic content may be more critical. Unfortunately, the effects that anonymization may have on these systems are still largely unknown. In this paper, we fill this gap and focus on one particular health monitoring application: speech-based COVID-19 diagnosis. We test three anonymization methods and their impact on five different state-of-the-art COVID-19 diagnostic systems using three public datasets. We validate the effectiveness of the anonymization methods, compare their computational complexity, and quantify the impact across different testing scenarios for both within- and across-dataset conditions. Additionally, we provided a comprehensive evaluation of the importance of different speech aspects for diagnostics and showed how they are affected by different types of anonymizers. Lastly, we show the benefits of using anonymized external data as a data augmentation tool to help recover some of the COVID-19 diagnostic accuracy loss seen with anonymization.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/TIFS.2024.3390990
+VL  - 19
+SP  - 5151
+EP  - 5165
+KW  - Data privacy
+KW  - Privacy
+KW  - COVID-19
+KW  - COVID-19 detection
+KW  - Diseases
+KW  - Feature extraction
+KW  - health diagnostics
+KW  - Information filtering
+KW  - Information integrity
+KW  - Voice anonymization
+ER  - 
+
+TY  - JOUR
+TI  - Scalable Distributed Data Anonymization for Large Datasets
+AU  - Vimercati, S De Capitani di
+AU  - Facchinetti, D
+AU  - Foresti, S
+AU  - Livraga, G
+AU  - Oldani, G
+AU  - Paraboschi, S
+AU  - Rossi, M
+AU  - Samarati, P
+T2  - IEEE Transactions on Big Data
+AB  - $k$k-Anonymity and $\ell$ℓ-diversity are two well-known privacy metrics that guarantee protection of the respondents of a dataset by obfuscating information that can disclose their identities and sensitive information. Existing solutions for enforcing them implicitly assume to operate in a centralized scenario, since they require complete visibility over the dataset to be anonymized, and can therefore have limited applicability in anonymizing large datasets. In this article, we propose a solution that extends Mondrian (an efficient and effective approach designed for achieving $k$k-anonymity) for enforcing both $k$k-anonymity and $\ell$ℓ-diversity over large datasets in a distributed manner, leveraging the parallel computation of multiple workers. Our approach efficiently distributes the computation among the workers, without requiring visibility over the dataset in its entirety. Our data partitioning limits the need for workers to exchange data, so that each worker can independently anonymize a portion of the dataset. We implemented our approach providing parallel execution on a dynamically chosen number of workers. The experimental evaluation shows that our solution provides scalability, while not affecting the quality of the resulting anonymization.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/TBDATA.2022.3207521
+VL  - 9
+IS  - 3
+SP  - 818
+EP  - 831
+KW  - Data privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - $\ell$     ℓ    -diversity
+KW  - $k$     k    -anonymity
+KW  - apache spark
+KW  - Big Data
+KW  - Distributed data anonymization
+KW  - Europe
+KW  - mondrian
+KW  - Scalability
+KW  - Soft sensors
+ER  - 
+
+TY  - JOUR
+TI  - (r, k, ε)-Anonymization: Privacy-Preserving Data Publishing Algorithm Based on Multi-Dimensional Outlier Detection, k-Anonymity, and ε-Differential Privacy
+AU  - Kara, B C
+AU  - Eyupoglu, C
+AU  - Karakuş, O
+T2  - IEEE Access
+AB  - In recent years, there has been a tremendous rise in both the volume and variety of big data, providing enormous potential benefits to businesses that seek to utilize consumer experiences for research or commercial purposes. The general data protection regulation (GDPR) implementation, on the other hand, has introduced extensive control over the use of individuals’ personal information and placed many limits. Data anonymization technologies have become an important solution for businesses trying to generate value from data while adhering to GDPR limitations. To address these challenges, researchers have developed various methods, including k-anonymity and  $\varepsilon $ -differential privacy, offering solutions for both industry and academia. However, protecting individuals’ privacy against diverse attack attempts presents significant challenges for anonymization models that rely solely on a single technique, highlighting the need for more adaptable and hybrid approaches. In this study, a new hybrid anonymization algorithm called (r, k,  $\varepsilon $ )-anonymization has been proposed, which combines k-anonymity and  $\varepsilon $ -differential privacy models in a consistent framework and provides stronger privacy guarantees compared to existing privacy-preserving models. The proposed algorithm is capable of overcoming well-known shortcomings of the k-anonymity and  $\varepsilon $ -differential privacy models, and it has been confirmed by extensive tests on real-world datasets. The proposed (r, k,  $\varepsilon $ )-anonymization algorithm outperforms k-anonymity and  $\varepsilon $ -differential privacy in terms of the average error rate measure, achieving data utility increases of 31.74% and 26.99%, respectively.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3559410
+VL  - 13
+SP  - 70422
+EP  - 70435
+KW  - Differential privacy
+KW  - Privacy
+KW  - Internet of Things
+KW  - Information integrity
+KW  - data anonymity
+KW  - Information filters
+KW  - k-anonymity
+KW  - Noise
+KW  - Numerical models
+KW  - Perturbation methods
+KW  - Privacy-preserving data publishing
+KW  - Protection
+KW  - Publishing
+KW  - ε-differential privacy
+ER  - 
+
+TY  - JOUR
+TI  - Hierarchical Network With Local-Global Awareness for Ethereum Account De-anonymization
+AU  - Huang, J
+AU  - Huang, T
+AU  - Dong, C
+AU  - Duan, S
+AU  - Pang, Y
+T2  - IEEE Transactions on Systems, Man, and Cybernetics: Systems
+AB  - The expansion of blockchain applications, particularly on platforms like Ethereum, brings escalating security challenges as account anonymity provides breeding grounds for criminals to commit crimes and cause significant economic losses. As the mainstream architecture of de-anonymization technology, graph neural networks (GNNs) provide empirical tools for law enforcement agencies to investigate illegal activities. However, the limited expressiveness of current GNNs leads to performance degradation for Ethereum account de-anonymization. To address this challenge, we propose an innovative Local-Global Awareness (LGA) framework, which consists of a Local Structure-Aware (LSA) module and a Global Information-Aware (GIA) module. LSA integrates subgraph-level encoding strategies with local attention to enhance the capture of microscopic interactions. As a complementary measure, GIA introduces global attention to facilitate the understanding of macroscopic information. The LGA framework meticulously captures subgraph-level account behavior patterns at a granular level while simultaneously incorporating global contextual insights, demonstrating higher-level expressive power and receptive fields over conventional GNN. The efficacy of the LGA framework is corroborated by experimental evaluations conducted on the lw-AIG dataset. Our framework achieves exceptional performance, significantly outstripping state-of-the-art GNN-based methods in terms of the micro F1 score metric, with relative improvements ranging from 0.14% to 6.63%. Through its detailed and comprehensive analysis of account interactions, the LGA framework aims to provide a potent solution to the complex security challenges faced in the expanding blockchain landscape. The code for LGA is available at https://github.com/deepang-ai/LGA.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/TSMC.2025.3571795
+VL  - 55
+IS  - 9
+SP  - 5839
+EP  - 5852
+KW  - Security
+KW  - de-anonymization
+KW  - Aggregates
+KW  - Attention mechanism
+KW  - Attention mechanisms
+KW  - blockchain
+KW  - Blockchains
+KW  - Computational modeling
+KW  - Cybernetics
+KW  - Encoding
+KW  - Ethereum
+KW  - Message passing
+KW  - Peer-to-peer computing
+KW  - subgraph
+KW  - Training
+ER  - 
+
+TY  - JOUR
+TI  - Anonymization and Pseudonymization of FHIR Resources for Secondary Use of Healthcare Data
+AU  - Raso, E
+AU  - Loreti, P
+AU  - Ravaziol, M
+AU  - Bracciale, L
+T2  - IEEE Access
+AB  - Along with the creation of medical profiles of patients, Electronic Health Records have several secondary missions, such as health economy and research. The recent, increasing adoption of a common standard, i.e., the Fast Healthcare Interoperability Resources (FHIR), makes it easier to exchange medical data among the several parties involved, for example, in an epidemiological research activity. However, this exchange process is hindered by regulatory frameworks due to privacy issues related to the presence of personal information, which allows patients to be identified directly (or indirectly) from their medical data. When properly used, de-identification techniques can provide crucial support in overcoming these problems. FHIR-DIET aims to bring flexibility and concreteness to the implementation of de-identification of health data, supporting many customised data-processing behaviours that can be easily configured and tailored to match specific use case requirements. Our solution enables faster and easier cooperation between legal and IT professionals to establish and implement de-identification rules. The performance evaluation demonstrates the viability of processing hundreds of FHIR patient information data per second using standard hardware. We believe FHIR-DIET can be a valuable tool to satisfy the current regulation requirements and help to create added-value for the secondary use of healthcare data.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3381034
+VL  - 12
+SP  - 44929
+EP  - 44939
+UR  - https://ieeexplore.ieee.org/abstract/document/10479174
+KW  - Electronic medical records
+KW  - privacy
+KW  - Data privacy
+KW  - Privacy
+KW  - de-identification
+KW  - Anonymisation
+KW  - Medical services
+KW  - Patient monitoring
+KW  - Information filtering
+KW  - Information integrity
+KW  - Biomedical imaging
+KW  - FHIR
+KW  - healthcare
+KW  - History
+KW  - Interoperability
+KW  - Legal factors
+KW  - Medical information systems
+KW  - Medical treatment
+KW  - pseudonymisation
+KW  - Standards
+ER  - 
+
+TY  - JOUR
+TI  - A Benchmark for Multi-Speaker Anonymization
+AU  - Miao, X
+AU  - Tao, R
+AU  - Zeng, C
+AU  - Wang, X
+T2  - IEEE Transactions on Information Forensics and Security
+AB  - Privacy-preserving voice protection approaches primarily suppress privacy-related information derived from paralinguistic attributes while preserving the linguistic content. Existing solutions focus particularly on single-speaker scenarios. However, they lack practicality for real-world applications, i.e., multi-speaker scenarios. In this paper, we present an initial attempt to provide a multi-speaker anonymization benchmark by defining the task and evaluation protocol, proposing benchmarking solutions, and discussing the privacy leakage of overlapping conversations. The proposed benchmark solutions are based on a cascaded system that integrates spectral-clustering-based speaker diarization and disentanglement-based speaker anonymization using a selection-based anonymizer. To improve utility, the benchmark solutions are further enhanced by two conversation-level speaker vector anonymization methods. The first method minimizes the differential similarity across speaker pairs in the original and anonymized conversations, which maintains original speaker relationships in the anonymized version. The other minimizes the aggregated similarity across anonymized speakers, which achieves better differentiation between speakers. Experiments conducted on both non-overlap simulated and real-world datasets demonstrate the effectiveness of the multi-speaker anonymization system with the proposed speaker anonymizers. Additionally, we analyzed overlapping speech regarding privacy leakage and provided potential solutions (Code and audio samples are available at https://github.com/xiaoxiaomiao323/MSA), evaluation datasets can be download from https://zenodo.org/records/14249171
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/TIFS.2025.3556345
+VL  - 20
+SP  - 3819
+EP  - 3833
+UR  - https://ieeexplore.ieee.org/document/10945923
+KW  - Data privacy
+KW  - Privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - Protection
+KW  - Benchmark testing
+KW  - conversation-level anonymizer
+KW  - Linguistics
+KW  - Measurement
+KW  - multi-speaker anonymization
+KW  - Oral communication
+KW  - Single-speaker anonymization
+KW  - Vectors
+ER  - 
+
+TY  - JOUR
+TI  - Confidential Data Anonymisation Using Trusted Execution Environments
+AU  - Basu, A
+AU  - Yoshino, M
+T2  - IEEE Access
+AB  - Data anonymisation is the process of transforming personal or sensitive information within a dataset to prevent the (re-)identification of individuals. By anonymising data, researchers and analysts can make use of statistical patterns in the data without compromising individual privacy. However, when handling large volumes of data, outsourcing the anonymisation process itself defeats the purpose of protecting sensitive information. To address this challenge, building from our existing work on confidential data cleaning [1], we propose the anonymisation of data, containing confidential information, inside a verifiable but outsourced trusted execution environment (TEE). The implementation of the proposed Confidential Data Anonymisation (CDA) system has a web interface, which accepts raw data securely–over secure Hypertext Transfer Protocol (HTTPS)–and transfers it into a remote, verified and attested trusted execution environment. Thereafter, the system performs the anonymisation in the secure environment, and allows the retrieval of the results securely over HTTPS. The implementation uses Intel Software Guard Extensions (SGX) as the confidential computing environment. The data anonymisation functionality is implemented using the Python programming language with no TEE-specific modifications. The code is deployed atop the Gramine library operating system (libOS) and containerised with Docker using the Gramine Shielded Containers (GSC). We demonstrate the practical feasibility of our proposal by presenting a performance evaluation of the work on two Intel SGX-enabled processors.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3708867
+VL  - 14
+SP  - 100551
+EP  - 100560
+UR  - https://ieeexplore.ieee.org/abstract/document/11592331
+KW  - Privacy
+KW  - confidentiality
+KW  - Containers
+KW  - data anonymisation
+KW  - Libraries
+KW  - Memory
+KW  - Modeling
+KW  - Operating systems
+KW  - Program processors
+KW  - Timing
+KW  - Trusted execution environments
+ER  - 
+
+TY  - JOUR
+TI  - Generating Labeled Multiple Attribute Trajectory Data With Selective Partial Anonymization Based on Exceptional Conditional Generative Adversarial Network
+AU  - Song, Y
+AU  - Shin, J
+AU  - Ahn, J
+AU  - Lee, T
+AU  - Im, D -H.
+T2  - IEEE Access
+AB  - Trajectory data generated in location-based service environments contain highly sensitive personal information, making them a prime target for privacy attacks. At the same time, however, valuable statistical information can be obtained from such private data. Optimizing this tradeoff between utility and privacy presents a challenge. This study introduces a novel method for partially anonymizing sensitive areas using a conditional generative adversarial network. The proposed method enables the learning of complex spatial, temporal, and categorical features of the selected sensitive area through the utilization of our condition label structure and loss function. In this study, we evaluate and analyze the contents by considering the spatial-temporal characteristics and dividing them into spatial usability and temporal usability. The experimental results demonstrate that the proposed method outperforms related models that employ generative adversarial networks. We achieved high scores in a majority of spatial evaluation items while also discussing the aspects that obtained relatively low scores.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/ACCESS.2023.3326246
+VL  - 11
+SP  - 117190
+EP  - 117199
+KW  - Privacy
+KW  - privacy protection
+KW  - Information filtering
+KW  - Information integrity
+KW  - Data models
+KW  - exceptional conditional
+KW  - generating data
+KW  - Generative adversarial network
+KW  - Generative adversarial networks
+KW  - Trajectory
+KW  - trajectory data
+KW  - Usability
+ER  - 
+
+TY  - JOUR
+TI  - Balancing Privacy and Accuracy: Exploring the Impact of Data Anonymization on Deep Learning Models in Computer Vision
+AU  - Lee, J H
+AU  - You, S J
+T2  - IEEE Access
+AB  - Computer vision has become indispensable in various applications, including autonomous driving, medical imaging, security and surveillance, robotics, and pattern recognition. In recent years, the quality of training data has emerged as a critical factor for ensuring effectiveness in real-world scenarios. However, the increasing stringency of privacy regulations in various regions necessitates careful handling of collected images for computer vision. Personal information within images is typically anonymized by applying anonymization patterns to remove it. Empirical findings underscore the significant influence of data quality on the training of deep learning models. Striking the right balance between privacy and recognition performance becomes paramount. Therefore, it is essential to understand how the anonymization of image datasets affects deep learning model performance. In this paper, we thoroughly analyze the effects of different anonymization techniques on the performance of deep learning-based models in computer vision tasks, with a particular emphasis on presenting a model-centric perspective, such as the type of deep learning model and the number of parameters. We aim to provide valuable insights and guidelines for selecting the optimal level of anonymization that strikes a balance between recognition accuracy and privacy protection.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3352146
+VL  - 12
+SP  - 8346
+EP  - 8358
+UR  - https://ieeexplore.ieee.org/abstract/document/10387326
+KW  - anonymization
+KW  - privacy
+KW  - Privacy
+KW  - Deep learning
+KW  - Training data
+KW  - Information filtering
+KW  - Information integrity
+KW  - Computational modeling
+KW  - Analytical models
+KW  - Autonomous systems
+KW  - Computer vision
+KW  - model-centric perspective
+KW  - Performance analysis
+KW  - recognition performance
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating the Impact of Face Anonymization Methods on Computer Vision Tasks: A Trade-Off Between Privacy and Utility
+AU  - Stenger, R
+AU  - Busse, S
+AU  - Sander, J
+AU  - Eisenbarth, T
+AU  - Fudickar, S
+T2  - IEEE Access
+AB  - Data anonymization is an essential prerequisite that enables data sharing in a privacy-preserving manner. However, anonymization affects the quality of the data and thus might affect the performance of later conducted data analysis. In this work, we investigate the influence of different image-based subject anonymization methods on the performance of the three common computer vision (CV) tasks: keypoint detection, instance segmentation, and face detection. We compare the anonymization methods on how much they affect the performance of the CV tasks, as well as their degree of anonymization. Furthermore, a re-identification attack scenario is applied. The study findings indicate a clear trade-off between increased privacy and decreased CV performance. Latent diffusion (called L-Diff in the following) shows the best results with minimal performance decrease on all CV tasks with a low recognition rate. However, the retrieval rate of our attack scenario, which measures the re-identification rate, remains high for all anonymization methods, which contrasts with the respective low level of recognition.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ACCESS.2024.3519441
+VL  - 13
+SP  - 11070
+EP  - 11079
+UR  - https://ieeexplore.ieee.org/document/10804775
+KW  - anonymization
+KW  - Data privacy
+KW  - Privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - Generative adversarial networks
+KW  - computer vision
+KW  - data privacy
+KW  - face detection
+KW  - Face detection
+KW  - face recognition
+KW  - Face recognition
+KW  - Faces
+KW  - facial features
+KW  - Image analysis
+KW  - Image quality
+KW  - instance segmentation
+KW  - Instance segmentation
+KW  - performance evaluation
+KW  - synthetic data
+ER  - 
+
+TY  - JOUR
+TI  - Enhanced Segment Tree Approach for Multi-Attribute Numerical Data in K-Anonymization for Data Privacy
+AU  - Jain, P
+AU  - Aditya, Y
+AU  - Rakesh, K
+AU  - Gyanchandani, M
+T2  - IEEE Transactions on Privacy
+AB  - This research proposes a Segment Tree-Based k-Anonymization (STKA) framework to improve k-anonymization for numerical attributes by optimizing clustering and generalization. Traditional anonymization methods face critical limitations: sorted-based approaches require costly re-sorting (O(n log n)) for dynamic updates, unsorted methods rely on inefficient linear scans (O(n)) for range queries, and dynamic methods suffer from frequent recalculations causing performance bottlenecks. Additionally, balancing privacy protection with data utility remains challenging–excessive generalization safeguards privacy at the expense of data utility, while insufficient anonymization risks sensitive information disclosure. The proposed STKA framework addresses these limitations by achieving logarithmic time complexity O(log n) for both min-max range queries and updates, eliminating re-sorting and recalculations. Compared to traditional approaches, STKA demonstrates: (1) 67% faster build time than sorted-based methods (ISKA/IAKA); (2) 89% improvement in query response time over unsorted methods (WF-C-means, PCAA); (3) 35% reduction in information loss compared to dynamic approaches (CASTLE, FAANST); and (4) superior scalability for batch and streaming data with minimal overhead. Experimental evaluation on datasets up to 1M records shows that STKA consistently outperforms state-of-the-art methods (MRA, SKA, IAKA, ISKA, MIAE) across multiple k-values, achieving 14.8–24.1% information loss compared to 31.2–53.1% for traditional methods. This delivers a more privacy-preserving and information-rich anonymization framework for large-scale data environments.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1109/TP.2025.3650339
+VL  - 3
+SP  - 1
+EP  - 12
+KW  - Data privacy
+KW  - Privacy
+KW  - data anonymization
+KW  - Information filtering
+KW  - Information integrity
+KW  - Big Data
+KW  - Scalability
+KW  - data privacy
+KW  - Clustering algorithms
+KW  - Complexity theory
+KW  - Heuristic algorithms
+KW  - K-anonymity
+KW  - logarithmic time complexity
+KW  - privacy-preserving algorithms
+KW  - segment tree
+KW  - Sorting
+KW  - Trees (botanical)
+ER  - 
+
+TY  - JOUR
+TI  - Accelerator for Trajectory Anonymization Using Map Matching
+AU  - Nakano, H
+AU  - Yamamoto, K
+AU  - Nishi, H
+T2  - IEEE Access
+AB  - This study is focused on hardware-based anonymization of location data for addressing privacy concerns while maintaining data utility in applications such as traffic-congestion prediction. The anonymization process involves approximating user location data to map intersections, identifying trajectories, and applying k-anonymization. However, the processing time in software implementation should be minimized. For real-time services, the process must be completed within 30 s to 1 min, which corresponds to the information update interval. Service requirements cannot be met when the volume of data and the scale of maps increase. To address this issue, we implemented a hardware accelerator on an field programmable gate array to perform the process with the aim of reducing the processing time. As a result, the maximum throughput of the proposed mechanism was approximately 150,000 data/s, which surpasses the target value of 130,000 data/s. The data retention rate, which represents information loss, was approximately 90% for the commonly used range of  $10\le k\le 20$ . The difference in the data retention rate compared with the software implementation was approximately 1%. These results confirmed the effectiveness of the anonymization results obtained using the proposed mechanism.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3479948
+VL  - 12
+SP  - 152277
+EP  - 152288
+UR  - https://ieeexplore.ieee.org/abstract/document/10718287
+KW  - anonymization
+KW  - Data privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - Trajectory
+KW  - Arrays
+KW  - edge computing
+KW  - Edge computing
+KW  - Field programmable gate arrays
+KW  - FPGA
+KW  - Location awareness
+KW  - Memory management
+KW  - Real-time systems
+ER  - 
+
+TY  - JOUR
+TI  - TA_DA: Target-Aware Data Anonymization
+AU  - Barezzani, S
+AU  - Vimercati, S D C d.
+AU  - Foresti, S
+AU  - Ghirimoldi, V
+AU  - Samarati, P
+T2  - IEEE Transactions on Privacy
+AB  - More and more scenarios rely today on data analysis of massive amount of data, possibly contributed from multiple parties (data controllers). Data may, however, contain information that is sensitive, company-confidential, or that should be protected (e.g., since it exposes identities of the data subjects) and cannot simply be freely shared and used for analysis. Business rules, restrictions from individuals (data subjects to which data refer), as well as privacy regulations demand data to be sanitized before being released or shared with others. Unfortunately, such protection typically comes with a loss of utility of the released data, for analytics tasks operating on the data. In this paper, we present $\mathsf{TA\_DA}$, a target-aware data anonymization approach that aims at protecting (anonymizing) data while preserving as much as possible the utility of the released data for the data analytics task operating downstream. Our approach does not replace anonymization solutions, it operates prior to anonymization catering data for the anonymization process. The idea is to partition data in groups (constructed based on the data analytics task to which the data are fed) on which anonymization then operates. With anonymization achieved through data generalization (to provide $k$-anonymity and $\ell$-diversity guarantees), the goal of having anonymization operate independently on groups is to limit the impact of anonymization on the attributes and values that should be preserved for the downstream data analytics task. Our experimental evaluation confirms the effectiveness of our approach.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/TP.2025.3527461
+VL  - 2
+SP  - 15
+EP  - 26
+KW  - Machine learning
+KW  - Data privacy
+KW  - Privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - Protection
+KW  - Business
+KW  - clustering
+KW  - Data analysis
+KW  - General Data Protection Regulation
+KW  - machine learning classifier
+KW  - Regulation
+KW  - Target-aware data anonymization
+ER  - 
+

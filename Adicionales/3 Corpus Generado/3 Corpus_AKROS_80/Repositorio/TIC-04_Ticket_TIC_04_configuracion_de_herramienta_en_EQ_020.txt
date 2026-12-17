@@ -1,0 +1,37 @@
+TICKET TIC-04: CONFIGURACIÓN DE HERRAMIENTA EN EQ-020
+=====================================================
+ID: TIC-04
+Solicitante: Tomás Aguirre Mendoza, Pasante de infraestructura de TI
+Fecha de reporte: 18 de agosto de 2026
+Recurso: EQ-020
+Prioridad: Media
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 18 de agosto de 2026
+
+
+PROBLEMA
+Una herramienta de trabajo instalada en el EQ-020 quedó con la configuración incompleta y no puede ser utilizada por Tomás Aguirre Mendoza.
+
+ACCIONES REALIZADAS
+  - 18 ago: Mateo Cabrera Flores registra el ticket TIC-04.
+  - 18 ago: Sofía Delgado Núñez verifica que los accesos correspondientes a la solicitud de Tomás estén autorizados y completos según el manual MAN-02.
+  - 18 ago: Sofía Delgado Núñez completa la configuración dentro de los accesos autorizados.
+
+RESOLUCIÓN
+La herramienta de trabajo se ha configurado correctamente, y Tomás Aguirre Mendoza confirma que ya puede utilizarla.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Tomás Aguirre Mendoza
+  Pasante de infraestructura de TI - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

@@ -1,0 +1,1326 @@
+TY  - JOUR
+TI  - Benchmarking Advanced Text Anonymisation Methods: A Comparative Study on Novel and Traditional Approaches
+AU  - Asimopoulos, Dimitris
+AU  - Siniosoglou, Ilias
+AU  - Argyriou, Vasileios
+AU  - Karamitsou, Thomai
+AU  - Fountoukidis, Eleftherios
+AU  - Goudos, Sotirios K
+AU  - Moscholios, Ioannis D
+AU  - Psannis, Konstantinos E
+AU  - Sarigiannidis, Panagiotis
+AB  - In the realm of data privacy, the ability to effectively anonymise text is paramount. With the proliferation of deep learning and, in particular, transformer architectures, there is a burgeoning interest in leveraging these advanced models for text anonymisation tasks. This paper presents a comprehensive benchmarking study comparing the performance of transformer-based models and Large Language Models(LLM) against traditional architectures for text anonymisation. Utilising the CoNLL-2003 dataset, known for its robustness and diversity, we evaluate several models. Our results showcase the strengths and weaknesses of each approach, offering a clear perspective on the efficacy of modern versus traditional methods. Notably, while modern models exhibit advanced capabilities in capturing con textual nuances, certain traditional architectures still keep high performance. This work aims to guide researchers in selecting the most suitable model for their anonymisation needs, while also shedding light on potential paths for future advancements in the field.
+DA  - 2024///
+PY  - 2024
+DO  - 10.48550/arXiv.2404.14465
+UR  - https://arxiv.org/abs/2404.14465
+ER  - 
+
+TY  - JOUR
+TI  - LLMs-in-the-Loop Part 2: Expert Small AI Models for Anonymization and De-identification of PHI Across Multiple Languages
+AU  - Gunay, Murat
+AU  - Keles, Bunyamin
+AU  - Hizlan, Raife
+AB  - The rise of chronic diseases and pandemics like COVID-19 has emphasized the need for effective patient data processing while ensuring privacy through anonymization and de-identification of protected health information (PHI). Anonymized data facilitates research without compromising patient confidentiality. This paper introduces expert small AI models developed using the LLM-in-the-loop methodology to meet the demand for domain-specific de-identification NER models. These models overcome the privacy risks associated with large language models (LLMs) used via APIs by eliminating the need to transmit or store sensitive data. More importantly, they consistently outperform LLMs in de-identification tasks, offering superior performance and reliability. Our de-identification NER models, developed in eight languages (English, German, Italian, French, Romanian, Turkish, Spanish, and Arabic) achieved f1-micro score averages of 0.966, 0.975, 0.976, 0.970, 0.964, 0.974, 0.978, and 0.953 respectively. These results establish them as the most accurate healthcare anonymization solutions, surpassing existing small models and even general-purpose LLMs such as GPT-4o. While Part-1 of this series introduced the LLM-in-the-loop methodology for bio-medical document translation, this second paper showcases its success in developing cost-effective expert small NER models in de-identification tasks. Our findings lay the groundwork for future healthcare AI innovations, including biomedical entity and relation extraction, demonstrating the value of specialized models for domain-specific challenges.
+DA  - 2024///
+PY  - 2024
+DO  - 10.48550/arXiv.2412.10918
+UR  - https://arxiv.org/abs/2412.10918
+ER  - 
+
+TY  - JOUR
+TI  - How do we measure privacy in text? A survey of text anonymization metrics
+AU  - Ren, Yaxuan
+AU  - Ramesh, Krithika
+AU  - Yao, Yaxing
+AU  - Field, Anjalie
+AB  - In this work, we aim to clarify and reconcile metrics for evaluating privacy protection in text through a systematic survey. Although text anonymization is essential for enabling NLP research and model development in domains with sensitive data, evaluating whether anonymization methods sufficiently protect privacy remains an open challenge. In manually reviewing 47 papers that report privacy metrics, we identify and compare six distinct privacy notions, and analyze how the associated metrics capture different aspects of privacy risk. We then assess how well these notions align with legal privacy standards (HIPAA and GDPR), as well as user-centered expectations grounded in HCI studies. Our analysis offers practical guidance on navigating the landscape of privacy evaluation approaches further and highlights gaps in current practices. Ultimately, we aim to facilitate more robust, comparable, and legally aware privacy evaluations in text anonymization.
+DA  - 2025///
+PY  - 2025
+DO  - 10.48550/arXiv.2512.01109
+UR  - https://arxiv.org/abs/2512.01109
+ER  - 
+
+TY  - JOUR
+TI  - Local Language Models for Context-Aware Adaptive Anonymization of Sensitive Text
+AU  - Adeseye, Aisvarya
+AU  - Isoaho, Jouni
+AU  - Virtanen, Seppo
+AU  - Tahir, Mohammad
+AB  - Qualitative research often contains personal, contextual, and organizational details that pose privacy risks if not handled appropriately. Manual anonymization is time-consuming, inconsistent, and frequently omits critical identifiers. Existing automated tools tend to rely on pattern matching or fixed rules, which fail to capture context and may alter the meaning of the data. This study uses local LLMs to build a reliable, repeatable, and context-aware anonymization process for detecting and anonymizing sensitive data in qualitative transcripts. We introduce a Structured Framework for Adaptive Anonymizer (SFAA) that includes three steps: detection, classification, and adaptive anonymization. The SFAA incorporates four anonymization strategies: rule-based substitution, context-aware rewriting, generalization, and suppression. These strategies are applied based on the identifier type and the risk level. The identifiers handled by the SFAA are guided by major international privacy and research ethics standards, including the GDPR, HIPAA, and OECD guidelines. This study followed a dual-method evaluation that combined manual and LLM-assisted processing. Two case studies were used to support the evaluation. The first includes 82 face-to-face interviews on gamification in organizations. The second involves 93 machine-led interviews using an AI-powered interviewer to test LLM awareness and workplace privacy. Two local models, LLaMA and Phi were used to evaluate the performance of the proposed framework. The results indicate that the LLMs found more sensitive data than a human reviewer. Phi outperformed LLaMA in finding sensitive data, but made slightly more errors. Phi was able to find over 91% of the sensitive data and 94.8% kept the same sentiment as the original text, which means it was very accurate, hence, it does not affect the analysis of the qualitative data.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2601.14683
+UR  - https://arxiv.org/abs/2601.14683
+ER  - 
+
+TY  - JOUR
+TI  - Unsafe2Safe: Controllable Image Anonymization for Downstream Utility
+AU  - Dinh, Mih
+AU  - Jin, SouYoung
+AB  - Large-scale image datasets frequently contain identifiable or sensitive content, raising privacy risks when training models that may memorize and leak such information. We present Unsafe2Safe, a fully automated pipeline that detects privacy-prone images and rewrites only their sensitive regions using multimodally guided diffusion editing. Unsafe2Safe operates in two stages. Stage 1 uses a vision-language model to (i) inspect images for privacy risks, (ii) generate paired private and public captions that respectively include and omit sensitive attributes, and (iii) prompt a large language model to produce structured, identity-neutral edit instructions conditioned on the public caption. Stage 2 employs instruction-driven diffusion editors to apply these dual textual prompts, producing privacy-safe images that preserve global structure and task-relevant semantics while neutralizing private content. To measure anonymization quality, we introduce a unified evaluation suite covering Quality, Cheating, Privacy, and Utility dimensions. Across MS-COCO, Caltech101, and MIT Indoor67, Unsafe2Safe reduces face similarity, text similarity, and demographic predictability by large margins, while maintaining downstream model accuracy comparable to training on raw data. Fine-tuning diffusion editors on our automatically generated triplets (private caption, public caption, edit instruction) further improves both privacy protection and semantic fidelity. Unsafe2Safe provides a scalable, principled solution for constructing large, privacy-safe datasets without sacrificing visual consistency or downstream utility.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2603.28605
+UR  - https://arxiv.org/abs/2603.28605
+ER  - 
+
+TY  - JOUR
+TI  - Look Twice before You Leap: A Rational Framework for Localized Adversarial Anonymization
+AU  - Duan, Donghang
+AU  - Zheng, Xu
+AU  - He, Yuefeng
+AU  - Mu, Chong
+AU  - Cai, Leyi
+AU  - Zhang, Lizong
+AB  - Current LLM-based frameworks for text anonymization usually rely on remote API services from powerful LLMs, which creates an inherent privacy paradox: users must disclose the raw data to untrusted third parties for guaranteed privacy preservation. Moreover, directly migrating current solutions to local small-scale models (LSMs) offers a suboptimal solution with severe utility collapse. Our work argues that this failure stems not merely from the capability deficits of LSMs, but significantly from the inherent irrationality of the greedy adversarial strategies employed by current state-of-the-art (SOTA) methods. To address this drawback, we propose Rational Localized Adversarial Anonymization (RLAA), a fully localized and training-free framework featuring an Attacker-Arbitrator-Anonymizer architecture. We model the anonymization process as a trade-off between Marginal Privacy Gain (MPG) and Marginal Utility Cost (MUC), demonstrating that greedy strategies tend to drift into an irrational state. Instead, RLAA introduces an arbitrator that acts as a rationality gatekeeper, validating the attacker's inference to filter out ghost leaks. This mechanism promotes a rational early-stopping criterion, and structurally prevents utility collapse. Extensive experiments on different benchmarks demonstrate that RLAA achieves a superior privacy-utility trade-off compared to strong baselines.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2512.06713
+UR  - https://arxiv.org/abs/2512.06713
+ER  - 
+
+TY  - JOUR
+TI  - Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning
+AU  - Samuelson, Jeremy J
+AB  - Modern machine learning systems increasingly rely on sensitive data, creating significant privacy, security, and regulatory risks that existing privacy-preserving machine learning (ppML) techniques, such as Differential Privacy (DP) and Homomorphic Encryption (HE), address only at the cost of degraded performance, increased complexity, or prohibitive computational overhead. This paper introduces Informationally Compressive Anonymization (ICA) and the VEIL architecture, a privacy-preserving ML framework that achieves strong privacy guarantees through architectural and mathematical design rather than noise injection or cryptography. ICA embeds a supervised, multi-objective encoder within a trusted Source Environment to transform raw inputs into low-dimensional, task-aligned latent representations, ensuring that only irreversibly anonymized vectors are exported to untrusted training and inference environments. The paper rigorously proves that these encodings are structurally non-invertible using topological and information-theoretic arguments, showing that inversion is logically impossible, even under idealized attacker assumptions, and that, in realistic deployments, the attacker conditional entropy over the original data diverges, driving reconstruction probability to zero. Unlike prior autoencoder-based ppML approaches, ICA preserves predictive utility by aligning representation learning with downstream supervised objectives, enabling low-latency, high-performance ML without gradient clipping, noise budgets, or encryption at inference time. The VEIL architecture enforces strict trust boundaries, supports scalable multi-region deployment, and naturally aligns with privacy-by-design regulatory frameworks, establishing a new foundation for enterprise ML that is secure, performant, and safe by construction, even in the face of post-quantum threats.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2603.15842
+UR  - https://arxiv.org/abs/2603.15842
+ER  - 
+
+TY  - JOUR
+TI  - Towards the Anonymization of the Language Modeling
+AU  - Boutet, Antoine
+AU  - Magnana, Lucas
+AU  - Sénéchal, Juliette
+AB  - Rapid advances in Natural Language Processing (NLP) have revolutionized many fields, including healthcare. However, these advances raise significant privacy concerns, especially when pre-trained models fine-tuned and specialized on sensitive data can memorize and then expose and regurgitate personal information. This paper presents a privacy-preserving language modeling approach to address the problem of language models anonymization, and thus promote their sharing. Specifically, we propose both a Masking Language Modeling (MLM) methodology to specialize a BERT-like language model, and a Causal Language Modeling (CLM) methodology to specialize a GPT-like model that avoids the model from memorizing direct and indirect identifying information present in the training data. We have comprehensively evaluated our approaches using a medical dataset and compared them against different baselines. Our results indicate that by avoiding memorizing both direct and indirect identifiers during model specialization, our masking and causal language modeling schemes offer a good tradeoff for maintaining high privacy while retaining high utility.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2501.02407
+UR  - https://arxiv.org/abs/2501.02407
+ER  - 
+
+TY  - JOUR
+TI  - Subject-level Inference for Realistic Text Anonymization Evaluation
+AU  - Oh, Myeong Seok
+AU  - Kim, Dong-Yun
+AU  - Oh, Hanseok
+AU  - Kang, Chaean
+AU  - Kang, Joeun
+AU  - Wang, Xiaonan
+AU  - Park, Hyunjung
+AU  - Jung, Young Cheol
+AU  - Kim, Hansaem
+AB  - Current text anonymization evaluation relies on span-based metrics that fail to capture what an adversary could actually infer, and assumes a single data subject, ignoring multi-subject scenarios. To address these limitations, we present SPIA (Subject-level PII Inference Assessment), the first benchmark that shifts the unit of evaluation from text spans to individuals, comprising 675 documents across legal and online domains with novel subject-level protection metrics. Extensive experiments show that even when over 90% of PII spans are masked, subject-level inference protection drops as low as 33%, leaving the majority of personal information recoverable through contextual inference. Furthermore, target-subject-focused anonymization leaves non-target subjects substantially more exposed than the target subject. We show that subject-level inference-based evaluation is essential for ensuring safe text anonymization in real-world settings.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2604.21211
+UR  - https://arxiv.org/abs/2604.21211
+ER  - 
+
+TY  - JOUR
+TI  - Not All Entities are Created Equal: A Dynamic Anonymization Framework for Privacy-Preserving RAG
+AU  - Zhu, Xinyuan
+AU  - Fei, Zekun
+AU  - Wang, Enye
+AU  - He, Ruiqi
+AU  - Guo, Jia
+AU  - Wang, Ruijie
+AU  - Liu, Zheli
+AU  - Zeng, Qingkai
+AB  - Retrieval-Augmented Generation (RAG) enhances the utility of Large Language Models (LLMs) by retrieving external documents. Since the knowledge databases in RAG are predominantly utilized via cloud services, private data in sensitive domains such as finance and healthcare faces the risk of personal information leakage. Thus, effectively anonymizing knowledge bases is crucial for privacy preservation. Existing studies equate the privacy risk of text to the linear superposition of the privacy risks of individual, isolated sensitive entities. The "one-size-fits-all" full processing of all sensitive entities severely degrades utility of LLM. To address this issue, we introduce a dynamic anonymization framework named TRIP-RAG. Based on context-aware entity quantification, this framework evaluates entities from the perspectives of marginal privacy risk, knowledge divergence, and topical relevance. It identifies highly sensitive entities while trading off utility, providing a feasible approach for variable-intensity privacy protection scenarios. Our theoretical analysis and experiments indicate that TRIP-RAG can effectively reduce context inference risks. Extensive experimental results demonstrate that, while maintaining privacy protection comparable to full anonymization, TRIP-RAG's Recall@k decreases by less than 35% compared to the original data, and the generation quality improves by up to 56% over existing baselines.
+DA  - 2026///
+PY  - 2026
+DO  - 10.48550/arXiv.2603.26074
+UR  - https://arxiv.org/abs/2603.26074
+ER  - 
+
+TY  - JOUR
+TI  - LDCML: A Novel AI-Driven Approach form Privacy-Preserving Anonymization of Quasi-Identifiers
+AU  - Biswas, Sreemoyee
+AU  - Vrashti Nagar, Vrashti Nagar
+AU  - Khare, Nilay
+AU  - Jain, Priyank
+AU  - Agrawal, Pragati
+T2  - Data and Metadata
+AB  - Introduction: the exponential growth of data generation has led to an escalating concern for data privacy on a global scale. This work introduces a pioneering approach to address the often overlooked data privacy leakages associated with quasi-identifiers, leveraging artificial intelligence, machine learning and data correlation analysis as foundational tools. Traditional data privacy measures predominantly focus on anonymizing sensitive attributes and exact identifiers, leaving quasi-identifiers in their raw form, potentially exposing privacy vulnerabilities.Objective: the primary objective of the presented work, is to anonymise the quasi-identifiers to enhance the overall data privacy preservation with minimal data utility degradation.Methods: In this study, the authors propose the integration of ℓ-diversity data privacy algorithms with the OPTICS clustering technique and data correlation analysis to anonymize the quasi-identifiers.Results: to assess its efficacy, the proposed approach is rigorously compared against benchmark algorithms. The datasets used are - Adult dataset and Heart Disease Dataset from the UCI machine learning repository. The comparative metrics are - Relative Distance, Information Loss, KL Divergence and Execution Time.Conclusion: the comparative performance evaluation of the proposed methodology demonstrates its superiority over established benchmark techniques, positioning it as a promising solution for the requisite data privacy-preserving model. Moreover, this analysis underscores the imperative of integrating artificial intelligence (AI) methodologies into data privacy paradigms, emphasizing the necessity of such approaches in contemporary research and application domains
+DA  - 2024/01//
+PY  - 2024
+DO  - 10.56294/dm2024287
+VL  - 3
+SP  - 287
+EP  - 287
+ER  - 
+
+TY  - JOUR
+TI  - A flexible two-stage anonymization framework for narrative medical records adapting to various language models
+AU  - Jia, J
+AU  - Nishi, H
+T2  - Computers in Biology and Medicine
+AB  - The healthcare sector increasingly relies on Electronic Health Records (EHRs) for efficient and high-quality patient care by providing rapid access to comprehensive medical information. However, these records contain sensitive patient data that must be protected, especially when transferred to cloud environments. Identifying and anonymizing this sensitive information is challenging due to its dispersion across multiple words or phrases in narrative unstructured text. To systematically detect and anonymize unstructured narrative digital medical records, a two-stage k-anonymization framework, combining natural language processing (NLP) methods and privacy-preserving techniques has been proposed in this study. The first stage is to extract the sensitive entities from narrative medical records according to identifiers predefined by existing privacy rules, and the second stage is to generate perturbed data that satisfies k-anonymity. Fine-tuned Bidirectional Encoder Representations from Transformer (BERT) models and prompt-driven Large Language Models (LLMs) were developed and customized in this framework. Experimental results demonstrate that our framework achieves high F1-scores of over 90 % across multiple entity types and the two-stage structure allows for dynamic adjustment of entity categories and anonymization strategies to comply with various privacy regulations. Recognizing the limitations of healthcare environments with minimal computational resources, the proposed framework was optimized for deployment on standard consumer-grade computers with widely available GPUs by using Low-Rank Adaptation (LoRA) instead of full fine-tuning to reduce memory consumption, making it suitable for both large-scale and resource-constrained environments. © 2025 The Authors
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.compbiomed.2025.110624
+VL  - 195
+PB  - Elsevier Ltd
+UR  - https://www.scopus.com/pages/publications/105008781694?origin=resultslist
+KW  - anonymization
+KW  - Computer privacy
+KW  - Data Anonymization
+KW  - diagnosis
+KW  - dispersion
+KW  - eHealth
+KW  - Electronic health
+KW  - electronic health record
+KW  - Electronic health record
+KW  - Electronic health records
+KW  - Electronic Health Records
+KW  - electronic medical record
+KW  - Electronic medical record
+KW  - Electronic medical records
+KW  - female
+KW  - health care cost
+KW  - Health records
+KW  - human
+KW  - Humans
+KW  - K-anonymization
+KW  - language model
+KW  - Language model
+KW  - Language processing
+KW  - large language model
+KW  - Large language model
+KW  - Large language models
+KW  - Medical computing
+KW  - medical information
+KW  - medical record
+KW  - Medical record
+KW  - narrative
+KW  - natural language processing
+KW  - Natural language processing
+KW  - Natural Language Processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - patient care
+KW  - patient coding
+KW  - privacy
+KW  - Privacy-preserving techniques
+KW  - prompt engineering
+KW  - Prompt engineering
+KW  - review
+KW  - Sensitive data
+ER  - 
+
+TY  - CONF
+TI  - Automated Data Anonymization Strategies for Large-Scale AI Systems
+AU  - Patel, D
+AU  - Mahendra, P
+T2  - 2026 2nd International Conference on Artificial Intelligence Systems, AIS 2026
+A2  - O'Brien, M J
+A2  - Alsmadi, I
+A2  - Jararweh, Y
+AB  - The sharp rise in machine learning application use cases in businesses has made effective data anonymization techniques that guarantee both privacy protection and model utility a vital concern. This paper addresses automated anonymization techniques that are optimized for large-scale AI deployments and help mitigate the required trade-off between predictive quality and privacy protection. Anonymization techniques such as k-anonymity, generalization, masking, and pseudonymization are tested extensively on the 41,188 instances in the UCI Bank Marketing dataset. This study shows that automated anonymization systems achieve model quality above 90% while complying with privacy regulations. Experiments over origin/SMOTE oversampling-based classifiers with XGBoost classifiers show that they attain the best balance between privacy-utility, improving minority class F1-scores by more than 0.30 from the initial score of 0.20 after anonymization. This paper presents new developments in large-scale anonymization techniques as empirical evidence to develop the best possible privacy-preserving machine learning implementation in the corporate sector.  © 2026 IEEE.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1109/AIS69919.2026.11621815
+SP  - 482
+EP  - 487
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-831950746-4 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105046873915?origin=resultslist
+KW  - Data Anonymization
+KW  - Privacy-preserving techniques
+KW  - AI systems
+KW  - Anonymity
+KW  - Automated privacy protection
+KW  - Automated Privacy Protection
+KW  - Automation
+KW  - Data anonymization
+KW  - Economic and social effects
+KW  - k-Anonymity
+KW  - K-Anonymity
+KW  - Large-scale AI system
+KW  - Large-Scale AI Systems
+KW  - Large-scales
+KW  - Learning algorithms
+KW  - Learning systems
+KW  - Machine learning
+KW  - Machine-learning
+KW  - Privacy preserving
+KW  - Privacy protection
+KW  - Privacy-preserving machine learning
+KW  - Privacy-Preserving Machine Learning
+ER  - 
+
+TY  - CONF
+TI  - Local Language Models for Context-Aware Adaptive Anonymization of Sensitive Text
+AU  - Adeseye, A
+AU  - Isoaho, J
+AU  - Virtanen, S
+AU  - Tahir, M
+T2  - Communications in Computer and Information Science
+A2  - Ferens, K
+A2  - Deligiannidis, L
+A2  - Arabnia, H R
+A2  - D, de la Fuente
+A2  - Olivas, J A
+AB  - Qualitative research often contains personal, contextual, and organizational details that pose privacy risks if not handled appropriately. Manual anonymization is time-consuming, inconsistent, and frequently omits critical identifiers. Existing automated tools tend to rely on pattern matching or fixed rules, which fail to capture context and may alter the meaning of the data. This study uses local Large Language Models (LLMs) to build a reliable, repeatable, and context-aware anonymization process for detecting and anonymizing sensitive data in qualitative transcripts. We introduce a Structured Framework for Adaptive Anonymizer (SFAA) that includes three steps: detection, classification, and adaptive anonymization. The SFAA incorporates four anonymization strategies: rule-based substitution, context-aware rewriting, generalization, and suppression. These strategies are applied based on the identifier type and the risk level. The identifiers handled by the SFAA are guided by major international privacy and research ethics standards, including the GDPR, HIPAA and National Standards TCPS 2, and OECD guidelines. This study followed a dual-method evaluation that combined manual and LLM-assisted processing. Two case studies were used to support the evaluation. The first includes 82 face-to-face interviews on gamification in organizations. The second involves 93 machine-led interviews using an AI-powered interviewer to test LLM awareness and workplace privacy. Two local models, LLaMA and Phi were used to evaluate the performance of the proposed framework. The results indicate that the LLMs found more sensitive data than a human reviewer. Phi outperformed LLaMA in finding sensitive data, but made slightly more errors. Phi was able to find over 91% of the sensitive data and 94.8% kept the same sentiment as the original text, which means it was very accurate, hence, it does not affect the analysis of the qualitative data. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2026.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1007/978-3-032-22205-3_14
+VL  - 2933 CCIS
+SP  - 190
+EP  - 204
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 18650929 (ISSN); 978-303222204-6 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105040991652?origin=resultslist
+KW  - Language model
+KW  - Large language model
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Anonymization
+KW  - Anonymizer
+KW  - Computational linguistics
+KW  - Context sensitive languages
+KW  - Context-Aware
+KW  - Context-aware detection
+KW  - Context-Aware Detection
+KW  - Large Language Models (LLMs)
+KW  - Local AI model
+KW  - Local AI Models
+KW  - Local language
+KW  - Pattern matching
+KW  - Qualitative data
+KW  - Qualitative data privacy
+KW  - Qualitative Data Privacy
+KW  - Text processing
+ER  - 
+
+TY  - JOUR
+TI  - A Combined Approach of Heat Map Confusion and Local Differential Privacy for the Anonymization of Mobility Data
+AU  - Dürr, C
+AU  - Gühring, G S
+T2  - Applied Sciences (Switzerland)
+AB  - Mobility data plays a crucial role in modern location-based services (LBSs), yet it poses significant privacy risks, as it can reveal highly sensitive information such as home locations and behavioral patterns. This paper focuses on the anonymization of mobility data by obfuscating mobility heat maps and combining this with a local differential privacy method, which generates synthetic mobility traces. Using the San Francisco Cabspotting dataset, we compare the effectiveness of the combined approach against reidentification attacks. Our results show that mobility traces treated with both a heat map obfuscation and local differential privacy are less likely to be reidentified than those anonymized solely with Heat Map Confusion. This two-tiered anonymization process balances the trade-off between privacy and data utility, providing a robust defense against reidentification while preserving data accuracy for practical applications. The findings suggest that the integration of synthetic trace generation with heat map-based obfuscation can significantly enhance the protection of mobility data, offering a stronger solution for privacy-preserving data sharing. © 2025 by the authors.
+DA  - 2025///
+PY  - 2025
+DO  - 10.3390/app15148065
+VL  - 15
+IS  - 14
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+UR  - https://www.scopus.com/pages/publications/105011852517?origin=resultslist
+KW  - Privacy-preserving techniques
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Data anonymization
+KW  - Economic and social effects
+KW  - Data Sharing
+KW  - Differential privacy
+KW  - Heat map confusion
+KW  - Heat Map Confusion
+KW  - Heat maps
+KW  - Location
+KW  - Location based services
+KW  - Location privacy protection
+KW  - Location privacy protection mechanism
+KW  - Location Privacy Protection Mechanism
+KW  - mobility data anonymization
+KW  - Mobility data anonymization
+KW  - Mobility traces
+KW  - Network security
+KW  - Protection mechanisms
+KW  - Re identifications
+KW  - Reidentification attack
+KW  - reidentification attacks
+KW  - Synthetic mobility trace
+KW  - synthetic mobility traces
+KW  - Telecommunication services
+ER  - 
+
+TY  - JOUR
+TI  - Dual Cloud - Sturnus Optimized Intent-BERT with Randomized Secure Anonymization based Bibliographic Network Recommender for Citation Recommendation System
+AU  - Nurjahan, V A
+AU  - Jancy, S
+T2  - International Research Journal of Multidisciplinary Technovation
+AB  - Citation recommendation (CR) systems for manuscripts employ automated systems to identify and suggest relevant scientific publications for effectively citing specific text passages; however, they face challenges related to the promotion of unreliable sources and the privacy of sensitive data. To address these limitations, a novel Dual Cloud Sturnus Optimized Intent Learning BERT with Randomized-Adversarial Secure Anonymization (SIL-BERT) based Bibliographic Network Recommender (BNR) is proposed in this study to enable secure citation recommendation. Among these issues, shilling attacks are particularly important because malicious actors exploit the mathematical foundations of collaborative filtering and manipulate the algorithms. To address this issue, a novel Sturnus Optimized Self-Intent BERT (SS-IBERT) is employed and it effectively reduces artificial inflation caused by algorithmic rhetoric and thereby mitigates the suppression of emerging researchers. Moreover, domain-specific interactions combined with re-identification through linkable attributes generate a distinctive chronological activity fingerprint, which allows anonymized citation logs to be cross-referenced with public metadata. Therefore, to deal with this, a Randomized-Style Adversarial Anonymization (R-SAA) is used, and it effectively suppresses the Small-N Behavioral Vulnerability (S-NBV) that creates elevated re-identification risks. The experimental results demonstrate that the proposed Dual Cloud SIL-BERT achieves a citation-recommendation accuracy of approximately 99%. © 2026.
+DA  - 2026///
+PY  - 2026
+DO  - 10.54392/irjmt2654
+VL  - 8
+IS  - 5
+SP  - 51
+EP  - 82
+PB  - Asian Research Association
+UR  - https://www.scopus.com/pages/publications/105051430230?origin=resultslist
+KW  - Natural Language Processing
+KW  - Bi-directional Encoder Representations from Transformers
+KW  - Citation Recommendation
+KW  - Deep Learning and Cloud-based security
+ER  - 
+
+TY  - CONF
+TI  - Performance Metrics Evaluation Towards the Effectiveness of Data Anonymization
+AU  - Raj, A
+AU  - D'Souza, R
+T2  - 2023 IEEE 8th International Conference for Convergence in Technology, I2CT 2023
+AB  - A supplementary method for ensuring that private data is inaccessible to outside parties is data anonymization. Anonymization might affect the outcomes of data mining procedures since it may make it more difficult for commonly used algorithms to analyze the data. This practical experience report compares the performance impact of current data anonymization algorithms to the suggested k-anonymization methods utilizing both original and anonymized data in order to assess the correctness and execution time. Through the use of kanonymization, l-diversity, t-closeness, and differential privacy techniques, a sample of genuine data produced by a healthcare facility was made anonymous. Contrary to predictions, the Hadoop framework was able to handle anonymization approaches, improving accuracy and performance while speeding up execution. These findings show that data anonymization techniques, when properly implemented through Hadoop ecosystems, can help to increase the effectiveness of data anonymization. Furthermore, the suggested method can produce the data anonymization with the necessary utility and protection trade-offs and with a performance scalable to large datasets. © 2023 IEEE.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/I2CT57861.2023.10126310
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835033401-2 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85161301596?origin=resultslist
+KW  - K-anonymization
+KW  - Data anonymization
+KW  - Economic and social effects
+KW  - Anonymization
+KW  - accuracy
+KW  - Accuracy
+KW  - Data mining
+KW  - Data utilities
+KW  - Data utility
+KW  - execution time
+KW  - Execution time
+KW  - Hadoop
+KW  - Large dataset
+KW  - Metric evaluation
+KW  - Performance
+KW  - Performance metrices
+ER  - 
+
+TY  - CONF
+TI  - DNA Computing-Enabled Big Data Anonymization Framework with a Comparative Study through Existing Anonymization Tools
+AU  - Raj, A
+AU  - D'Souza, R
+T2  - 2023 International Conference on the Confluence of Advancements in Robotics, Vision and Interdisciplinary Technology Management, IC-RVITM 2023
+AB  - Data anonymization is the process of transforming data so it protects the privacy of the individuals in the data. This is important for protecting the privacy of research participants, patients, and other individuals whose data is collected and used. There exists a number of anonymization tools in market. Though, these tools are not sure to be scalable to large datasets or may not offer the level of security essential for some requests or may not provide a flexible space for storage and retrieval. This paper presents a new big data anonymization framework that uses genetic operators for encryption and DNA computing for storage. The proposed framework is designed to be scalable to large datasets and to offer a high intensity of security. The paper also presents a comparative study of the proposed framework with existing anonymization tools. The study shows that the proposed framework is more scalable and secure than existing anonymization tools. The paper accomplishes that the proposed framework is a promising new approach to big data anonymization. The framework has the potential to be used in a various application, such as research, healthcare, and finance. © 2023 IEEE.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/IC-RVITM60032.2023.10435189
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835030608-8 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85186671495?origin=resultslist
+KW  - privacy
+KW  - Data anonymization
+KW  - Anonymization
+KW  - bigdata anonymization
+KW  - Bigdata anonymization
+KW  - Comparatives studies
+KW  - Cryptography
+KW  - Data privacy
+KW  - Digital storage
+KW  - DNA
+KW  - DNA computing
+KW  - DNA-computing
+KW  - genetic operators
+KW  - Genetic operators
+KW  - Large datasets
+KW  - Metadata
+KW  - Privacy
+KW  - security
+KW  - Security
+KW  - Storage and retrievals
+ER  - 
+
+TY  - CONF
+TI  - Docflow: Supervised Multi-Method Document Anonymization Engine
+AU  - Morabito, G
+AU  - Lukaj, V
+AU  - Ruggeri, A
+AU  - Fazio, M
+AU  - Astone, M A
+AU  - Villari, M
+T2  - Proceedings - IEEE Symposium on Computers and Communications
+AB  - Nowadays the process of anonymization of documents has been the subject of several studies and debates. By anonymization of documents, we mean the process of replacing sensitive data in order to preserve the confidentiality of documents without altering their content. In this work, we introduce Docflow, an open-source document anonymization engine capable of anonymizing documents based on specific filters chosen by the user. We applied Docflow to anonymize a set of legal documents and performed a processing performance analysis. By providing a Markdown input file to be anonymized, Docflow is able to redact all information according to users' choices, preserving the document content. Docflow will be integrated with NLP algorithms for the generation of the Markdown source file starting from documents already processed in different formats, but always with human supervision in the loop. © 2023 IEEE.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/ISCC58397.2023.10218224
+VL  - 2023-July
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 15301346 (ISSN); 979-835030048-2 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85171987089?origin=resultslist
+KW  - Natural language processing systems
+KW  - Sensitive data
+KW  - Anonymization
+KW  - Document-based
+KW  - Engines
+KW  - Legal documents
+KW  - metadata
+KW  - Multi methods
+KW  - NLP
+KW  - Open-source
+KW  - PPDP
+KW  - Sensitive datas
+KW  - TAB
+KW  - Tag-based
+KW  - Tag-based analyse
+KW  - tag-based analysis
+ER  - 
+
+TY  - CONF
+TI  - Anonymization of Unstructured Health Data in Spanish
+AU  - Ilarri, S
+AU  - Tellería, C
+AU  - Morales, M
+T2  - Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+A2  - P, Delir Haghighi
+A2  - Greguš, M
+A2  - Kotsis, G
+A2  - Khalil, I
+AB  - There is an ever-growing availability of health data, which in many occasions are recorded in text documents rather than as structured data. Exploiting those data using data mining techniques to try to extract some useful knowledge can provide substantial benefits, but usually the data analysts should not have access to sensitive data. Therefore, the documents should be anonymized before providing them for data analysis or manual tagging prior to applying machine learning techniques. In this paper, we present our experience applying anonymization on unstructured health documents written in Spanish. We have developed a prototype that facilitates the anonymization process, which has been adopted by the Aragon Health Sciences Institute (IACS). Our approach is generic and does not require labeled data, which are expensive and difficult to obtain in this context; instead, we mainly rely on regular expressions, dictionaries of named entities, and the categorization of attributes. An experimental evaluation shows the feasibility and performance of the approach. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2025.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/978-3-031-78090-5_14
+VL  - 15342 LNCS
+SP  - 160
+EP  - 175
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 03029743 (ISSN); 978-303178089-9 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85212255811?origin=resultslist
+KW  - Electronic health record
+KW  - Anonymity
+KW  - Anonymization
+KW  - Data assimilation
+KW  - data mining
+KW  - Data-mining techniques
+KW  - Health data
+KW  - health textual data
+KW  - Health textual data
+KW  - Spanish document
+KW  - Spanish documents
+KW  - Structured data
+KW  - Supporting tool
+KW  - supporting tools
+KW  - Text anonymization
+KW  - Text document
+KW  - Textual data
+ER  - 
+
+TY  - CONF
+TI  - Enhancing Text Anonymisation: A Study on CRF, LSTM, and ELMo for Advanced Entity Recognition
+AU  - Siniosoglou, I
+AU  - Asimopoulos, D
+AU  - Argyriou, V
+AU  - Lagkas, T
+AU  - Lytos, A
+AU  - Moscholios, I D
+AU  - Goudos, S K
+AU  - Sarigiannidis, P
+T2  - 2024 Panhellenic Conference on Electronics and Telecommunications, PACET 2024 - Proceedings
+AB  - It is essential to create effective strategies for safeguarding private data while preserving the value of textual data in the face of rising privacy concerns in the digital era. In this research, we give a thorough investigation of Conditional Random Fields (CRF), Long Short-Term Memory (LSTM), and Embeddings from Language Models (ELMo)-based text anonymisation methods [1]. The strengths of CRF, LSTM, and ELMo are combined in the proposed approach to overcome the difficulty of text anonymisation. LSTM is a recurrent neural network architecture that can model long-term dependencies, CRF is a probabilistic graphical model that captures the dependencies among the sequence of words, and ELMo offers contextual word representations utilizing deep bidirectional language models. These models are leveraged in order to identify and subsequently obfuscate sensitive information in the frame of textual anonymisation. Experimental results show that when compared to conventional methods, all three methods - CRF, LSTM, and ELMo - achieve considerable improvements in text anonymisation.  © 2024 IEEE.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/PACET60398.2024.10497084
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835031884-5 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85191653970?origin=resultslist
+KW  - Data Anonymization
+KW  - Language model
+KW  - Data anonymization
+KW  - Anonymization
+KW  - Computational linguistics
+KW  - Text anonymization
+KW  - Character recognition
+KW  - Conditional random field
+KW  - CRF
+KW  - Deep learning
+KW  - Deep Learning
+KW  - ELMo
+KW  - Embedding from language model
+KW  - Embeddings
+KW  - Entity recognition
+KW  - Long short-term memory
+KW  - LSTM
+KW  - Network architecture
+KW  - Random fields
+KW  - Random processes
+KW  - Text Anonymization
+ER  - 
+
+TY  - CONF
+TI  - Exploring Deep Learning Approaches for Real-Time Anonymization and Privacy Preservation in Unstructured Data
+AU  - Miño-Ayala, J
+AU  - Flores, D A
+AU  - Del Hierro, P
+AU  - Suntaxi, G
+T2  - International Conference on eDemocracy and eGovernment, ICEDEG
+A2  - Teran, L
+A2  - Teran, L
+A2  - Pincay, J
+A2  - Vaca, C
+A2  - Riofrio, D
+AB  - In an era dominated by Big Data, safeguarding privacy across unstructured data such as text, image, and audio datasets presents unique complexities which can be solved using AI-powered anonymization techniques. In this survey, we explore state-of-the-art approaches for text processing such as Named Entity Recognition (NER) systems, underpinned by deep learning architectures like Recurrent Neural Networks (RNNs) (e.g., LSTMs, GRUs) and Transformer Models. For image and audio, our study explores specific methods for object recognition and redaction techniques, acknowledging the intricate specific challenges of these data types. We also scrutinize real-time anonymization approaches, including masking, token substitution, and random perturbation, aiming to minimize latency while preserving the inherent value of data. Conversely, beyond anonymization, our study explores the integration of cryptographic safeguards, including homomorphic encryption and differential privacy to strengthen personal data repositories against re-identification queries. Finally, this survey also identifies privacy-preserving access control, which is a crucial requirement for real-time anonymization mechanisms so that unauthorized access to heterogenous data sources can be effectively mitigated. Our contribution is to identify key areas for future research regarding the application of both advanced deep learning approaches, and anonymization techniques in order to facilitate the processing of unstructured data for preserving user privacy while ensuring acceptable real-time performance.  © 2025 IEEE.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ICEDEG65568.2025.11081525
+IS  - 2025
+SP  - 46
+EP  - 53
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 25732005 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105012882515?origin=resultslist
+KW  - anonymization
+KW  - Privacy-preserving techniques
+KW  - Anonymity
+KW  - Learning systems
+KW  - Privacy preserving
+KW  - Anonymization
+KW  - Text processing
+KW  - Differential privacy
+KW  - Re identifications
+KW  - Deep learning
+KW  - ai
+KW  - Ai
+KW  - artificial intelligence
+KW  - Arts computing
+KW  - Big data
+KW  - cryptography
+KW  - deep learning
+KW  - Deep neural networks
+KW  - Learning approach
+KW  - Object recognition
+KW  - privacy preservation
+KW  - Privacy preservation
+KW  - privacy preserving
+KW  - re-identification
+KW  - Real- time
+KW  - survey
+KW  - Surveying
+KW  - Text images
+KW  - unstructured data
+KW  - Unstructured data
+ER  - 
+
+TY  - CONF
+TI  - CREATION OF DATASETS FOR MACHINE LEARNING IN THE ANONYMISATION OF UNSTRUCTURED DOCUMENTS
+AU  - Kvasnica, P
+T2  - 22nd Industrial Simulation Conference, ISC 2024
+A2  - Palau, C
+AB  - A large number of decisions from the courts are published on the website of the Ministry of Justice and related sites. These decisions, which are published to the extent specified according to Directive 95/46/EEC and other relevant EU legal instruments. Anonymization is the result of processing personal data with the aim of irreversibly preventing their identification. Anonymization of court decision data is performed based on an instruction in the Court Management application is susceptible to the leakage of sensitive data. To achieve the desired results in practice and ensure continuous improvement of results, we will use a hybrid method of named entitiy recognition. The method is based on dictionaries, rules and a trained statistical model on manually annotated data. The subject of interest are tools and principles for creating a dataset of manually annotated data and evaluating the success of automatic anonymization. The continuously learning hybrid algorithm is advantageous in that it enables the use of knowledge as well as annotated data. Last but not least, the emphasis is using artificial intelligence, the functionality of which has a decisive impact on the quality of anonymized data. © 2024, EUROSIS-ETI. All rights reserved.
+DA  - 2024///
+PY  - 2024
+SP  - 13
+EP  - 18
+PB  - EUROSIS-ETI
+SN  - 978-949285930-3 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85201314583?origin=resultslist
+KW  - Anonymity
+KW  - Machine learning
+KW  - Machine-learning
+KW  - Anonymization
+KW  - Data assimilation
+KW  - Adversarial machine learning
+KW  - Artificial intelligence in simulation
+KW  - Contrastive Learning
+KW  - Court decisions
+KW  - Decision data
+KW  - Information leakage
+KW  - Legal instruments
+KW  - Management applications
+KW  - Patern recognition
+KW  - Statistical analysis
+KW  - Unstructured documents
+KW  - Validation
+ER  - 
+
+TY  - CONF
+TI  - Balancing Privacy and Utility: Semantic Anonymization of Time-Aware Knowledge Graphs
+AU  - Naik, P
+AU  - Venugopal, V E
+T2  - Lecture Notes in Computer Science
+A2  - Curry, E
+A2  - Acosta, M
+A2  - Poveda-Villalón, M
+A2  - M, van Erp
+A2  - Ojo, A
+A2  - Hose, K
+A2  - Shimizu, C
+A2  - Lisena, P
+AB  - Time-aware Knowledge Graphs (TKGs) extend traditional Knowledge Graphs (KGs) by incorporating temporal dimensions, enabling improved handling of time-sensitive data in domains such as finance, healthcare, and organizational management. However, temporal data raises privacy concerns due to potential pattern recognition and semantic similarity attacks, which are often overlooked by current anonymization methods. Existing techniques inadequately address semantic context and fail to determine optimal k and l values in k-anonymity and l-diversity frameworks. To address these challenges, we propose a novel approach leveraging sentence embeddings to capture semantic nuances and applying k-anonymity and l-diversity to enhance privacy. We formulate a Multi-Objective Optimization Problem to select optimal k and l values by minimizing quasi-identifier distances, maximizing sensitive attribute diversity, and reducing information loss. Experiments on three real-world datasets demonstrate that our method achieves lower information loss and superior anonymization compared to benchmarks. Further, downstream task evaluations using KG embedding models reveal that anonymized KGs outperform non-anonymized counterparts in Mean Reciprocal Rank (MRR) and Hits@n metrics, although with slightly reduced triple confidence scores. These results highlight the effectiveness of our approach in balancing robust anonymization with practical utility. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2025.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1007/978-3-031-94575-5_10
+VL  - 15718 LNCS
+SP  - 169
+EP  - 187
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 03029743 (ISSN); 978-303194574-8 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105007968912?origin=resultslist
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Anonymization
+KW  - Privacy
+KW  - Embeddings
+KW  - Graph embeddings
+KW  - Graph theory
+KW  - Graphic methods
+KW  - k-Value
+KW  - Knowledge graph
+KW  - Knowledge graph embedding model
+KW  - Knowledge Graph Embedding Models
+KW  - Knowledge graphs
+KW  - Knowledge Graphs
+KW  - Knowledge management
+KW  - Multi-objective optimization problem
+KW  - Multi-Objective Optimization Problem
+KW  - Multiobjective optimization
+KW  - Pattern recognition
+KW  - Semantics
+KW  - Sentence embedding
+KW  - Sentence Embeddings
+ER  - 
+
+TY  - JOUR
+TI  - Application of Computer Simulation to the Anonymization of Personal Data: State-of-the-Art and Key Points
+AU  - Borisov, A V
+AU  - Bosov, A V
+AU  - Ivanov, A V
+T2  - Programming and Computer Software
+AB  - Abstract: The first part of the study of the automated processing of personal data for the purpose of their anonymization and analysis is presented. This part is an overview and aims to analyze the state of research in this area and systematize the available results. Results of the analysis of a wide range of issues of anonymization are presented, which formed a systematic understanding of the state of research and substantiated the choice of direction for further study. First, definitions of the main terms and concepts used in connection with anonymization of personal data are formulated, including association with the legislation of the Russian Federation. The directions of research are grouped into four sections: anonymization methods, implementation issues, applications of anonymized data processing, and deanonymization issues. For each group of anonymization methods—randomization, grouping, data distribution and application control— descriptions of the main algorithms are given and their advantages and disadvantages are analyzed. Implementation issues concern such concepts as the usefulness of anonymized data, limitations of the applicability of universal algorithms, and the reliability in relation to maintaining the anonymity of personal data subjects. Among applications that have formed the demand for the processing anonymized data, medical, biological, and genetic research and law enforcement are discussed. In the final part, the most interesting facts of deanonymization are mentioned and a short review of mass media is given. © 2023, Pleiades Publishing, Ltd.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1134/S0361768823040047
+VL  - 49
+IS  - 4
+SP  - 232
+EP  - 246
+PB  - Pleiades Publishing
+UR  - https://www.scopus.com/pages/publications/85165946887?origin=resultslist
+KW  - Anonymization
+KW  - Data privacy
+KW  - Automated processing
+KW  - Data state
+KW  - Deanonymization
+KW  - Four sections
+KW  - Keypoints
+KW  - Laws and legislation
+KW  - Method implementations
+KW  - Russian federation
+KW  - Software engineering
+KW  - State of research
+KW  - State of the art
+ER  - 
+
+TY  - JOUR
+TI  - AnonymAI: An Approach with Differential Privacy and Intelligent Agents for the Automated Anonymization of Sensitive Data
+AU  - Soares, M N O
+AU  - Oliveira, L B
+AU  - Azambuja, A J G
+AU  - Lima, J.P.D.O.
+AU  - Soares, A S
+T2  - Future Internet
+AB  - Data governance for responsible AI systems remains challenged by the lack of automated tools that can apply robust privacy-preserving techniques without destroying analytical value. We propose AnonymAI, a novel methodological framework that integrates LLM-based intelligent agents, the mathematical guarantees of differential privacy, and an automated workflow to generate anonymized datasets for analytical applications. This framework produces data tables with formally verifiable privacy protection, dramatically reducing the need for manual classification and the risk of human error. Focusing on the protection of tabular data containing sensitive personal information, AnonymAI is designed as a generalized, replicable pipeline adaptable to different regulations (e.g., General Data Protection Regulation) and use-case scenarios. The novelty lies in combining the contextual classification capabilities of LLMs with the mathematical rigor of differential privacy, enabling an end-to-end pipeline from raw data to a protected, analysis-ready dataset. The efficiency and formal guarantees of this approach offer significant advantages over conventional anonymization methods, which are often manual, inconsistent, and lack the verifiable protections of differential privacy. Validation studies, covering both controlled experiments on four types of synthetic datasets and broader tests on 19 real-world public tables from various domains, confirmed the applicability of the framework, with the agent-based classifier achieving high overall accuracy in identifying confidential columns. The results demonstrate that the protected data maintains high value for statistical analysis and machine learning models, highlighting AnonymAI’s potential to advance responsible data sharing. This work paves the way for trustworthy and scalable data governance in AI through a rigorously engineered automated anonymization pipeline. © 2026 by the authors.
+DA  - 2026///
+PY  - 2026
+DO  - 10.3390/fi18010041
+VL  - 18
+IS  - 1
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+UR  - https://www.scopus.com/pages/publications/105029081579?origin=resultslist
+KW  - Privacy-preserving techniques
+KW  - Sensitive data
+KW  - AI systems
+KW  - Anonymity
+KW  - Automation
+KW  - Data anonymization
+KW  - Learning systems
+KW  - Privacy preserving
+KW  - Anonymization
+KW  - Data Sharing
+KW  - Differential privacy
+KW  - Artificial intelligence
+KW  - automated privacy
+KW  - Automated privacy
+KW  - Automated tools
+KW  - Autonomous agents
+KW  - data anonymization
+KW  - Data governances
+KW  - Differential privacies
+KW  - differential privacy
+KW  - intelligent agents
+KW  - Intelligent agents
+KW  - LLM
+KW  - sensitive data protection
+KW  - Sensitive data protections
+KW  - Statistical tests
+ER  - 
+
+TY  - CONF
+TI  - Multi-Token Completion for Text Anonymization
+AU  - Madaan, P
+AU  - Ramesh, K
+AU  - Bauer, L
+AU  - Peris, C
+AU  - Field, A
+T2  - EACL 2026 - 19th Conference of the European Chapter of the Association for Computational Linguistics, Proceedings of the Conference, Vol. 1 - (Long Papers)
+A2  - Demberg, V
+A2  - Inui, K
+A2  - L, Marquez Villodre
+AB  - Text anonymization is a critical task for enabling research and development in high-stakes domains containing private data, like medicine, law, and social services. While much research has focused on redacting sensitive content from text, substantially less work has focused on what to replace redacted content with, which can enhance privacy and becomes increasingly important with greater levels of redaction. In this work, we formulate predicting replacements for sensitive spans as a research task with principled use-inspired evaluation criteria. We further propose a multi-token completion method for accomplishing this task that is designed to preserve consistency with low compute requirements, thus facilitating practitioners to anonymize data locally before sharing it externally. Human and automated annotations demonstrate that our approach produces more realistic text and better preserves utility than alternative infilling methods and differentially private mechanisms across multiple domains without retraining. Overall, our work explores the under-studied task of what to replace redacted content with and contributes grounded evaluations capturing utility, facilitating future work. © 2026 Association for Computational Linguistics.
+DA  - 2026///
+PY  - 2026
+DO  - 10.18653/v1/2026.eacl-long.276
+VL  - 1
+SP  - 5894
+EP  - 5908
+PB  - Association for Computational Linguistics (ACL)
+SN  - 979-889176380-7 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105040568237?origin=resultslist
+KW  - Anonymity
+KW  - Anonymization
+KW  - Computational linguistics
+KW  - Completion methods
+KW  - Critical tasks
+KW  - Engineering research
+KW  - Evaluation criteria
+KW  - Infilling
+KW  - Multi tokens
+KW  - Multiple domains
+KW  - Private data
+KW  - Research and development
+KW  - Social service
+KW  - Well completion
+ER  - 
+
+TY  - CONF
+TI  - Support Ticket Anonymization: Advancing Data Privacy with Transformer-Based Named Entity Recognition
+AU  - Raffetseder, D
+AU  - Weilguny, C
+AU  - Haidinger, P
+AU  - Pichler, H.-P.
+AU  - Narzt, W
+T2  - Proceedings of the Annual Hawaii International Conference on System Sciences
+A2  - Bui, T X
+AB  - Organizations are recognizing the inherent potential of tapping into their existing knowledge base of historical data, employing data-centric and AI-driven systems to ameliorate their customer support process. However, as is often the case with transformative advancements, this vision poses its challenges. Central among them is the concern for privacy and data protection. Before an AI-driven system can be utilized, it is crucial to ensure that the contents of the knowledge base, which often carries sensitive personally identifiable information (PII), are thoroughly anonymized. This paper proposes an anonymization solution tailored for the support ticket data of an industrial automation company. The anonymization solution was developed by comparatively evaluating machine-learning-based approaches based on state-of-the-art transformer architectures. According to the evaluations and experiments in the domain-specific context, the best-performing architectural approach is an ensemble approach, combining multiple transformer-based language models trained to perform Named Entity Recognition with static, pattern-based approaches. Satisfactory results for the use case with an overall recall of PII entities of more than 97%, which therefore come close to state-of-the-art performance from other domains, have been achieved by this approach, which also involved fine-tuning language models on domain data to further improve the performance. © 2025 IEEE Computer Society. All rights reserved.
+DA  - 2025///
+PY  - 2025
+DO  - 10.24251/hicss.2025.188
+SP  - 1555
+EP  - 1564
+PB  - IEEE Computer Society
+SN  - 15301605 (ISSN); 978-099813318-8 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105005149514?origin=resultslist
+KW  - Language model
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Anonymization
+KW  - Customer support process
+KW  - Data centric
+KW  - Data Privacy
+KW  - Domain Knowledge
+KW  - Driven system
+KW  - Historical data
+KW  - Information detection
+KW  - Knowledge acquisition
+KW  - Named entity recognition
+KW  - Personally identifiable information
+KW  - Personally identifiable information detection
+KW  - PII Detection
+ER  - 
+
+TY  - JOUR
+TI  - Unstructured documents processing through their anonymization
+AU  - Kvasnica, P
+T2  - Journal of Electrical Engineering
+AB  - In Slovakia, a large number of texts on decisions are published by the courts on the MSSR website. All decisions that are published must be anonymous, without all personal and other data (personal and sensitive data that can identify individual entities in the proceedings, reveal their private data, etc.) to the extent described by the decree. Anonymization of court decision data is carried out according to an instruction given in the Court Management application, which supports only basic anonymization functions. Such an anonymization method is time- and human-resource-intensive, and at the same time, it is susceptible to the leakage of sensitive data. The text processing is based on machine learning methods using the principles of user-friendly visualization to accelerate anonymization and minimize the risk of leaking sensitive data. Achieving and improving results in practice the method of recognizing named entities based on the processing of text documents, dictionaries, rules and a trained statistical model on manually annotated data is used. The article describes the basic techniques of the anonymization used in practice, that are machine learning and removing information. Our attention is given to text documents processing, tools and principles for creating a data set of annotated data and evaluating the success of anonymization. The iteratively improving learning model is dominant in that it enables the use of knowledge as well as annotated data.  © 2025 Peter Kvasnica, published by Sciendo.
+DA  - 2025///
+PY  - 2025
+DO  - 10.2478/jee-2025-0028
+VL  - 76
+IS  - 3
+SP  - 275
+EP  - 283
+PB  - De Gruyter Open Ltd
+UR  - https://www.scopus.com/pages/publications/105009304645?origin=resultslist
+KW  - artificial intelligence
+KW  - data anonymization
+KW  - dataset information extraction
+KW  - machine learning
+KW  - named entity recognition
+ER  - 
+
+TY  - JOUR
+TI  - Recent Advances in Text Anonymization: A Systematic Review
+AU  - Litvak, M
+AU  - Jorge, A
+T2  - Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery
+AB  - Text anonymization has become a critical requirement across healthcare, legal, financial, and online communication domains, where large volumes of sensitive textual data are increasingly used for analytics, information retrieval, and model training. Despite decades of research, anonymization remains challenging due to the diversity of sensitive information types, domain-specific annotation schemes, and the emergence of complex inference risks that extend beyond explicit identifiers. On the other hand, we have seen a large number of approaches using transformers in recent years. This survey provides the first comprehensive and systematic review of text anonymization methods published between 2020 and 2025, covering 48 primary studies identified through a structured search and rigorous screening procedure. We analyze anonymization approaches across rule-based, statistical, neural, transformer-based, and large language model (LLM) paradigms, and compare them across multiple domains, languages, and sensitive-information taxonomies. Our review also synthesizes available datasets, software resources, and evaluation practices used to assess both privacy protection and text utility. The findings highlight significant fragmentation across domains, persistent limitations in handling quasi-identifiers and semantic leakage, and substantial inconsistencies in evaluation protocols. We identify key methodological trends, gaps, and emerging challenges, including the integration of LLMs, multilingual settings, and adversarial evaluation. Our analysis reveals a growing shift from identifier-centric de-identification toward context-aware anonymization, while evaluation methodologies have not yet evolved at the same pace. We outline open research directions and propose a roadmap toward more robust, context-aware, and empirically grounded anonymization systems. This survey aims to establish a unified reference point for researchers and practitioners working on privacy-preserving NLP and sensitive text processing. © 2026 The Author(s). WIREs Data Mining and Knowledge Discovery published by Wiley Periodicals LLC.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1002/widm.70127
+VL  - 16
+IS  - 3
+PB  - John Wiley and Sons Inc
+UR  - https://www.scopus.com/pages/publications/105047497352?origin=resultslist
+KW  - Privacy-preserving techniques
+KW  - review
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Anonymization
+KW  - Context-Aware
+KW  - Text processing
+KW  - Data mining
+KW  - Text anonymization
+KW  - survey
+KW  - Surveying
+KW  - Information leakage
+KW  - Semantics
+KW  - de-identification
+KW  - De-identification
+KW  - Information retrieval
+KW  - obfuscation
+KW  - Obfuscation
+KW  - On-line communication
+KW  - pseudonymization
+KW  - Pseudonymization
+KW  - Reviews
+KW  - sanitization
+KW  - Sanitization
+KW  - Sensitive informations
+KW  - Systematic Review
+KW  - text anonymization
+ER  - 
+
+TY  - CONF
+TI  - Anonymization-as-a-Service: The Service Center Transcripts Industrial Case
+AU  - Borovits, N
+AU  - Bardelloni, G
+AU  - Tamburri, D A
+AU  - Van Den Heuvel, W.-J.
+T2  - Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+A2  - Monti, F
+A2  - Mecella, M
+A2  - Rinderle-Ma, S
+A2  - A, Ruiz Cortés
+A2  - Zheng, Z
+AB  - Modern Big Data Analytics services require compliance with non-functional requirements such as privacy, in order to align with the introduced legislation such as the General Data Protection Regulation (GDPR). Specifically, the Telco industry has been using Big Data Analytics solutions for service continuity, whose basic steps revolve around automatically transcribing call center text data to extract valuable insights and enhance customer service. Such data obviously contains Personal Identifiable Information (PII) which hampers privacy-sensitive service operations if not handled properly. To meet these requirements we created Deperson—an efficient rule-based data anonymization service—which enables companies to anonymize customer data effectively while preserving its utility for further analysis. As a proof-of-concept, Deperson has been integrated into an existing Big Data Analytics solution in the Customer Contact Analytics department of a major Dutch Telco provider to ensure compliance with GDPR regulations. Based on dictionary look-ups and pattern-matching rules Deperson effectively removes PII achieving an accuracy of 0.82 while maintaining the essential information necessary for analysis. Our concept shows that Deperson plays a significant role in enabling the extraction and further processing of valuable insights from customer data without risking non-compliance with GDPR. © 2023, The Author(s), under exclusive license to Springer Nature Switzerland AG.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1007/978-3-031-48424-7_19
+VL  - 14420 LNCS
+SP  - 261
+EP  - 275
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 03029743 (ISSN); 978-303148423-0 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85178639381?origin=resultslist
+KW  - Data Anonymization
+KW  - Language processing
+KW  - Natural language processing
+KW  - Natural Language Processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - Sensitive data
+KW  - Data anonymization
+KW  - Anonymization
+KW  - Pattern matching
+KW  - Data mining
+KW  - Laws and legislation
+KW  - Analytic solution
+KW  - Anonymization as a service
+KW  - Anonymization as a Service
+KW  - Customer data
+KW  - Data analytics
+KW  - Data Analytics
+KW  - General data protection regulations
+KW  - Sales
+ER  - 
+
+TY  - JOUR
+TI  - A hybrid rule-based NLP and machine learning approach for PII detection and anonymization in financial documents
+AU  - Mishra, K
+AU  - Pagare, H
+AU  - Sharma, K
+T2  - Scientific Reports
+AB  - Safeguarding Personally Identifiable Information (PII) in financial documents is essential to prevent data breaches and maintain regulatory compliance. This research presents a scalable hybrid approach that integrates rule-based Natural Language Processing (NLP), Machine Learning (ML) approaches, and a custom Named Entity Recognition (NER) model for the accurate detection and anonymization of Personally Identifiable Information (PII). A varied and accurate synthetic dataset was created to replicate genuine financial document formats, enhancing model training and assessment. The model has attained a precision of 94.7%, a recall of 89.4%, an F1-score of 91.1%, and an overall accuracy of 89.4% on synthetic datasets. Additional validation on actual financial documents, such as audit reports and vendor bills, revealed a consistent performance with an accuracy of 93%. The study utilizes confusion matrices, ROC curves, and precision-recall curves to evaluate the model which further validates the model’s capabilities and generalization ability. The suggested approach provides a robust and efficient solution for protecting sensitive information in operational financial contexts, markedly enhancing current methods for PII protection. © The Author(s) 2025.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1038/s41598-025-04971-9
+VL  - 15
+IS  - 1
+PB  - Nature Research
+UR  - https://www.scopus.com/pages/publications/105009534577?origin=resultslist
+KW  - anonymization
+KW  - diagnosis
+KW  - human
+KW  - natural language processing
+KW  - Natural language processing
+KW  - Data anonymization
+KW  - Machine learning
+KW  - Personally identifiable information
+KW  - machine learning
+KW  - article
+KW  - clinical audit
+KW  - Financial data security
+KW  - hybrid
+KW  - identifiable information
+KW  - information security
+KW  - major clinical study
+KW  - receiver operating characteristic
+KW  - regulatory compliance
+ER  - 
+
+TY  - JOUR
+TI  - Diffusion-Based Anonymization and Foundation Model-Powered Semi-Automatic Image Annotation for Privacy-Protective Intelligent Connected Vehicle Traffic Data
+AU  - Wang, T
+AU  - Xie, H
+AU  - Gao, F
+AU  - Meng, Z
+AU  - Zhang, P
+AU  - Duan, G
+T2  - World Electric Vehicle Journal
+AB  - Large-scale collection and annotation of sensitive facial data in real-world traffic scenarios face significant hurdles regarding privacy protection, temporal consistency, and high costs. To address these issues, this work proposes an integrated method specifically designed for sensitive information anonymization and semi-automatic image annotation (AIA). Specifically, the Nullface anonymization model is applied to remove identity information from facial data while preserving non-identity attributes including pose, expression, and background that are relevant to downstream vision tasks. Secondly, the Qwen3-VL multimodal foundation model is combined with the Grounding DINO detection model to build an end-to-end annotation platform using the Dify workflow, covering data cleaning and automated labeling. A traffic-sensitive information dataset with diverse and complex backgrounds is then constructed. Subsequently, the systematic experiments on the WIDER FACE subset show that Nullface significantly outperforms baseline methods including FAMS and Ciagan in head pose preservation and image quality. Finally, evaluation on object detection further confirms the effectiveness of the proposed approach. The accuracy achieved by the proposed method reaches 91.05%, outperforming AWS, and is almost identical to the accuracy of manual annotation. This demonstrates that the anonymization process maintains critical semantic details required for effective object detection. © 2026 by the authors.
+DA  - 2026///
+PY  - 2026
+DO  - 10.3390/wevj17020070
+VL  - 17
+IS  - 2
+PB  - Multidisciplinary Digital Publishing Institute (MDPI)
+UR  - https://www.scopus.com/pages/publications/105031260882?origin=resultslist
+KW  - anonymization
+KW  - Privacy-preserving techniques
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Privacy protection
+KW  - Anonymization
+KW  - Object recognition
+KW  - Sensitive informations
+KW  - automatic image annotation
+KW  - Automatic image annotation
+KW  - Facial data
+KW  - foundation models
+KW  - Foundation models
+KW  - Image annotation
+KW  - Information systems
+KW  - Object detection
+KW  - Objects detection
+KW  - privacy protection
+KW  - Semi-automatics
+KW  - Traffic data
+KW  - Vehicle traffic
+ER  - 
+
+TY  - CONF
+TI  - Prevention of Cyberattacks on Personal Identifiable Information in Large Language Models Using Data Anonymization Techniques Along with Encryption
+AU  - Shambharkar, P G
+AU  - Gupta, L
+AU  - Yadav, M
+AU  - Gupta, L
+T2  - Lecture Notes in Networks and Systems
+A2  - Bhattacharya, A
+A2  - Dutta, S
+A2  - S.-L., Peng
+A2  - Yang, X S
+AB  - The primary challenge faced by contemporary enterprises as they integrate Large Language Models (LLMs) into their operational frameworks: ensuring the confidentiality of sensitive data, particularly Personal Identifiable Information (PII). Despite the advanced and well-secured database architectures employed in modern LLM tools, there is still a major threat for safeguard of PII in LLM databases. Our study aims to provide a solution to reduce the risks connected with PII data breaches by comparing all present data protection strategies and providing a combination of them. Using threshold of susceptibility of PII in existing anonymizer libraries we have given an analysis of thresholds impact on PII vulnerability to risks. This method will help to enhance the model development for PII data handling. Also, by this comparative analysis we can provide a solution of LLM data breach by suggesting an intermediate API serving as a protective layer before data enters in LLM databases, ensuring the security of PII data from data breach. Our study focuses on all three available methods to enhance data security: hashing, encryption and anonymization. With this analysis we aim to measure effectiveness of provided methods mentioned. Evaluating advantages and disadvantages of each technique, study will give vital insights essential for implementation of secure LLM applications. © The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2026.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1007/978-981-96-6046-9_19
+VL  - 1385 LNNS
+SP  - 305
+EP  - 318
+PB  - Springer Science and Business Media Deutschland GmbH
+SN  - 23673370 (ISSN); 978-981966045-2 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105020007349?origin=resultslist
+KW  - Language model
+KW  - Large language model
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Data anonymization
+KW  - Cryptography
+KW  - Cyber security
+KW  - Cyber-attacks
+KW  - Cybersecurity
+KW  - Data breach prevention
+KW  - Database architecture
+KW  - Database systems
+KW  - Generative AI
+KW  - Information data
+KW  - Large language models (LLM)
+KW  - Personal identifiable information
+KW  - Personal identifiable information (PII)
+KW  - Risk analysis
+KW  - Risk assessment
+ER  - 
+
+TY  - JOUR
+TI  - AGORA: An intelligent system for the anonymization, information extraction and automatic mapping of sensitive documents
+AU  - Juez-Hernandez, R
+AU  - Quijano-Sánchez, L
+AU  - Liberatore, F
+AU  - Gómez, J
+T2  - Applied Soft Computing
+AB  - Public institutions, such as law enforcement agencies or health centers, have a vast volume of unstructured text documents, e.g. police reports. Currently, before this data can be shared (e.g. with research institutions), it must go through a lengthy and costly human anonymization procedure. This paper addresses this issue by presenting AGORA, a cutting-edge tool that automatically identifies key entities and anonymizes sensitive data in text documents. AGORA has been developed in partnership with the Spanish National Office Against Hate Crimes and validated in the police and medical domains. This tool allows to export both anonymized texts and identified entities to structured files, thus, simplifying its exploitation for analysis purposes. Also, AGORA is capable of plotting the location entities identified in the documents, as well as obtaining and displaying relevant information from their geographical surroundings. Thus, it simplifies the task of generating comprehensive datasets for subsequent data analysis or predictive tasks. Its main goal is to foster cooperation between public institutions and research centers by easing document sharing as well as serving as a foundation for addressing succeeding phases in data science. The paper conducts a comprehensive assessment of the literature on Named Entity Recognition methodologies and technologies. Followed by extensive computational experiments to identify the best configuration for the NER models embedded in AGORA which include both successful state-of-the-art model setups and novelly proposed ones. Finally, the methodology, conclusions and software provided can be easily reused in similar application scenarios. © 2023 The Author(s)
+DA  - 2023///
+PY  - 2023
+DO  - 10.1016/j.asoc.2023.110540
+VL  - 145
+PB  - Elsevier Ltd
+UR  - https://www.scopus.com/pages/publications/85164291388?origin=resultslist
+KW  - Language processing
+KW  - Natural language processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - Sensitive data
+KW  - Anonymization
+KW  - Named entity recognition
+KW  - Information retrieval
+KW  - Application programs
+KW  - Document anonymization
+KW  - Document sharing
+KW  - Information extraction
+KW  - Intelligent systems
+KW  - Law enforcement
+KW  - Named Entity Recognition
+KW  - Public institution
+KW  - Visualization tools
+ER  - 
+
+TY  - CONF
+TI  - Benchmarking Advanced Text Anonymisation Methods: A Comparative Study on Novel and Traditional Approaches
+AU  - Asimopoulos, D
+AU  - Siniosoglou, I
+AU  - Argyriou, V
+AU  - Karamitsou, T
+AU  - Fountoukidis, E
+AU  - Goudos, S K
+AU  - Moscholios, I D
+AU  - Psannis, K E
+AU  - Sarigiannidis, P
+T2  - 2024 13th International Conference on Modern Circuits and Systems Technologies, MOCAST 2024 - Proceedings
+AB  - In the realm of data privacy, the ability to effectively anonymise text is paramount. With the proliferation of deep learning and, in particular, transformer architectures, there is a burgeoning interest in leveraging these advanced models for text anonymisation tasks. This paper presents a comprehensive benchmarking study comparing the performance of transformer-based models and Large Language Models(LLM) against traditional architectures for text anonymisation. Utilising the CoNLL-2003 dataset, known for its robustness and diversity, we evaluate several models. Our results showcase the strengths and weaknesses of each approach, offering a clear perspective on the efficacy of modern versus traditional methods. Notably, while modern models exhibit advanced capabilities in capturing contextual nuances, certain traditional architectures still keep high performance. This work aims to guide researchers in selecting the most suitable model for their anonymisation needs, while also shedding light on potential paths for future advancements in the field. ©2024 IEEE.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/MOCAST61810.2024.10615642
+PB  - Institute of Electrical and Electronics Engineers Inc.
+SN  - 979-835038542-7 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85202438477?origin=resultslist
+KW  - Language model
+KW  - Large language model
+KW  - Anonymity
+KW  - Data anonymization
+KW  - Anonymization
+KW  - Differential privacy
+KW  - Text anonymization
+KW  - CRF
+KW  - LSTM
+KW  - Contrastive Learning
+KW  - LLM
+KW  - Data anonymisation
+KW  - Distribution transformers
+KW  - MicroSoft
+KW  - Microsoft presidio
+KW  - Microsoft Presidio
+KW  - NER
+KW  - text anonymisation
+KW  - Transformer
+KW  - Transformers
+ER  - 
+
+TY  - CONF
+TI  - Robust Utility-Preserving Text Anonymization Based on Large Language Models
+AU  - Yang, T
+AU  - Zhu, X
+AU  - Gurevych, I
+T2  - Proceedings of the Annual Meeting of the Association for Computational Linguistics
+A2  - Che, W
+A2  - Nabende, J
+A2  - Shutova, E
+A2  - Pilehvar, M T
+AB  - Anonymizing text that contains sensitive information is crucial for a wide range of applications. Existing techniques face the emerging challenges of the re-identification ability of large language models (LLMs), which have shown advanced capability in memorizing detailed information and reasoning over dispersed pieces of patterns to draw conclusions. When defending against LLM-based re-identification, anonymization could jeopardize the utility of the resulting anonymized data in downstream tasks. In general, the interaction between anonymization and data utility requires a deeper understanding within the context of LLMs. In this paper, we propose a framework composed of three key LLM-based components: a privacy evaluator, a utility evaluator, and an optimization component, which work collaboratively to perform anonymization. Extensive experiments demonstrate that the proposed model outperforms existing baselines, showing robustness in reducing the risk of re-identification while preserving greater data utility in downstream tasks. We provide detailed studies on these core modules. To consider large-scale and real-time applications, we investigate the distillation of the anonymization capabilities into lightweight models. All of our code and datasets will be made publicly available at Github. © 2025 Association for Computational Linguistics.
+DA  - 2025///
+PY  - 2025
+DO  - 10.18653/v1/2025.acl-long.1404
+VL  - 1
+SP  - 28922
+EP  - 28941
+PB  - Association for Computational Linguistics (ACL)
+SN  - 0736587X (ISSN); 979-889176251-0 (ISBN)
+UR  - https://www.scopus.com/pages/publications/105021033371?origin=resultslist
+ER  - 
+
+TY  - JOUR
+TI  - Anonymisation, Pseudonymisation and Secure Processing Environments Relating to the Secondary Use of Electronic Health Data in the European Health Data Space (EHDS)
+AU  - Rak, R
+T2  - European Journal of Risk Regulation
+AB  - By establishing a common data governance mechanism across the EU, the Regulation on the European Health Data Space (EHDS) aims to enhance the reuse of electronic health data for secondary use (e.g. public health, policy-making, scientific research) purposes and realise associated benefits. However, the EHDS requires health data holders to make available vast amount of personal and non-personal electronic health data, including electronic health data subject to intellectual property (IP) rights, for secondary use, which may pose risks for stakeholders (patients, healthcare providers and manufacturers alike). This paper highlights some conceptual legal problems which need to be addressed in order to provide clearer regulatory requirements to ensure effective and consistent implementation of key data minimisation measures (anonymisation or pseudonymisation) and data management safeguards (secure processing environments). The paper concludes that the EHDS has been drafted ambiguously (for example, its definition of “electronic health data” or the list of “minimum categories of electronic data for secondary use”), which could lead to inconsistent data management practices and may impair the rights and legitimate interests of data subjects and rights holders. To address legal uncertainties, prevent fragmentation and mitigate/eliminate risks, the EHDS requires closely coordinated implementation and legislative fine-tuning. © The Author(s), 2024.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1017/err.2024.67
+VL  - 15
+IS  - 4
+SP  - 928
+EP  - 938
+PB  - Cambridge University Press
+UR  - https://www.scopus.com/pages/publications/85208235063?origin=resultslist
+KW  - data protection
+KW  - electronic health data
+KW  - European Health Data Space (EHDS)
+ER  - 
+
+TY  - JOUR
+TI  - System for the anonymization of Romanian jurisprudence
+AU  - Păiş, V
+AU  - Ion, R
+AU  - Irimia, E
+AU  - Mititelu, V B
+AU  - Badea, V
+AU  - Tufiș, D
+T2  - Artificial Intelligence and Law
+AB  - The transparency of the judicial process and the consistency of judicial decisions can be improved through their publication. Access to jurisprudence is of paramount importance both for law professionals (judges, lawyers, law students) and for the larger public. However, public access must ensure the preservation of privacy for people involved, in accordance with national and international regulations. This paper presents the work behind building an artificial intelligence system for the anonymization of Romanian jurisprudence, allowing it to be accessed through the ReJust portal operated by the Superior Council of Magistracy in Romania. © The Author(s), under exclusive licence to Springer Nature B.V. 2024.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1007/s10506-024-09420-y
+VL  - 34
+IS  - 1
+SP  - 83
+EP  - 105
+PB  - Springer Nature
+UR  - https://www.scopus.com/pages/publications/85203605762?origin=resultslist
+KW  - Language processing
+KW  - Natural language processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - Anonymity
+KW  - Economic and social effects
+KW  - Anonymization
+KW  - Differential privacy
+KW  - Laws and legislation
+KW  - International regulations
+KW  - Judicial process
+KW  - Jurisprudence
+KW  - Public Access
+KW  - Romanian language
+KW  - Romanians
+ER  - 
+
+TY  - CONF
+TI  - Automated Anonymization of Parole Hearing Transcripts
+AU  - Itani, A E R
+AU  - Siskou, W
+AU  - Hautli-Janisz, A
+T2  - NLLP 2024 - Natural Legal Language Processing Workshop 2024, Proceedings of the Workshop
+A2  - Aletras, N
+A2  - Chalkidis, I
+A2  - Barrett, L
+A2  - Goanta, C
+A2  - Preotiuc-Pietro, D
+A2  - Spanakis, G
+AB  - Responsible natural language processing is more and more concerned with preventing the violation of personal rights that language technology can entail (Weidinger et al., 2022). In this paper we illustrate the case of parole hearings in California, the verbatim transcripts of which are made available to the general public upon a request sent to the California Board of Parole Hearings. The parole hearing setting is highly sensitive: inmates face a board of legal representatives who discuss highly personal matters not only about the inmates themselves but also about victims and their relatives, such as spouses and children. Participants have no choice in contributing to the data collection process, since the disclosure of the transcripts is mandated by law. As researchers who are interested in understanding and modeling the communication in these hierarchy-driven settings, we face an ethical dilemma: publishing raw data as is for the community would compromise the privacy of all individuals affected, but manually cleaning the data requires a substantive effort. In this paper we present an automated anonymization process which reliably removes and pseudonymizes sensitive data in verbatim transcripts, while at the same time preserving the structure and content of the data. Our results show that the process exhibits little to no leakage of sensitive information when applied to more than 300 hearing transcripts.  ©2024 Association for Computational Linguistics.
+DA  - 2024///
+PY  - 2024
+DO  - 10.18653/v1/2024.nllp-1.9
+SP  - 115
+EP  - 128
+PB  - Association for Computational Linguistics (ACL)
+SN  - 979-889176183-4 (ISBN)
+UR  - https://www.scopus.com/pages/publications/85216930631?origin=resultslist
+KW  - Language processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Anonymization
+KW  - Differential privacy
+KW  - Metadata
+KW  - Information leakage
+KW  - Sensitive informations
+KW  - California
+KW  - Data acquisition
+KW  - Data collection process
+KW  - Ethical dilemma
+KW  - General publics
+KW  - Language technology
+KW  - No leakages
+ER  - 
+
+TY  - CONF
+TI  - Towards the Anonymization of Masked Language Modeling
+AU  - Boutet, A
+AU  - Magnana, L
+AU  - Sénéchal, J
+T2  - Proceedings of Machine Learning Research
+A2  - Healey, E
+A2  - Beaulieu-Jones, B
+A2  - Wang, K
+A2  - Fontalvo, D
+A2  - Sarker, T
+A2  - Chen, I
+A2  - Alsentzer, E
+A2  - Fries, J
+A2  - Pollard, T
+A2  - Tang, S
+A2  - Zink, A
+A2  - Hartvigsen, T
+A2  - Agrawal, M
+A2  - Finlayson, S
+A2  - Glicksberg, B
+AB  - Rapid advances in Natural Language Processing (NLP) have revolutionized many fields, including healthcare. However, these advances raise significant privacy concerns, especially when pre-trained models, fine-tuned and specialized on sensitive data, can memorize and then expose and regurgitate personal information. This paper presents a privacy-preserving language modeling approach to address the problem of anonymization of language models, and thus promote their sharing. Specifically, we propose a Masked Language Modeling (MLM) methodology to specialize a BERT-like language model that prevents the model from memorizing direct and indirect identifying information present in the training data. We comprehensively evaluated our approach on several models using a medical dataset and a corpus of legal texts, and compared it to different baselines. Our results indicate that by avoiding memorizing both direct and indirect identifiers during model specialization, our masked language modeling schemes offer a good tradeoff for maintaining high privacy while retaining high utility. © 2026 A. Boutet, L. Magnana & J. Sénéchal.
+DA  - 2026///
+PY  - 2026
+VL  - 333
+SP  - 985
+EP  - 1002
+PB  - ML Research Press
+SN  - 26403498 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105045707754?origin=resultslist
+KW  - Language model
+KW  - Language processing
+KW  - Natural language processing systems
+KW  - Natural languages
+KW  - Privacy-preserving techniques
+KW  - Sensitive data
+KW  - Anonymity
+KW  - Privacy preserving
+KW  - Anonymization
+KW  - Computational linguistics
+KW  - Modeling approach
+KW  - Modeling languages
+KW  - Modeling methodology
+KW  - Personal information
+KW  - Privacy concerns
+KW  - Training data
+ER  - 
+
+TY  - CONF
+TI  - Data Anonymization and Privacy Preservation in Healthcare Systems
+AU  - Datta, K
+AU  - Gupta, H
+T2  - EPJ Web of Conferences
+A2  - Liu, H
+A2  - Tran, T A
+A2  - Jawandhiya, P M
+A2  - Ghonge, M
+AB  - The rapid development of digital technologies has enabled the creation of modern information systems; yet, it has also brought unprecedented challenges towards data security and user privacy. Sensitive data, especially in the healthcare, financial, and communication industries, are increasingly subject to violations and abuse. This study aims to strengthen data protection mechanisms through the integration of innovative data encryption and anonymization methods. It critically reviews various best-in-class approaches using both qualitative assessments and quantitative measures. With the objective to identify key trends and driving factors, a bibliometric analysis was performed using VOSviewer, which focuses on prominent authors, dominant research topics, and collaborative networks in data privacy. In addition, empirical case studies are examined to demonstrate the applicability and effectiveness of these methods in safeguarding user data. The study not only maps present progress but also outlines present vulnerabilities, offering insights for designing strong privacy-preserving systems. Finally, this study contributes to building a safer and more trustworthy digital world by strengthening the underlying constructs of data confidentiality, integrity, and user trust.  © The Authors, published by EDP Sciences, 2025.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1051/epjconf/202532801069
+VL  - 328
+PB  - EDP Sciences
+SN  - 21016275 (ISSN)
+UR  - https://www.scopus.com/pages/publications/105011094504?origin=resultslist
+ER  - 
+
+TY  - JOUR
+TI  - Large language models-in-the-loop: Leveraging expert small artificial intelligence models for multilingual anonymization and de-identification of protected health information
+AU  - Gunay, M
+AU  - Keles, B
+AU  - Hizlan, R
+T2  - Artificial Intelligence in Health
+AB  - The rise of chronic diseases and pandemics, such as COVID-19 has emphasized the need for effective patient data processing while ensuring privacy through anonymization and de-identification of protected health information. Anonymized data facilitates research without compromising patient confidentiality. This paper introduces expert small artificial intelligence (AI) models developed using the large language model (LLM)-in-the-loop methodology to meet the demand for domain-specific de-identification of named entity recognition (NER) models. These models overcome the privacy risks associated with LLMs used through application programming interfaces by eliminating the need to transmit or store sensitive data. More importantly, they consistently outperform LLMs in de-identification tasks, offering superior performance and reliability. Our de-identification NER models, developed in eight languages—English, German, Italian, French, Romanian, Turkish, Spanish, and Arabic—achieved F1-macro score averages of 0.931, 0.960, 0.955, 0.937, 0.930, 0.963, 0.957, and 0.922, respectively. These results establish our de-identification NER models as the most accurate healthcare anonymization solutions, surpassing existing small models and even general-purpose LLMs, such as GPT-4o. While Part I of this series introduced the LLM-in-the-loop methodology for biomedical document translation, this second paper showcases its success in developing cost-effective expert small NER models in de-identification tasks. Our findings lay the groundwork for future healthcare AI innovations, including biomedical entity and relation extraction, demonstrating the value of specialized models for domain-specific challenges. © 2025 Author(s).
+DA  - 2026///
+PY  - 2026
+DO  - 10.36922/AIH025120021
+VL  - 3
+IS  - 1
+SP  - 138
+EP  - 151
+PB  - AccScience Publishing
+UR  - https://www.scopus.com/pages/publications/105028492055?origin=resultslist
+KW  - Anonymization
+KW  - De-identification
+KW  - Health Insurance Portability and Accountability Act
+KW  - Large language models-in-the-loop
+KW  - Patient safety
+KW  - Protected health information
+ER  - 
+

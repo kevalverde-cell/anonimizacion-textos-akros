@@ -1,0 +1,40 @@
+REGISTRO DE PERSONAL
+====================
+Código: REG-01
+Fecha: 4 de septiembre de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Corte: Actualizado al 4 de septiembre de 2026
+
+
+PERSONAL
+Persona | Cargo | Supervisor | Ingreso / vigencia | Estado
+Mariana López Cárdenas (EMP-019) | Pasante de soporte de TI | Esteban Andrade Solís | 17 de agosto de 2026 | Completado
+Luis Ponce Arias (EMP-020) | Pasante de gestión documental de TH | Camila Vera Ríos | 17 de agosto de 2026 | Completado
+Natalia Freire Soto (EMP-021) | Pasante de automatización de TI | Paula Benítez Mora | 17 de agosto de 2026 | Completado
+Jorge Medina López (EMP-016) | Asistente de control logístico (antes: Asistente) | Elena Sánchez Bravo | Vigente desde 4 de septiembre de 2026 | Completado
+
+
+ESTADO DE REQUISITOS
+Persona | Requisito | Fecha | Estado
+Mariana López Cárdenas | Identificación | 13 de agosto de 2026 | Completado
+Mariana López Cárdenas | Constancia de matrícula | 13 de agosto de 2026 | Completado
+Mariana López Cárdenas | Referencia académica | 13 de agosto de 2026 | Completado
+Mariana López Cárdenas | Antecedentes penales (ver INF-01) | - | No aplicable
+Luis Ponce Arias | Revisión documental | - | Pendiente (fuera del alcance de esta versión)
+Natalia Freire Soto | Revisión documental | - | Pendiente (fuera del alcance de esta versión)
+
+
+HISTORIAL
+Fecha | Evento | Responsable
+13 de agosto de 2026 | Revisión de requisitos de Mariana López | Andrea Suárez Campos, bajo supervisión de Camila Vera Ríos
+14 de agosto de 2026 | Comunicación de resultados de selección (COR-01) | Valeria Paredes León
+17 de agosto de 2026 | Incorporación de los tres pasantes | Camila Vera Ríos
+4 de septiembre de 2026 | Cambio de cargo de Jorge Medina; permisos revisados por TI | Elena Sánchez Bravo (solicita y valida)
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elaborado por (firma simulada)
+

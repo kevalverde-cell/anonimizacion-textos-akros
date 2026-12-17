@@ -1,0 +1,216 @@
+TY  - JOUR
+TI  - Large language models-in-the-loop: Leveraging expert small artificial intelligence models for multilingual anonymization and de-identification of protected health information
+AU  - Gunay, Murat
+AU  - Keles, Bunyamin
+AU  - Hizlan, Raife
+T2  - Artificial Intelligence in Health
+AB  - The rise of chronic diseases and pandemics, such as COVID-19 has emphasized the need for effective patient data processing while ensuring privacy through anonymization and de-identification of protected health information. Anonymized data facilitates research without compromising patient confidentiality. This paper introduces expert small artificial intelligence (AI) models developed using the large language model (LLM)-in-the-loop methodology to meet the demand for domain-specific de-identification of named entity recognition (NER) models. These models overcome the privacy risks associated with LLMs used through application programming interfaces by eliminating the need to transmit or store sensitive data. More importantly, they consistently outperform LLMs in de-identification tasks, offering superior performance and reliability. Our de-identification NER models, developed in eight languages—English, German, Italian, French, Romanian, Turkish, Spanish, and Arabic—achieved F1-macro score averages of 0.931, 0.960, 0.955, 0.937, 0.930, 0.963, 0.957, and 0.922, respectively. These results establish our de-identification NER models as the most accurate healthcare anonymization solutions, surpassing existing small models and even general-purpose LLMs, such as GPT-4o. While Part I of this series introduced the LLM-in-the-loop methodology for biomedical document translation, this second paper showcases its success in developing cost-effective expert small NER models in de-identification tasks. Our findings lay the groundwork for future healthcare AI innovations, including biomedical entity and relation extraction, demonstrating the value of specialized models for domain-specific challenges.
+DA  - 2026///
+PY  - 2026
+DO  - 10.36922/AIH025120021
+VL  - 3
+IS  - 1
+SP  - 138
+EP  - 151
+PB  - AccScience Publishing
+UR  - https://www.scopus.com/pages/publications/105028492055?origin=resultslist
+L1  - files/3242/Large language models-in-the-loop Leveraging expert small artificial intelligence models for multilingual anonymization and de-identification of protected health information.pdf
+L1  - files/3176/Spanish - Large language models-in-the-loop_ Leveraging expert small artificial intelligence models for multilingual anonymization and de-identification of protected health information.pdf
+KW  - Anonymization
+KW  - De-identification
+KW  - Health Insurance Portability and Accountability Act
+KW  - Large language models-in-the-loop
+KW  - Patient safety
+KW  - Protected health information
+ER  - 
+
+TY  - JOUR
+TI  - Position Paper for Automated Anonymization of Court Decisions in Ukrainian
+AU  - Ruda, Andrii
+AU  - Romanyshyn, Mariana
+AB  - This paper introduces an approach to build the first opensource text anonymizer for Ukrainian. The motivation for the project comes from the need to safeguard data privacy in the age of AI and comply with GDPR and Ukrainian data protection laws. Having focused our work on the court domain, we aim to deliver an anonymized corpus of court decisions, a method of artificial deanonymization, a synthetically deanonymized annotated dataset for model training, an opensource library for text anonymization, and an evaluation framework to assess anonymization effectiveness. This initiative enhances digital security, promotes transparency, and supports the European integration of Ukraine.
+DA  - 2025///
+PY  - 2025
+UR  - https://apps.ucu.edu.ua/wp-content/uploads/2025/07/MS-AMLV-2025-CR-Submission-No-23.pdf
+L1  - files/3229/Position Paper for Automated Anonymization of Court Decisions in Ukrainian.pdf
+L1  - files/3164/Spanish - Position Paper for Automated Anonymization of Court Decisions in Ukrainian.pdf
+ER  - 
+
+TY  - CONF
+TI  - Benchmarking Advanced Text Anonymisation Methods: A Comparative Study on Novel and Traditional Approaches
+AU  - Asimopoulos, Dimitris
+AU  - Siniosoglou, Ilias
+AU  - Argyriou, Vasileios
+AU  - Karamitsou, Thomai
+AU  - Fountoukidis, Eleftherios
+AU  - Goudos, Sotirios K.
+AU  - Moscholios, Ioannis D.
+AU  - Psannis, Konstantinos E.
+AU  - Sarigiannidis, Panagiotis
+T2  - 2024 13th International Conference on Modern Circuits and Systems Technologies, MOCAST 2024 - Proceedings
+AB  - Abstract:
+In the realm of data privacy, the ability to effectively anonymise text is paramount. With the proliferation of deep learning and, in particular, transformer architectures, there is a burgeoning interest in leveraging these advanced models for text anonymisation tasks. This paper presents a comprehensive benchmarking study comparing the performance of transformer-based models and Large Language Models(LLM) against traditional architectures for text anonymisation. Utilising the CoNLL-2003 dataset, known for its robustness and diversity, we evaluate several models. Our results showcase the strengths and weaknesses of each approach, offering a clear perspective on the efficacy of modern versus traditional methods. Notably, while modern models exhibit advanced capabilities in capturing contextual nuances, certain traditional architectures still keep high performance. This work aims to guide researchers in selecting the most suitable model for their anonymisation needs, while also shedding light on potential paths for future advancements in the field.
+C3  - 2024 13th International Conference on Modern Circuits and Systems Technologies (MOCAST)
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/MOCAST61810.2024.10615642
+SP  - 1
+EP  - 6
+PB  - IEEE
+SN  - 979-8-3503-8542-7
+UR  - https://www.scopus.com/pages/publications/85202438477?origin=resultslist
+L1  - files/3273/Benchmarking Advanced Text Anonymisation Methods A Comparative Study on Novel and Traditional Approaches.pdf
+L1  - files/3204/Spanish - Benchmarking Advanced Text Anonymisation Methods_ A Comparative Study on Novel and Traditional Approaches.pdf
+KW  - Anonymization
+KW  - Language model
+KW  - Large language model
+KW  - Anonymity
+KW  - Data anonymization
+KW  - Differential privacy
+KW  - Text anonymization
+KW  - CRF
+KW  - LSTM
+KW  - Contrastive Learning
+KW  - LLM
+KW  - Data anonymisation
+KW  - Distribution transformers
+KW  - MicroSoft
+KW  - Microsoft presidio
+KW  - Microsoft Presidio
+KW  - NER
+KW  - text anonymisation
+KW  - Transformer
+KW  - Transformers
+ER  - 
+
+TY  - JOUR
+TI  - Privacy-Preserving Processing of User Messages for LLM Services: Anonymization Methods, PII Leakage Assessment, and the “Confidentiality–Answer Quality” Trade-off
+AU  - Shcherbinin, Andrei
+T2  - The USA Journals TAJIIR
+AB  - This study provides a comprehensive analysis of architectural and algorithmic approaches aimed at maintaining data confidentiality during the operation of large-scale language models. Particular attention is paid to the identification and protection of personally identifiable information under conditions of continuous user interaction with intelligent systems. Evidence on security breaches from recent years is systematised, demonstrating a sharp increase in incidents associated with information leakage through generative models. The work examines in detail the hybrid RECAP methodology, combining deterministic algorithms with context-dependent prompts, as well as approaches grounded in differential privacy and machine “defocused” learning. The analysis further addresses the trade-off between the level of protection and the quality of generated answers, including the impact of anonymization on factual accuracy and on model capabilities, which are often described as cognitive. Based on the findings, recommendations are formulated for introducing adaptive routing strategies and multi-stage data cleansing into contemporary MLOps cycles.
+DA  - 2026///
+PY  - 2026
+DO  - 10/hcp9b9
+VL  - 8
+IS  - 06
+SP  - 80
+EP  - 87
+UR  - https://usajournal.net/index.php/tujtajiir/article/view/1603
+L1  - files/3226/Privacy-Preserving Processing of User Messages for LLM Services Anonymization Methods, PII Leakage Assessment, and the “Confidentiality–Answer Quality” Trade-off.pdf
+L1  - files/3161/Spanish - Privacy-Preserving Processing of User Messages for LLM Services_ Anonymization Methods, PII Leakage Assessment, and the “Confidentiality–Answer Quality” Trade-off.pdf
+ER  - 
+
+TY  - CONF
+TI  - Compliant Cyber Threat Intelligence Sharing in Hospitals: Evaluating the Data Anonymisation Tool
+AU  - Tikanmäki, Ilkka
+AU  - Alhamada, Ammar
+AU  - Lukins, James
+AU  - Nerjovaj, Retina
+AU  - Pastore, Marco
+AU  - Pöllänen, Lauri
+AB  - Healthcare organisations face an unprecedented surge of cyberattacks targeting patient data, clinical systems, and connected medical devices. This study examines two ransomware and data breach cases in the United Kingdom and Finland over the past eight years. Both incidents reveal common weaknesses that could have been mitigated through robust Cyber Threat Intelligence (CTI). Despite its benefits, CTI sharing among hospitals remains rare due to privacy concerns, fear of regulatory violations, and limited institutional trust. Under the General Data Protection Regulation (GDPR) and the emerging EU Cyber Resilience Act (CRA), CTI often includes personal or sensitive system data requiring strict protection and traceability, creating tension between collaboration and compliance. This research evaluates whether the Data Anonymisation Tool (DAT) can enable secure, auditable, and GDPR-compliant CTI sharing. The methodology combines a systematic literature review, regulatory mapping of GDPR and CRA obligations, and a functional assessment of DAT’s anonymisation and audit capabilities. Simulated CTI-sharing scenarios test how anonymised threat data can flow between healthcare organisations without exposing identifiable information. Findings indicate that DAT integrates technical, legal, and governance safeguards into a single process. It delivers GDPR-compliant anonymisation, preserves CTI utility, and ensures full traceability through verifiable audit logs, addressing CRA requirements for accountability and resilience. While governance challenges persist, particularly around trust models and sector-specific standards, DAT demonstrates strong potential to transform compliance barriers into enablers of collaboration. Privacy-preserving CTI sharing is feasible when supported by structured anonymisation and auditing mechanisms. DAT offers a viable pathway to enhance healthcare cyber resilience and aligns with European efforts to promote secure data sharing in critical sectors.
+C3  - The Proceedings of the 25th European Conference on Cyber Warfare & Security (ECCWS 2026)
+DA  - 2026///
+PY  - 2026
+DO  - 10/hcp9dh
+PB  - Academic Publishing
+UR  - https://www.doria.fi/handle/10024/195483
+L1  - files/3268/Compliant Cyber Threat Intelligence Sharing in Hospitals Evaluating the Data Anonymisation Tool.pdf
+L1  - files/3199/Spanish - Compliant Cyber Threat Intelligence Sharing in Hospitals_ Evaluating the Data Anonymisation Tool.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Unsupervised utility evaluation of text anonymization methods via neural language models
+AU  - Manzanares-Salor, Benet
+AU  - Sánchez, David
+AU  - Lison, Pierre
+T2  - Neural Networks
+AB  - Text anonymization methods strive to find a balance between privacy protection and utility preservation, where the latter refers to the fact that the anonymized documents are still analytically useful for research or business tasks. The performance of these methods is evaluated empirically, by comparing their outputs with human-based anonymizations through the standard precision and recall metrics. Whereas recall is used as a proxy for the level of privacy attained, precision is interpreted as the amount of utility preserved. Nonetheless, these metrics were not designed for evaluating privacy-oriented tasks and present several drawbacks. First, they assume a unique ground truth whereas, in text anonymization, several masking choices can be equally valid to prevent re-identification. Second, the human annotations used as ground truth are inherently subjective and prone to errors. Third, both metrics weight terms uniformly, thereby ignoring the varied impact that the terms’ semantics have on utility and re-identification risk. To overcome these limitations, in this paper we present the first unsupervised utility metric for anonymized texts. Our metric relies on neural language models to quantify the utility loss incurred by anonymization. Empirical experiments on document clustering show that our metric captures the actual utility of the anonymized outcomes more accurately than precision, while being more sensitive to varying anonymization intensities. Together with a previously proposed privacy metric, our proposal defines a complete evaluation framework for text anonymization that does not require costly human annotations. Using this framework, we also report a comprehensive evaluation of a variety of text anonymization methods.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1016/j.neunet.2026.109079
+VL  - 202
+SP  - 109079
+EP  - 109079
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608026005393
+L1  - files/3147/Spanish - Unsupervised utility evaluation of text anonymization methods via neural language models.pdf
+L1  - files/3212/Unsupervised utility evaluation of text anonymization methods via neural language models.pdf
+KW  - Text anonymization
+KW  - Information content
+KW  - Neural language models
+KW  - Utility evaluation
+ER  - 
+
+TY  - JOUR
+TI  - Dataset of anonymized discharge summaries of sepsis patients from a Brazilian tertiary hospital for NLP applications.
+AU  - Silva, Rildo Pinto da
+AU  - Pazin-Filho, Antonio
+T2  - Data in Brief
+AB  - The availability of Brazilian Portuguese health record text datasets for Natural Language Processing (NLP) applications is limited, especially for educational purposes. The main reason for this is data sensitivity, which dictates the need for accurate data anonymization. This article describes a new dataset compiled to help bridge the gap in publicly available information in this area. The data were extracted from discharge summaries in the electronic health record system of a tertiary teaching hospital (Hospital das Clínicas, Ribeirão Preto Medical School). Health records were filtered to identify adult patients diagnosed with sepsis (ICD-10). This diagnosis was chosen because patients with sepsis generally require an extended stay in the hospital and, therefore, have discharged summaries with long text. The data were curated manually by a physician to exclude discharge summaries with incomplete descriptions, resulting in 387 cases. The texts were processed to exclude special characters, expand standard medical abbreviations and anonymize the data. The anonymization process was conducted in two steps: unsupervised anonymization using GLiNER, followed by supervised anonymization using a spaCy model trained by the author to identify named entities. Data related to key structured clinical variables (length of hospital stay, number of specialties involved, ICU admission, palliative care status, discharge outcome) were also extracted from the original health records and combined with each summary. A manual medical record review of the selected cases was performed to ensure data quality and the efficacy of anonymization, excluding all records that did not contain relevant medical information. The resulting dataset comprises 200 anonymized Brazilian Portuguese discharge summaries, along with their respective associated variables, displayed in a tabular format. The data provided in this article offers a valuable, practical resource featuring real medical data for teaching and learning basic NLP techniques, such as text preprocessing, named entity recognition, text classification, and topic modeling.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.dib.2025.111804
+VL  - 61
+SP  - 111804
+EP  - 111804
+UR  - https://www.sciencedirect.com/science/article/pii/S2352340925005311
+L1  - files/3262/Dataset of anonymized discharge summaries of sepsis patients from a Brazilian tertiary hospital for NLP applications.pdf
+L1  - files/3193/Spanish - Dataset of anonymized discharge summaries of sepsis patients from a Brazilian tertiary hospital for NLP applications.pdf
+KW  - Anonymization
+KW  - Electronic health records
+KW  - Natural language processing
+KW  - Clinical notes
+KW  - Education resource
+KW  - Medical informatics
+KW  - Sepsis
+ER  - 
+
+TY  - CONF
+TI  - Evaluating the efficacy of ai techniques in textual anonymization: A comparative study
+AU  - Asimopoulos, Dimitris
+AU  - Siniosoglou, Ilias
+AU  - Argyriou, Vasileios
+AU  - Goudos, Sotirios K.
+AU  - Psannis, Konstantinos E.
+AU  - Karditsioti, Nikoleta
+AU  - Saoulidis, Theocharis
+AU  - Sarigiannidis, Panagiotis
+AB  - In the digital era, with escalating privacy concerns, it’s imperative to devise robust strategies that protect private data while maintaining the intrinsic value of textual information. This research embarks on a comprehensive examination of text anonymisation methods, focusing on Conditional Random Fields (CRF), Long Short-Term Memory (LSTM), Embeddings from Language Models (ELMo), and the transformative capabilities of the Transformers architecture. Each model presents unique strengths since LSTM is modeling long-term dependencies, CRF captures dependencies among word sequences, ELMo delivers contextual word representations using deep bidirectional language models and Transformers introduce self-attention mechanisms that provide enhanced scalability. Our study is positioned as a comparative analysis of these models, emphasising their synergistic potential in addressing text anonymisation challenges. Preliminary results indicate that CRF, LSTM, and ELMo individually outperform traditional methods. The inclusion of Transformers, when compared alongside with the other models, offers a broader perspective on achieving optimal text anonymisation in contemporary settings.
+C3  - 2024 7th International Balkan Conference on Communications and Networking (BalkanCom)
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/BalkanCom61808.2024.10557182
+SP  - 242
+EP  - 246
+PB  - IEEE
+SN  - 979-8-3503-6595-5
+L1  - files/3250/Evaluating the efficacy of ai techniques in textual anonymization A comparative study.pdf
+L1  - files/3184/Spanish - Evaluating the efficacy of ai techniques in textual anonymization_ A comparative study.pdf
+ER  - 
+
+TY  - JOUR
+TI  - LLMs-in-the-Loop Part 2: Expert Small AI Models for Anonymization and De-identification of PHI Across Multiple Languages
+AU  - Gunay, Murat
+AU  - Keles, Bunyamin
+AU  - Hizlan, Raife
+AB  - The rise of chronic diseases and pandemics like COVID-19 has emphasized the need for effective patient data processing while ensuring privacy through anonymization and de-identification of protected health information (PHI). Anonymized data facilitates research without compromising patient confidentiality. This paper introduces expert small AI models developed using the LLM-in-the-loop methodology to meet the demand for domain-specific de-identification NER models. These models overcome the privacy risks associated with large language models (LLMs) used via APIs by eliminating the need to transmit or store sensitive data. More importantly, they consistently outperform LLMs in de-identification tasks, offering superior performance and reliability. Our de-identification NER models, developed in eight languages (English, German, Italian, French, Romanian, Turkish, Spanish, and Arabic) achieved f1-micro score averages of 0.966, 0.975, 0.976, 0.970, 0.964, 0.974, 0.978, and 0.953 respectively. These results establish them as the most accurate healthcare anonymization solutions, surpassing existing small models and even general-purpose LLMs such as GPT-4o. While Part-1 of this series introduced the LLM-in-the-loop methodology for bio-medical document translation, this second paper showcases its success in developing cost-effective expert small NER models in de-identification tasks. Our findings lay the groundwork for future healthcare AI innovations, including biomedical entity and relation extraction, demonstrating the value of specialized models for domain-specific challenges.
+DA  - 2024///
+PY  - 2024
+DO  - 10.48550/arXiv.2412.10918
+UR  - https://arxiv.org/abs/2412.10918
+L1  - files/3240/LLMs-in-the-Loop Part 2 Expert Small AI Models for Anonymization and De-identification of PHI Across Multiple Languages.pdf
+L1  - files/3174/Spanish - LLMs-in-the-Loop Part 2_ Expert Small AI Models for Anonymization and De-identification of PHI Across Multiple Languages.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Guidance on anonymization and pseudonymization of qualitative text-based research data: translated and adapted version of the Qualiservice Working Paper QS-WP-5-2023, status: 2023
+AU  - Mozygemba, Kati
+AU  - Hollstein, Betina
+AB  - With this guideline, we demonstrate ways in which qualitative text-based research materials can be anonymized or pseudonymized, ensuring that the personal rights of participants are protected while also enabling scientific reuse. We take ethical and data protection aspects into account and present practical instructions and application examples for anonymizing or pseudonymizing qualitative text-based research materials. We illustrate approaches to replacing personal information and advocate for a sensitive approach that aims to preserve the reuse value of a dataset as much as possible, while avoiding both under- and over-anonymization. To support efficient implementation, Qualiservice has developed the anonymization tool QualiAnon for text-based research data in collaboration with researchers. The tool is freely available for use and is also introduced in this guideline.
+DA  - 2026///
+PY  - 2026
+DO  - 10.26092/elib/4029
+L1  - files/3246/Guidance on anonymization and pseudonymization of qualitative text-based research data translated and adapted version of the Qualiservice Working Paper QS-WP-5-2023, status 2023.pdf
+L1  - files/3180/Spanish - Guidance on anonymization and pseudonymization of qualitative text-based research data_ translated and adapted version of the Qualiservice Working Paper QS-WP-5-2023, status_ 2023.pdf
+ER  - 
+

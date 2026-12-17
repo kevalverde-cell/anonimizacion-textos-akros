@@ -1,0 +1,35 @@
+### Evaluación Integrada de Luis Ponce Arias
+
+#### Entrevista
+
+Luis Ponce Arias se presentó ante la comisión compuesta por Esteban Andrade Solís, Especialista de TI, y Camila Vera Ríos, Generalista de TH. La entrevista abordó su experiencia académica, habilidades y conocimientos en relación con las vacantes de soporte, gestión documental y automatización.
+
+Durante la entrevista, se destacaron sus conocimientos en Excel u hojas de cálculo en línea, organización de archivos y redacción de documentos. También se mencionó su experiencia en proyectos de curso con hojas de cálculo, organización de información y elaboración de documentación de trabajos grupales.
+
+Luis Ponce Arias destacó que su interés en las vacantes se debe a sus habilidades académicas y experiencia que puede contribuir significativamente al equipo de AKROS. Sin embargo, no se mencionaron específicamente las razones por las que considera que es el candidato adecuado para cada posición.
+
+#### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+| --- | --- |
+| Soporte | 68/100 |
+| Gestión documental | 85/100 |
+| Automatización | 60/100 |
+
+Se realizaron tres ejercicios: soporte, gestión documental y automatización. Los resultados fueron los siguientes:
+
+- Soporte: Luis Ponce Arias obtuvo un puntaje de 68/100 en el ejercicio de soporte. En este ejercicio se le pidió que resolviera problemas básicos de conectividad y diagnóstico de fallas. Aunque no demostró una gran habilidad técnica, logró resolver algunos problemas con la ayuda del supervisor.
+
+- Gestión documental: Luis Ponce Arias obtuvo un puntaje de 85/100 en el ejercicio de gestión documental. En este ejercicio se le pidió que organizar y archivara documentos del área. Demostró una gran habilidad en la organización y seguimiento de documentos, lo que sugiere que podría ser un buen candidato para esta posición.
+
+- Automatización: Luis Ponce Arias obtuvo un puntaje de 60/100 en el ejercicio de automatización. En este ejercicio se le pidió que resolviera problemas relacionados con la automatización de procesos. Aunque no demostró una gran habilidad en esta área, logró resolver algunos problemas con la ayuda del supervisor.
+
+#### Observaciones
+
+En general, Luis Ponce Arias demostró habilidades académicas y conocimientos relevantes para las vacantes de soporte, gestión documental y automatización. Sin embargo, también se destacaron algunas áreas en las que necesita mejorar, como la habilidad técnica en el ejercicio de soporte y la automatización.
+
+Se quedan pendientes:
+
+- Seguir evaluando a otros candidatos.
+- Realizar una segunda entrevista con los candidatos que hayan demostrado las mejores habilidades.
+- Tomar una decisión final sobre la selección del pasante.

@@ -1,0 +1,32 @@
+### Pasante de Infraestructura en TI - ANU-04
+
+Funciones
+
+Se solicita apoyar el inventario de equipos y activos de TI, colaborar en la configuración básica de equipos y de la red de la oficina, registrar los cambios en hojas de seguimiento y escalar lo que no pueda resolver.
+
+*   Apoyo al inventario de equipos y activos de TI
+*   Colaboración en la configuración básica de equipos y de la red de la oficina
+*   Registro de cambios en hojas de seguimiento
+*   Escalado de problemas no resueltos
+
+Requisitos
+
+Se procede a contratar a un pasante con los siguientes requisitos:
+
+*   Estudiante de Sistemas, Redes o afín desde quinto semestre
+*   Conocimientos en redes (direccionamiento, cableado y conectividad)
+*   Conocimiento de Windows
+*   Experiencia previa en inventario y documentación de configuraciones
+
+Horario y modalidad
+
+La pasantía tendrá un horario de 09:00 a 13:00.
+
+| Día | Horario |
+| --- | --- |
+| Lunes, miércoles, viernes | 09:00 - 12:30 |
+| Martes, jueves | 09:00 - 13:00 |
+
+Cómo postular
+
+Se solicita el envío del currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.

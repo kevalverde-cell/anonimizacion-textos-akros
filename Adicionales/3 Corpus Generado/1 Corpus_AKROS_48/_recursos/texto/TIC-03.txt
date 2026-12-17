@@ -1,0 +1,17 @@
+### 29 sep
+
+Problema
+- Carolina Rivas Ortega solicita ayuda para acceder a su cuenta debido a bloqueo tras varios intentos fallidos.
+
+### 29 sep
+
+Acciones realizadas
+
+- Mateo Cabrera Flores registra el ticket TIC-03 con los datos de Carolina.
+- Sofía Delgado Núñez verifica el bloqueo en la cuenta y lo restablece, permitiéndole acceder nuevamente.
+- Carolina Rivas Ortega confirma que su acceso ha sido restaurado y solicita cambiar su clave al ingresar.
+
+### 29 sep
+
+Resolución
+La cuenta de Carolina Rivas Ortega se ha resuelto con éxito y el ticket TIC-03 se ha cerrado.

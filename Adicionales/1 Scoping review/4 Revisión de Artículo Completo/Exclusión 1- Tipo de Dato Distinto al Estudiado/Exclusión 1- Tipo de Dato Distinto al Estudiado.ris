@@ -1,0 +1,692 @@
+TY  - THES
+TI  - Anonymization of production data to create functioning and useful test environment data
+AU  - Norrman, Niki
+AB  - This thesis will investigate different methods to anonymize production data to inject it or parts of it into the test environment. The different methods will be analyzed from different perspectives and some of them will be implemented in the implementation stage. Each method will be analyzed on a general plane but also from the point of view of a specific use case. The different methods might have to be used simultaneously for different parts of the process where different legal or technical requirements exist. Some methods (such as training an AI model) are more time-consuming to implement than others and, thus, they were not considered worth implementing in this thesis. We will also go through which methods work for our specific use case and which support our goals the most. Those will not be implemented but they will be considered in the comparison section of this thesis. Finally, this thesis will compare and summarize the analyses of the different methods in the summary section, and use cases will be suggested for the specific method for future use.
+DA  - 2023///
+PY  - 2023
+UR  - https://urn.fi/URN:NBN:fi-fe20231117420569
+L1  - files/3292/Anonymization of production data to create functioning and useful test environment data.pdf
+L1  - files/3283/Spanish - Anonymization of production data to create functioning and useful test environment data (1).pdf
+ER  - 
+
+TY  - JOUR
+TI  - Anonimización de datos: Exploración, Implementación y Evaluación de Técnicas para la Protección de la Privacidad: estudio comparativo de datasets públicos para la anonimización de datos
+AU  - Jimenez Salazar, Jose Enrique
+AB  - En un mundo globalizado donde los datos y el tratamiento de estos tienen una alta relevancia, es de vital importancia el hacer el correcto tratamiento de datos considerados sensibles. Para ello se propone la implementación de un prototipo de software “Anonify” que permita la anonimización de los datos para que estos puedan ser usados en un posterior tratamiento, sea el desarrollo de modelos de machine learning, deep learning o para el análisis de datos. Este trabajo se centrará en el estudio e implementación de técnicas de preprocesamiento de datos con el fin de preparar los datos para la anonimización. Para ello se llevará a cabo una lectura de la Ley de Protección de Datos aprobada en 2021 por la Asamblea Nacional del Ecuador con el fin de cumplir con la normativa en materia de privacidad y protección de datos personales, tanto en el desarrollo del prototipo de software como en el resultado final del proceso de preprocesamiento y anonimización. Para identificar el conjunto de técnicas de preprocesamiento más adecuado para el desarrollo de Anonify, se realizará una revisión sistemática de la literatura con el fin de analizar y comparar las diferentes técnicas de preprocesamiento existentes en la actualidad. Además, se busca comprender en qué tipo de datos y contexto se aplican cada una de estas técnicas para implementar las más adecuadas para el contexto de la anonimización. Posteriormente a la identificación de las técnicas de preprocesamiento más apropiadas, se realizará la implementación de estas técnicas en el prototipo de software "Anonify". Asimismo, se integrará al menos una técnica de anonimización, con el objetivo de desarrollar una herramienta que facilite el proceso de anonimización de datos sensibles de manera segura y eficiente. El objetivo final de este proyecto es proporcionar una solución de software que permita a los usuarios preparar y anonimizar sus datos de manera efectiva, protegiendo la privacidad de la información sensible y cumpliendo con las regulaciones establecidas en la Ley de Protección de Datos Personales del Ecuador.
+DA  - 2025///
+PY  - 2025
+PB  - Quito: EPN, 2025.
+UR  - https://bibdigital.epn.edu.ec/handle/15000/26809
+L1  - files/3303/Anonimización de datos Exploración, Implementación y Evaluación de Técnicas para la Protección de la Privacidad estudio comparativo de datasets públicos para la anonimización de datos.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Anonimización utilizando abstract interpretation
+AU  - Mora Lepín, Martina Javiera
+AB  - El tratamiento de valores nulos en procesos de anonimización representa un desafío importante, ya que la mayoría de las técnicas existentes optan por eliminarlos o ignorarlos, lo cual reduce la utilidad de los datos. Esta limitación motiva la necesidad de enfoques que permitan incorporar los valores nulos sin sacrificar precisión ni cobertura. Este informe presenta el proceso desarrollado para abordar el problema de calcular el valor de k-anonimato en conjuntos de datos que contienen valores nulos, sin necesidad de eliminar dichos valores. Esta problemática se hace relevante en el contexto actual, donde el uso masivo de datos personales se ve acompañado frecuentemente por la presencia de datos incompletos o faltantes, lo cual dificulta la aplicación directa de técnicas tradicionales de anonimización. Además, esta necesidad se vuelve aún más urgente ante el fortalecimiento de marcos normativos sobre privacidad, como el Reglamento General de Protección de Datos (GDPR) en Europa y, a nivel nacional, la reciente Ley N.º 21.719 [26], la cual establece exigencias concretas para la protección de datos personales, incluyendo mecanismos de anonimización como medida para mitigar riesgos de reidentificación. Para enfrentar esta situación, se propone implementar y evaluar empíricamente una solución inspirada en la técnica de abstract interpretation, la cual permite extender la definición clásica de k-anonimato incorporando los valores nulos. Esta aproximación facilita un cálculo más preciso y realista del nivel de anonimato presente en los datos, preservando al mismo tiempo la información útil para análisis posteriores. El informe detalla en profundidad la solución inspirada en abstract interpretation, el diseño y la implementación del algoritmo correspondiente, y las optimizaciones realizadas para mejorar su eficiencia computacional. Además, se describen las características de los datasets utilizados para la experimentación, que incluyen diversas fuentes reales con diferentes proporciones y distribuciones de valores nulos. Finalmente, se presentan y analizan los resultados obtenidos al comparar el algoritmo propuesto con una solución existente, el enfoque presentado por Margareta Ciglic et al. [5]. Además, se incluye una propuesta que incorpora los valores nulos en el cálculo de la ldiversidad, utilizando la misma idea.
+DA  - 2025///
+PY  - 2025
+PB  - Universidad de Chile
+UR  - https://repositorio.uchile.cl/handle/2250/216839
+L1  - files/3302/Anonimización utilizando abstract interpretation.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Anonimización de Datos: Exploración, Implementación y Evaluación de Técnicas para la Protección de la Privacidad: Análisis y comparación de técnicas de anonimización de datos
+AU  - Lopez Cabrera, Carlos Jonathan
+AB  - La privacidad en los datos de las personas se ha vuelto una prioridad frente al creciente uso y análisis de información sensible. Esta trabajo de integración curricular aborda el problema de la exposición de datos personales mediante el diseño e implementación de una solución que permite anonimizar conjuntos de datos de forma práctica. El sistema creado permite ingresar información organizada, reconocer características que podrían atentar con la privacidad y usar técnicas de anonimización que alteran los datos originales, que busca un balance entre la utilidad y la protección de la información para análisis futuros. A lo largo del proceso se consideraron diferentes niveles de privacidad y se evaluó el impacto de las transformaciones aplicadas. Los resultados obtenidos evidencian que es posible reducir significativamente el riesgo de reidentificación sin comprometer la calidad general del conjunto de datos. Este trabajo tiene como finalidad aportar a la protección de datos personales, mediante el desarrollo de un prototipo de software como herramienta sencilla y adaptable que trata el uso responsable de la información de las personas, ofreciendo una solución flexible que permite aplicar técnicas de anonimización de datos en distintos entornos donde se maneja información sensible, ya sea en el ámbito académico, institucional o empresarial. Mas allá de presentar un recurso tecnico, la anonimización se debe ver como una práctica esencial para garantizar y proteger los datos de las personas.
+DA  - 2025///
+PY  - 2025
+PB  - Quito: EPN, 2025.
+UR  - https://bibdigital.epn.edu.ec/handle/15000/26805
+L1  - files/3304/Anonimización de Datos Exploración, Implementación y Evaluación de Técnicas para la Protección de la Privacidad Análisis y comparación de técnicas de anonimización de datos.pdf
+ER  - 
+
+TY  - JOUR
+TI  - AI-driven anonymization for secure and privacy-preserving business intelligence cloud migration
+AU  - Khouibiri, Najia
+AU  - Farhaoui, Yousef
+AU  - El Allaoui, Ahmad
+T2  - Discover Computing
+AB  - Sensitive data protection is a key issue in the context of Business Intelligence (BI), especially considering the increasing emergence of outsourcing computing over cloud. This paper presents an AI-driven automated solution designed to conceal sensitive data while maintaining its integrity for analytical purposes. We developed an anonymization pipeline that applies technologies such as pseudonymization and data masking, supported by machine learning for sensitive data detection. Our experiments demonstrate that anonymized data retains its analytical value with minimal impact on performance and accuracy, providing a solid foundation for secure and efficient BI outsourcing computing over cloud.
+DA  - 2026/01//
+PY  - 2026
+DO  - 10.1007/s10791-025-09898-3
+VL  - 29
+IS  - 1
+SP  - 27
+PB  - Springer
+UR  - https://link.springer.com/article/10.1007/s10791-025-09898-3
+L1  - files/3312/Khouibiri et al. - 2026 - AI-driven anonymization for secure and privacy-preserving business intelligence cloud migration.pdf
+L1  - files/3311/Spanish - AI-driven anonymization for secure and privacy-preserving business intelligence cloud migration.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Desarrollo de sistema web de anonimización automática de información sensible mediante YOLO26
+AU  - González Caro, Miguel Ángel
+AB  - En este Trabajo Fin de Grado se diseña y desarrolla Privacy Shield, una aplicación web que permite anonimizar de forma automática información sensible contenida en imágenes, vídeos y retransmisiones en directo. El sistema puede detectar rostros, matrículas de vehículos y datos personales en texto escaneado (como por ejemplo DNI, IBAN o correos electrónicos) y los oculta mediante desenfoque gaussiano o rellenos negros opacos, según la preferencia del usuario. Funciona mediante dos modelos de detección de objetos basados en YOLO26, entrenados de forma independiente sobre datasets específicos, uno especializado en la detección de rostros y otro a la detección de matrículas. Para el procesado de videos, el sistema utiliza ByteTrack para el seguimiento de objetos entre frames lo que permite mantener la identidad de las detecciones a lo largo del tiempo. El reconocimiento de texto sensible se realiza mediante EasyOCR combinando expresiones regulares diseñadas para identificar patrones como DNI, IBAN o números de teléfono. En cuanto al backend y el frontend de la web, se utiliza con FastAPI para facilitar la integración de los paquetes de YOLO, OpenCV y EasyOCR que son librerías de Python. El frontend está implementado en HTML, CSS Y JavaScript. La aplicación intenta cumplir con la necesidad de cumplir la ley RGPD (Reglamento General de Protección de Datos) en el que se obliga a no publicar imágenes de personas sin su consentimiento y a proteger los datos personales como DNI o IBAN.
+DA  - 2026///
+PY  - 2026
+UR  - https://riunet.upv.es/entities/publication/6f7c9fbe-f9e5-4b59-97c0-b8f7edd345bc
+L1  - files/3260/Desarrollo de sistema web de anonimización automática de información sensible mediante YOLO26.pdf
+ER  - 
+
+TY  - THES
+TI  - AI-Enhanced Anonymization Workflows for Secure Health Data Sharing
+AU  - Cavalheiro, Ricardo Almeida
+AB  - The growing demand for secure and ethical data sharing in healthcare highlights the importance of robust anonymization techniques that preserve patient privacy while maintaining data utility. Traditional anonymization workflows are often manual, error-prone and difficult to scale, especially in complex and structured datasets. This work presents an AI-enhanced anonymization platform designed to support healthcare data providers in securely sharing sensitive data. The proposed solution integrates large language models deployed locally to automate key steps in the anonymization process, including attribute classification, generalization hierarchy generation and privacy model configuration. The system architecture combines AI-driven decision support with established anonymization techniques using the ARX tool. The platform was evaluated using both synthetic and real-world clinical datasets. Experimental results show that LLM-based attribute classification achieves high accuracy and fast response time, offering a practical solution to reduce manual effort and improve the efficiency and reliability of anonymization tasks. Risk and utility metrics were used to assess anonymization effectiveness, confirming the platform’s ability to balance privacy protection and analytical value. 
+This work contributes a practical, privacy-preserving solution for healthcare data sharing and demonstrates the potential of AI to enhance anonymization workflows.
+DA  - 2025///
+PY  - 2025
+PB  - Universidade do Porto (Portugal)
+SN  - 9798265425935
+UR  - https://repositorio-aberto.up.pt/handle/10216/169201
+L1  - files/3309/AI-Enhanced Anonymization Workflows for Secure Health Data Sharing.pdf
+L1  - files/3300/Spanish - AI-Enhanced Anonymization Workflows for Secure Health Data Sharing (1).pdf
+ER  - 
+
+TY  - THES
+TI  - Distributed Architectures for Data Pseudonymization and Anonymization in Medical Research
+AU  - Petersen, Tom
+AB  - Medical research increasingly employs statistical methods for various purposes, such as identifying risk factors for diseases, advancing precision medicine, and evaluating treatment outcomes. These methods generally require extensive datasets derived from personal health information, which includes medical histories, lifestyle factors, treatment results, and even genetic data. But the growing reliance on this highly sensitive personal data raises serious privacy and security concerns. One way to balance these concerns with data demands is the application of data privacy techniques, such as pseudonymization and anonymization. These techniques enable the analysis of respective data while protecting individuals’ privacy and reducing risks of re-identification. The distributed nature of medical research data presents significant challenges for the utilization of these measures, leading to the central topic of this thesis. This thesis explores the application of data privacy methods in distributed environments without central data collection and investigates the associated challenges, limitations, opportunities, and advantages. The first part of this thesis reviews existing literature on data privacy measures, specifically pseudonymization, de-identification techniques, syntactic privacy models, and semantic privacy models. This includes technical aspects, including basic techniques and their strengths and weaknesses, as well as legal considerations, particularly the interpretation of relevant terms and concepts as well as the debate surrounding data privacy. The subsequent sections investigate the distributed application of data privacy techniques in selected scenarios representative for the domain of medical research. The first example involves the generation of pseudonyms in distributed environments where individuals contribute data at multiple data sources. Additionally to the generation of pseudonyms, in our next contribution, we provide a way to protect the disclosure of pseudonyms by distributing the process across multiple parties. The next example focuses on distributed anonymization protocols. Here, we identify weaknesses in an existing distributed syntactic privacy protocol and present an updated protocol version that addresses these weaknesses. The thesis concludes with a more practice-oriented contribution: a platform concept for privacy-preserving medical registries that allows for distributed data collection, which has been successfully utilized in real-world studies. The intersection of data science, regulatory frameworks, and data privacy measures has significant implications to the future of medical research, and this thesis aims to contribute to the advancement of data privacy and security practices in this field.
+DA  - 2024///
+PY  - 2024
+PB  - Staats-und Universitätsbibliothek Hamburg Carl von Ossietzky
+UR  - https://scholar.google.com/scholar_url?url=https://ediss.sub.uni-hamburg.de/handle/ediss/11611&hl=es&sa=T&oi=gsb&ct=res&cd=0&d=1120907398950668510&ei=58zear_DJZPrieoPmKen0AQ&scisig=ACTRDVHOkrE3O2Lo6Y4trNYaF8hq
+L1  - files/3257/Distributed Architectures for Data Pseudonymization and Anonymization in Medical Research.pdf
+L1  - files/3190/Spanish - Distributed Architectures for Data Pseudonymization and Anonymization in Medical Research.pdf
+ER  - 
+
+TY  - JOUR
+TI  - An algorithmic pipeline for GDPR-compliant healthcare data anonymisation: moving toward standardisation
+AU  - Khan, Hamza
+AU  - Menten, Lore
+AU  - Peeters, Liesbet M.
+AB  - High-quality real-world data (RWD) is essential for healthcare but must be transformed to comply with the General Data Protection Regulation (GDPR). GDPRs broad definitions of quasi-identifiers (QIDs) and sensitive attributes (SAs) complicate implementation. We aim to standardise RWD anonymisation for GDPR compliance while preserving data utility by introducing an algorithmic method to identify QIDs and SAs and evaluate utility in anonymised datasets. We conducted a systematic literature review via ProQuest and PubMed to inform a three-stage anonymisation pipeline: identification, de-identification, and quasi-identifier dimension evaluation. The pipeline was implemented, validated, and tested on two mock RWD datasets (500 and 1000 rows). Privacy was assessed using k-anonymity, l-diversity, and t-closeness; utility was measured by non-uniform entropy (NUE). The review yielded two studies on QID/SA identification and five on utility metrics. Applying the pipeline, attributes were classified by re-identification risk using alpha and beta thresholds (25 percent/1 percent for 500 rows; 10 percent/1 percent for 1000 rows). Privacy metrics improved k-anonymity from 1 to 4 (500 rows) and 1 to 110 (1000 rows). NUE scores were 69.26 percent and 69.05 percent, respectively, indicating consistent utility despite varying privacy gains. We present a GDPR-compliant anonymisation pipeline for healthcare RWD that provides a reproducible approach to QID/SA identification and utility evaluation; publicly available code promotes standardisation, data privacy, and open science.
+DA  - 2025///
+PY  - 2025
+DO  - 10.48550/arXiv.2506.02942
+L1  - files/3308/An algorithmic pipeline for GDPR-compliant healthcare data anonymisation moving toward standardisation.pdf
+L1  - files/3299/Spanish - An algorithmic pipeline for GDPR-compliant healthcare data anonymisation_ moving toward standardisation (1).pdf
+ER  - 
+
+TY  - JOUR
+TI  - AI-driven anonymization: Protecting personal data privacy while leveraging machine learning
+AU  - Yang, Le
+AU  - Tian, Miao
+AU  - Xin, Duan
+AU  - Cheng, Qishuo
+AU  - Zheng, Jiajian
+AB  - The development of artificial intelligence has significantly transformed people's lives. However, it has also posed a significant threat to privacy and security, with numerous instances of personal information being exposed online and reports of criminal attacks and theft. Consequently, the need to achieve intelligent protection of personal information through machine learning algorithms has become a paramount concern. Artificial intelligence leverages advanced algorithms and technologies to effectively encrypt and anonymize personal data, enabling valuable data analysis and utilization while safeguarding privacy. This paper focuses on personal data privacy protection and the promotion of anonymity as its core research objectives. It achieves personal data privacy protection and detection through the use of machine learning's differential privacy protection algorithm. The paper also addresses existing challenges in machine learning related to privacy and personal data protection, offers improvement suggestions, and analyzes factors impacting datasets to enable timely personal data privacy detection and protection.
+DA  - 2024///
+PY  - 2024
+DO  - 10.48550/arXiv.2402.17191
+L1  - files/3314/AI-driven anonymization Protecting personal data privacy while leveraging machine learning.pdf
+L1  - files/3310/Spanish - AI-driven anonymization Protecting personal data privacy while leveraging machine learning.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Utilization of anonymization techniques to create an external control arm for clinical trial data
+AU  - Mehtälä, Juha
+AU  - Ali, Mehreen
+AU  - Miettinen, Timo
+AU  - Partanen, Liisa
+AU  - Laapas, Kaisa
+AU  - Niemelä, Petri T.
+AU  - Khorlo, Igor
+AU  - Ström, Sanna
+AU  - Kurki, Samu
+AU  - Vapalahti, Jarno
+T2  - BMC Medical Research Methodology
+AB  - Background Subject-level real-world data (RWD) collected during daily healthcare practices are increasingly used in medical research to assess questions that cannot be addressed in the context of a randomized controlled trial (RCT). A novel application of RWD arises from the need to create external control arms (ECAs) for single-arm RCTs. In the analysis of ECAs against RCT data, there is an evident need to manage and analyze RCT data and RWD in the same technical environment. In the Nordic countries, legal requirements may require that the original subject-level data be anonymized, i.e., modified so that the risk to identify any individual is minimal. The aim of this study was to conduct initial exploration on how well pseudonymized and anonymized RWD perform in the creation of an ECA for an RCT. Methods This was a hybrid observational cohort study using clinical data from the control arm of the completed randomized phase II clinical trial (PACIFIC-AF) and RWD cohort from Finnish healthcare data sources. The initial pseudonymized RWD were anonymized within the (k, ε)-anonymity framework (a model for protecting individuals against identification). Propensity score matching and weighting methods were applied to the anonymized and pseudonymized RWD, to balance potential confounders against the RCT data. Descriptive statistics for the potential confounders and overall survival analyses were conducted prior to and after matching and weighting, using both the pseudonymized and anonymized RWD sets. Results Anonymization affected the baseline characteristics of potential confounders only marginally. The greatest difference was in the prevalence of chronic obstructive pulmonary disease (4.6% vs. 5.4% in the pseudonymized compared to the anonymized data, respectively). Moreover, the overall survival changed in anonymization by only 8% (95% CI 4–22%). Both the pseudonymized and anonymized RWD were able to produce matched ECAs for the RCT data. Anonymization after matching impacted overall survival analysis by 22% (95% CI -21–87%). Conclusions Anonymization may be a viable technique for cases where flexible data transfer and sharing are required. As anonymization necessarily affects some aspects of the original data, further research and careful consideration of anonymization strategies are needed. Keywords Anonymization, Real-world data, Randomized clinical trials, External control arm
+DA  - 2023///
+PY  - 2023
+DO  - 10.1186/s12874-023-02082-5
+VL  - 23
+IS  - 1
+SP  - 258
+PB  - Springer
+UR  - https://link.springer.com/article/10.1186/s12874-023-02082-5
+L1  - files/3146/Spanish - Utilization of anonymization techniques to create an external control arm for clinical trial data.pdf
+L1  - files/3211/Utilization of anonymization techniques to create an external control arm for clinical trial data.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Big data anonymization using Spark for enhanced privacy protection
+AU  - Graba, Abdelmadjid
+T2  - International Journal of Electrical and Computer Engineering (IJECE)
+AB  - This article introduces an advanced solution for anonymizing large-scale sensitive data, addressing the limitations of traditional approaches when applied to vast datasets. By leveraging the Spark distributed computing framework, we propose a method that parallelizes the data anonymization process, enhancing efficiency and scalability. Utilizing Spark's resilient distributed datasets (RDD), the approach integrates two primary operations, Map_RDD and ReduceByKey_RDD, to execute the anonymization tasks. Our comprehensive experimental evaluation demonstrates our solution's effectiveness and improved performance in preserving data privacy while balancing data utility and confidentiality. A significant contribution of our study is the development of a wide array of solutions for data owners, particularly notable for a 500 MB dataset at an anonymity level of K=100, where our methodology produces 832 unique solutions. This study also opens avenues for future research in applying different privacy models within the Spark ecosystem, such as l-diversity and t-closeness.
+DA  - 2024///
+PY  - 2024
+DO  - 10/hcp9df
+UR  - https://d1wqtxts1xzle7.cloudfront.net/115907561/102_35089_IJECE_14_yekti-libre.pdf?1718201308=&response-content-disposition=inline%3B+filename%3DBig_data_anonymization_using_Spark_for_e.pdf&Expires=1792987039&Signature=bzCcSH9ysJVftX989jti6zZfvBMZ1LA58O8X2seN4XrD0U4lmps0eVg8uCMej0YavsfXwiHJmroSIpZV5wrlIs9SptcGhNOQiGrrMSDlBClTqC5kbvuc7t-5aNDy-92mTMK5g1PfP-0Rp9dvfYl~y0KqEsJhoInvT~8c981WCdxX1NFNfa-FuVRpsuazQ-pAhz3kn-ucECT~~iKOBiX1qRnpXb6jSMcF-BI-EuoKls5wQcZd0Hfd0hBPHioZsbW7qke3xuGBRE5vgfdJ3jR08ekozdiTCeaoNI~j6blW40xnmlKcraulSHDTum3Xepz4a4smLrpdMukY6hijysPs6g__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA
+L1  - files/3271/Big data anonymization using Spark for enhanced privacy protection.pdf
+L1  - files/3202/Spanish - Big data anonymization using Spark for enhanced privacy protection.pdf
+ER  - 
+
+TY  - JOUR
+TI  - VeriX-Anon: A Multi-Layered Framework for Mathematically Verifiable Outsourced Target-Driven Data Anonymization
+AU  - Daga, Miit
+AU  - Ramu, Swarna Priya
+T2  - arXiv preprint arXiv:2604.12431
+AB  - Organisations increasingly outsource privacy-sensitive data transformations to cloud providers, yet no practical mechanism lets the data owner verify that the contracted algorithm was faithfully executed. VeriX-Anon is a multi-layered verification framework for outsourced Target-Driven k-anonymization combining three orthogonal mechanisms: deterministic verification via Merkle-style hashing of an Authenticated Decision Tree, probabilistic verification via Boundary Sentinels and exact-duplicate Twins with cryptographic identifiers, and utility-based verification via Explainable AI fingerprinting that compares SHAP value distributions before and after anonymization using the Wasserstein distance. Across seven cross-domain datasets and four cloud profiles (28 scenarios), against Lazy (drops records), Dumb (fake hash), and Approximate (valid hash) adversaries, VeriX-Anon detects 25 of 28 deviations under a fixed threshold and 27 of 28 once the threshold is calibrated per dataset, with no false alarms. No single layer achieved this alone. The XAI layer was the only mechanism that caught the Approximate adversary, succeeding on six of seven datasets and missing only a high-dimensional case where honest generalization shifts SHAP as much as the attack. Target-Driven anonymization preserved significantly more utility than blind splitting, with mean F1 gaps of +0.058 to +0.362 and Wilcoxon p <= 0.001 on six of seven datasets. Client-side verification completes under one second at one million rows. The threat model covers three empirically evaluated profiles and one theoretical Informed Attacker unable to defeat the cryptographic salt. Sentinel evasion probability ranges from near-zero to 0.82 for the most imbalanced data, which the twin layer offsets in every scenario.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1016/j.array.2026.101169
+L1  - files/3145/Spanish - VeriX-Anon_ A Multi-Layered Framework for Mathematically Verifiable Outsourced Target-Driven Data Anonymization.pdf
+L1  - files/3210/VeriX-Anon A Multi-Layered Framework for Mathematically Verifiable Outsourced Target-Driven Data Anonymization.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A pipeline for automatic bipolar disorder analysis through anonymization and LLM-as-a-judge
+AU  - Tremopoulos, Alexandros
+AB  - Bipolar Disorder (BD) is a psychiatric condition characterized by significant shifts in mood, energy and thought processes, observed in episodes of mania, depression and euthymia. This thesis objective is to present a pipeline that aims to anonymize real psychiatric interviews and assess the capabilities of an open-source Large Language Model (LLM), Qwen2-Audio, to analyze clinical interviews and classify their affective states and their severity. The project uses 41 audio recordings in Spanish and Catalan, where patients were interviewed across different phases of their condition. A variety of methods were implemented. A complete anonymization pipeline was developed and tested, anonymizing sensitive personal information of the patient from the transcriptions while also extracting audio embeddings from the internal implementation of the LLM. This allowed the use of real clinical data without compromising patient confidentiality and it is a solid pipeline for further research and collaboration ensuring privacy. These audio embeddings were explored in the latent space and visualized, where the model was able to find meaningful differences when exploring the same patient in two different affective states. Then, a structured chain-of-thought (CoT) prompting approach was implemented, asking the model a series of clinical questions about specific symptoms to imitate psychiatric reasoning. Different input modalities (audio, text and audio+text segments, plus full transcript) and prompt strategies were tested, and their performance was compared across all sessions. The results are the following. Prompt design had a major impact on results, with some prompts performing well only under specific input types or for particular affective states. Allowing the model to express uncertainty helped reduce hallucinations, and moderate use of symptom-based clinical questions led to superior performance. The CoT strategy, proved effective in guiding the model to more consistent conclusions. Input modality also played a role, but its effect varied depending on the prompt and affective state. It is concluded though that audio worked the most effectively for depression (reaching recall=88.41%), full text was more useful to identify mania (F1=59%), and euthymia was generally not frequently detected (max. F1=46.2%). Severity predictions were more accurate when the severity was higher (e.g., moderate depression-F1=~70%, severe mania-F1=53.2%). It is concluded that the contribution of the project is that it assessed something that was missing from the literature and that is a combination of a work that analyzed depression, mania and euthymia in patients with BD, while also assessing the capabilities of an open source, free-to-use LLM, that is able of taking audio input intact. All the above, while combining real psychiatric data, and structured reasoning with chain-of-thought approach.
+DA  - 2025///
+PY  - 2025
+PB  - Universitat Politècnica de Catalunya
+UR  - https://upcommons.upc.edu/entities/publication/501ff17c-41f8-4d3d-9efe-51e6397edecd?__goaway_challenge=meta-refresh&__goaway_id=0fce391db0556a358dc0c5316217850b&__goaway_referer=https:%2F%2Fscholar.google.com%2F
+L1  - files/3318/A pipeline for automatic bipolar disorder analysis through anonymization and LLM-as-a-judge.pdf
+L1  - files/3317/Spanish - A pipeline for automatic bipolar disorder analysis through anonymization and LLM-as-a-judge.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Privacy-preserving hierarchical anonymization framework over encrypted data
+AU  - Jia, Jing
+AU  - Saito, Kenta
+AU  - Nishi, Hiroaki
+T2  - IEEJ Transactions on Electronics, Information and Systems
+AB  - Smart cities, which can monitor the real world and provide smart services in a variety of fields, have improved people's living standards as urbanization has accelerated. However, there are security and privacy concerns because smart city applications collect large amounts of privacy-sensitive information from people and their social circles. Anonymization, which generalizes data and reduces data uniqueness, is an important step in preserving the privacy of sensitive information. However, anonymization methods frequently require large datasets and rely on untrusted third parties to collect and manage data, particularly in a cloud environment. In this case, private data leakage remains a critical issue, discouraging users from sharing their data and impeding the advancement of smart city services. This problem can be solved if the computational entity performs anonymization without obtaining the original plain text. This study proposed a hierarchical k-anonymization framework using homomorphic encryption and secret sharing composed of two types of domains. Different computing methods are selected flexibly, and two domains are connected hierarchically to obtain higher-level anonymization results efficiently. The experimental results show that connecting two domains can accelerate the anonymization process, indicating that the proposed secure hierarchical architecture is practical and efficient.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1541/ieejeiss.144.1011
+VL  - 144
+IS  - 10
+SP  - 1011
+EP  - 1019
+PB  - The Institute of Electrical Engineers of Japan
+L1  - files/3227/Privacy-preserving hierarchical anonymization framework over encrypted data.pdf
+L1  - files/3162/Spanish - Privacy-preserving hierarchical anonymization framework over encrypted data.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Research on IoT Data Anonymization Method Based on Multimodal Adversarial Generative Networks and Reinforcement Learning Collaborative Optimization
+AU  - Xia, Liling
+AU  - Wang, Guojun
+T2  - Journal of Cyber Security and Mobility
+AB  - With the rapid development of the Internet of Things, massive amounts of multi-modal data continue to emerge. Under diverse data types and dynamic environments, traditional anonymization technologies struggle to address privacy leakage risks due to their lack of multi-modal adaptability and static parameter configurations, failing to balance privacy protection and data utility in dynamic IoT environments, and a more efficient and flexible solution is urgently needed. Aiming at the complexity of the coexistence of multi-modal features such as images, texts, and time series in IoT data, We design a gen- erator structure based on a cross-modal attention mechanism to realize deep modelling and privacy risk expression of various modal features and a multi- discriminator collaborative training strategy is introduced to enhance privacy recognition capabilities. Construct a reinforcement learning framework based on a deep deterministic policy gradient and realize the dynamic trade-off between privacy protection and data utility with the adaptive adjustment mechanism of the reward function. In order to realize the effective coupling between multi-modal adversarial generative network and reinforcement learning, it is proposed to use the generator gradient as the policy input to guide the policy update direction and further improve the accuracy and stability of anonymization. In the context of large-scale IoT data processing, combined with a distributed asynchronous training mechanism, the convergence and consistency of the model under multi-node parallel conditions are ensured. In the IoT data anonymization experiment, after using the collaborative optimization method of multi-modal adversarial generation network and reinforcement learning, the data anonymization efficiency increased by 58.7%, and the data loss rate decreased by 45.3%. The privacy leakage rate in the test set containing 236,000 samples dropped from 34.8% to 67.9%, and the accuracy rate increased by 12.5 percentage points. This method performs better in 76.4% of scenarios, reducing computing resource consumption by 21.3%. This method can improve data availability and processing efficiency while ensuring data privacy.
+DA  - 2025///
+PY  - 2025
+DO  - 10.13052/jcsm2245-1439.1442
+VL  - 14
+IS  - 4
+SP  - 799
+EP  - 822
+PB  - River Publishers
+L1  - files/3224/Research on IoT Data Anonymization Method Based on Multimodal Adversarial Generative Networks and Reinforcement Learning Collaborative Optimization.pdf
+L1  - files/3159/Spanish - Research on IoT Data Anonymization Method Based on Multimodal Adversarial Generative Networks and Reinforcement Learning Collaborative Optimization.pdf
+ER  - 
+
+TY  - CHAP
+TI  - Anonymization of Electronic Health Records by the Use of Dimensionality Reduction Techniques
+AU  - Krämer, Clarissa
+AU  - Schwarz, Louisa
+AU  - Rothlauf, Franz
+T2  - Opening the Personal Gate between Technology and Health Care: Proceedings of MIE 2026
+AB  - Electronic health records (EHR) mostly consist of highly sensitive data, whose sharing is highly regulated due to privacy and security concerns. To address privacy protections, de-identification and anonymization techniques offer a more secure way of data transmission to ensure patient's privacy. Principal components analysis (PCA) has emerged as an anonymization technique. The applicability of more diverse and complex dimensionality reduction (DR) techniques such as Factor Analysis of Mixed Data (FAMD), or Autoencoder (AE), remains largely unexplored. The objective of this study is an investigation into the potential of FAMD and AE as anonymizers for EHR. The goal of this study is to apply advanced DR methods on three EHR datasets of varying sizes. Subsequently, a supervised prediction task is performed on the anonymized EHR using an artificial neural network (ANN), and the performance of the prediction task is compared to the performance of the original, non-anonymized EHR. The findings indicate that the use of FAMD and AE in the anonymization of EHR results in a comparable performance to that of the original, non-anonymized EHR in a downstream prediction task. This study thus indicates the potential of advanced DR as an anonymization technique for EHR, thereby underscoring the necessity for further investigation.
+DA  - 2026///
+PY  - 2026
+DO  - 10.3233/SHTI260445
+SP  - 1430
+EP  - 1434
+PB  - SAGE Publications 1 Oliver's Yard, 55 City Road, London, EC1Y 1SP
+L1  - files/3294/Anonymization of Electronic Health Records by the Use of Dimensionality Reduction Techniques.pdf
+L1  - files/3285/Spanish - Anonymization of Electronic Health Records by the Use of Dimensionality Reduction Techniques (1).pdf
+ER  - 
+
+TY  - THES
+TI  - Patterns for anonymization and pseudonymization of datasets
+AU  - Monteiro, Mariana Mirra
+AB  - Over the years, sensitive data has been growing on informatic systems. To comply with the ethical and legal requirements, the General Data Protection Regulation (GDPR) recommends using pseudonymization and anonymization techniques to guarantee data privacy. Many anonymization and pseudonymization techniques are described in the literature, like kanonymity, l-diversity, and t-closeness, but defining which methods to use in different contexts isn’t straightforward. Furthermore, software engineers must deal with two significant challenges: choosing the most adequate techniques given the specific characteristics of their projects and achieving the optimal level of privacy while maintaining the data utility. To address these challenges, a systematic review was conducted to identify common techniques and models for anonymization, pseudonymization, and perturbation and to understand their contexts of applicability. This led to creating a catalog of techniques described as design patterns. This catalog contains twenty patterns. A Delphi study involving experts was conducted to identify patterns based on their common practices. From the Delphi study, we obtained three patterns. A case study was carried out to validate the patterns catalog from the literature, applying some of those patterns to a dataset and analyzing the privacy and utility results. Furthermore, we disseminated a questionnaire-based survey to professionals in the industry for validation. The empirical validation of this work demonstrates that some proposed patterns are beneficial for the anonymization process.
+DA  - 2024///
+PY  - 2024
+DO  - 10.34626/hrr9-2w09
+PB  - Universidade do Porto (Portugal)
+UR  - https://repositorio-aberto.up.pt/handle/10216/161014
+L1  - files/3230/Patterns for anonymization and pseudonymization of datasets.pdf
+L1  - files/3165/Spanish - Patterns for anonymization and pseudonymization of datasets.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Balancing Privacy and Accuracy: Exploring the Impact of Data Anonymization on Deep Learning Models in Computer Vision
+AU  - Lee, Jun Ha
+AU  - You, Su Jeong
+T2  - IEEE Access
+AB  - Computer vision has become indispensable in various applications, including autonomous driving, medical imaging, security and surveillance, robotics, and pattern recognition. In recent years, the quality of training data has emerged as a critical factor for ensuring effectiveness in real-world scenarios. However, the increasing stringency of privacy regulations in various regions necessitates careful handling of collected images for computer vision. Personal information within images is typically anonymized by applying anonymization patterns to remove it. Empirical findings underscore the significant influence of data quality on the training of deep learning models. Striking the right balance between privacy and recognition performance becomes paramount. Therefore, it is essential to understand how the anonymization of image datasets affects deep learning model performance. In this paper, we thoroughly analyze the effects of different anonymization techniques on the performance of deep learning-based models in computer vision tasks, with a particular emphasis on presenting a model-centric perspective, such as the type of deep learning model and the number of parameters. We aim to provide valuable insights and guidelines for selecting the optimal level of anonymization that strikes a balance between recognition accuracy and privacy protection.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3352146
+VL  - 12
+SP  - 8346
+EP  - 8358
+PB  - IEEE
+L1  - files/3274/Balancing Privacy and Accuracy Exploring the Impact of Data Anonymization on Deep Learning Models in Computer Vision.pdf
+L1  - files/3205/Spanish - Balancing Privacy and Accuracy_ Exploring the Impact of Data Anonymization on Deep Learning Models in Computer Vision.pdf
+KW  - anonymization
+KW  - privacy
+KW  - Privacy
+KW  - Deep learning
+KW  - Training data
+KW  - Information filtering
+KW  - Information integrity
+KW  - Computational modeling
+KW  - Analytical models
+KW  - Autonomous systems
+KW  - Computer vision
+KW  - model-centric perspective
+KW  - Performance analysis
+KW  - recognition performance
+ER  - 
+
+TY  - JOUR
+TI  - SUHDSA: Secure, useful, and high-performance data stream anonymization
+AU  - Joo, Yongwan
+AU  - Kim, Soonseok
+T2  - IEEE Transactions on Knowledge and Data Engineering
+AB  - This study addresses privacy concerns in real-time streaming data, including personal biometric signals and private information from sources such as real-time crime reporting, online sales transactions, and hospital patient-monitoring devices. Anonymization is crucial because it hides sensitive personal data. Achieving anonymity in real-time streaming data involves satisfying the unique demands of real-time scenarios, which is distinct from traditional methods. Specifically, security and minimal information loss must be maintained within a specified timeframe (referred to as the average delay time). The most recent solution in this context is the utility-based approach to data stream anonymization (UBDSA) algorithm developed by Sopaoglu and Abul. This study aims to enhance the performance of UBDSA by introducing a secure, useful, and high-performance data stream anonymization (SUHDSA) algorithm. SUHDSA outperforms UBDSA in terms of runtime and information loss while still ensuring privacy protection and an average delay time. The experimental results, using the same dataset and cluster size as in a previous UBDSA study, demonstrate significant performance improvements with the proposed algorithm. It achieves a minimum runtime of 24.05 s and a maximum runtime of 29.88 s, with information loss rates ranging from 14% to 77%. These results surpass the performance of the previous UBDSA algorithm.
+DA  - 2024///
+PY  - 2024
+DO  - 10/hcp88r
+VL  - 36
+IS  - 12
+SP  - 9336
+EP  - 9347
+PB  - IEEE
+UR  - https://doi.org/10.1109/TKDE.2024.3476684
+L1  - files/3154/Spanish - SUHDSA_ Secure, useful, and high-performance data stream anonymization.pdf
+L1  - files/3219/SUHDSA Secure, useful, and high-performance data stream anonymization.pdf
+ER  - 
+
+TY  - JOUR
+TI  - An anonymization-based privacy-preserving data collection protocol for digital health data
+AU  - Andrew, J.
+AU  - Eunice, R. Jennifer
+AU  - Karthikeyan, J.
+T2  - Frontiers in public health
+AB  - Digital health data collection is vital for healthcare and medical research. But it contains sensitive information about patients, which makes it challenging. To collect health data without privacy breaches, it must be secured between the data owner and the collector. Existing data collection research studies have too stringent assumptions such as using a third-party anonymizer or a private channel amid the data owner and the collector. These studies are more susceptible to privacy attacks due to third-party involvement, which makes them less applicable for privacy-preserving healthcare data collection. This article proposes a novel privacy-preserving data collection protocol that anonymizes healthcare data without using a third-party anonymizer or a private channel for data transmission. A clustering-based k-anonymity model was adopted to efficiently prevent identity disclosure attacks, and the communication between the data owner and the collector is restricted to some elected representatives of each equivalent group of data owners. We also identified a privacy attack, known as “leader collusion”, in which the elected representatives may collaborate to violate an individual's privacy. We propose solutions for such collisions and sensitive attribute protection. A greedy heuristic method is devised to efficiently handle the data owners who join or depart the anonymization process dynamically. Furthermore, we present the potential privacy attacks on the proposed protocol and theoretical analysis. Extensive experiments are conducted in real-world datasets, and the results suggest that our solution outperforms the state-of-the-art techniques in terms of privacy protection and computational complexity.
+DA  - 2023///
+PY  - 2023
+DO  - 10.3389/fpubh.2023.1125011
+VL  - 11
+SP  - 1125011
+PB  - Fronstiers Media SA
+L1  - files/3305/An anonymization-based privacy-preserving data collection protocol for digital health data.pdf
+L1  - files/3296/Spanish - An anonymization-based privacy-preserving data collection protocol for digital health data (1).pdf
+ER  - 
+
+TY  - CONF
+TI  - An anonymization service for privacy in data mining
+AU  - Silveira, Matheus
+AU  - Santos, Danielle
+AU  - Souza, Michael
+AU  - Silva, Douglas
+AU  - Mesquita, Maria
+AU  - Neto, Jonas
+AU  - Gome, Rafael Lopes
+AB  - Anonymization techniques play a key role in protecting data privacy, especially in a context where more and more personal information is collected and processed. Although anonymization techniques are considered a crucial approach to comply with the aforementioned aspects of privacy laws, these existing anonymization techniques allow for different levels of anonymization, which can change the context of the data, making it impossible to apply smart solution techniques. Within this context, this article presents a cloud service for anonymizing data according to the type of data identified. In addition to the application of existing techniques, the algorithm Clustering Permutation for data Anonymization (CPA) is proposed. Results of experiments using a real cloud environment suggest that the proposed solution is adequate to protect data through data anonymization.
+C3  - Proceedings of the 12th Latin-American Symposium on Dependable and Secure Computing
+DA  - 2023///
+PY  - 2023
+DO  - 10.1145/3615366.3625074
+SP  - 214
+EP  - 219
+L1  - files/3306/An anonymization service for privacy in data mining.pdf
+L1  - files/3297/Spanish - An anonymization service for privacy in data mining (1).pdf
+ER  - 
+
+TY  - JOUR
+TI  - Anonymisation Algorithm for Balancing Data Utility and Privacy in Electronic Health Digital Forensic Investigations
+AU  - Mautjane, Augustin Thabang
+AB  - The growing dependence on data-driven methods in digital forensic investigations, particularly in sensitive sectors like healthcare, underscores the critical need to balance individual privacy with data utility. Traditional anonymisation techniques often degrade data quality, hampering effective forensic analysis. This research introduces the Extended Anonymisation Privacy Model (e-ANOP), a novel hybrid framework integrating generalisation and suppression techniques to optimise the privacy-utility trade-off. Unlike conventional k-anonymity approaches, e-ANOP prioritizes the protection of sensitive attributes while preserving essential data patterns. Evaluated through a healthcare-based forensic investigation case study, e-ANOP demonstrated superior analytical integrity, maintaining high data utility without compromising privacy. These results highlight e-ANOP’s potential as a scalable, practical solution for privacy-preserving data analysis in digital forensics, offering significant advancements in safeguarding sensitive information while supporting robust investigative outcomes. The e-ANOP model addresses the limitations of existing anonymisation methods by introducing a dynamic, context-aware approach tailored to the complexities of digital forensic investigations. By leveraging adaptive generalisation hierarchies and selective suppression, eANOP ensures that sensitive attributes—such as patient identifiers in healthcare datasets—are effectively anonymised while retaining critical patterns necessary for forensic analysis, such as temporal or behavioural trends. The model’s flexibility allows it to adapt to varying data structures and privacy requirements, making it applicable across diverse forensic scenarios. Furthermore, e-ANOP incorporates metrics to quantify both privacy preservation and data utility, enabling investigators to fine-tune the model based on specific case needs. Through rigorous testing on real-world healthcare datasets, e-ANOP achieved a significant reduction in re-identification risk while maintaining over 90% of the original data’s analytical value, positioning it as a robust tool for privacyconscious digital forensics in high-stakes environments.
+DA  - 2025///
+PY  - 2025
+UR  - https://repository.up.ac.za/server/api/core/bitstreams/786566b3-6171-4cc9-87d4-bd7b2b8b06af/content
+L1  - files/3301/Anonymisation Algorithm for Balancing Data Utility and Privacy in Electronic Health Digital Forensic Investigations.pdf
+L1  - files/3288/Spanish - Anonymisation Algorithm for Balancing Data Utility and Privacy in Electronic Health Digital Forensic Investigations (1) (1).pdf
+ER  - 
+
+TY  - CONF
+TI  - Collaborative Data Anonymization Framework With Energy Industry
+AU  - Gao, Yuting
+AU  - Pan, Zhiyu
+AU  - Monti, Antonello
+AB  - Data anonymization is essential for data privacy, enabling organizations, especially in the energy sector with IoT data, to comply with regulations while using sensitive information. Despite many existing anonymization methods and tools, it lacks clarity on integrating these tools into a complete process and ensuring effective collaboration with data providers. To overcome these gaps, this paper proposes a collaborative data anonymization framework that efficiently chains open-source tools to streamline the process and improve data provider involvement. The findings indicates while these tools can detect sensitive information and generate anonymized
+data, there are still limitations in metadata detection.
+C3  - Open Conference Proceedings
+DA  - 2026///
+PY  - 2026
+DO  - 10.52825/ocp.v9i.3314
+VL  - 9
+SN  - 2749-5841
+L1  - files/3269/Collaborative Data Anonymization Framework With Energy Industry.pdf
+L1  - files/3200/Spanish - Collaborative Data Anonymization Framework With Energy Industry.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Data Anonymization Tool Using Smart Masking
+AU  - Patil, Balkrishna
+AU  - Rahatal, Rohit
+AU  - Kangane, Yash
+AU  - Kulkarni, Satvik
+AU  - Prashad, Sneha
+AB  - In the digital era, organizations continuously handle large volumes of sensitive data such as personal identifiers, financial records, healthcare details, and login credentials. Protecting this information is critical, not only to preserveusertrust but also to comply with global privacy regulations including GDPR, HIPAA, and the Indian DPDP Act. Traditionalanonymization techniques, such as simple redaction, often destroy the utility of data and fail to meet the dual requirement ofprivacy and usability. This project proposes the development of a Smart Data Anonymization Tool that uses policy-drivenmasking techniques and an integrated Secure Password Vault to achieve both privacy protection and practical usability. Thesystem supports multiple anonymization strategies, including full masking, partial masking, format-preserving substitution, noise injection for numeric values, and complete field removal. It features a configurable policy engine where userscandefine and reuse rules across diverse datasets, enabling flexible adaptation to different business domains. Thetool isdesigned to work entirely offline and supports multi-format data sources such as CSV, Excel, JSON, and log files. Abuilt-inEnhanced PII Detection System employs pattern recognition and context-aware text analysis to identify emails, phonenumbers, IP addresses, credit cards, bank details, and other personally identifiable information. Sensitive credentialsaresecurely stored in an encrypted Password Vault using AES-256 encryption, ensuring an additional layer of protection. Toenhance usability, the application includes a modern web interface built with Flask and Bootstrap, offering drag-and-dropfile uploads, real-time anonymization previews, and interactive dashboards. The system also generates analyticsandcompliance-ready reports, including before/after anonymization comparisons and detailed audit logs. Designedtorunseamlessly on student laptops without internet dependency, this project demonstrates a complete privacy preservingframework that balances data confidentiality, compliance needs, and operational utility.
+DA  - 2026///
+PY  - 2026
+UR  - https://www.oaijse.com/VolumeArticles/FullTextPDF/1207_64_final_OAIJSE.pdf
+L1  - files/3265/Data Anonymization Tool Using Smart Masking.pdf
+L1  - files/3196/Spanish - Data Anonymization Tool Using Smart Masking.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A low-code data anonymization platform for achieving data privacy for research data
+AU  - Ooko, Silas Owuor
+AU  - Mwanga, Daniel
+AU  - Ingumba, Bonface
+AU  - Cygu, Steve Bicko
+AU  - Were, Vincent
+AU  - Murigi, Wanjiru
+AU  - Mbaya, Nelson
+AU  - Kiragga, Agnes
+AU  - Kadengye, Damazo T.
+AB  - With the rapidly evolving digital technology landscape, characterized by cutting-edge technologies such as artificial intelligence, big data, and machine learning, data privacy is increasingly becoming a topic of global urgency in both policy and technical domains. It therefore calls for practical and context-sensitive anonymization strategies that enable researchers to protect sensitive information while preserving data utility for analysis and sharing. Despite the availability of numerous anonymization techniques, their practical adoption remains limited because existing tools often require advanced programming skills, are commercially restricted, or provide little guidance for selecting appropriate methods. Consequently, many researchers and institutions, particularly in resource-constrained settings, face difficulties implementing privacy-preserving data sharing. Existing anonymization software tends to be either prohibitively complex, commercially restricted, or not sensitive to resource-constrained research settings. In this paper, we introduce a novel Data Anonymization Platform designed to implement ethical data stewardship that is both usable and scalable, while adhering to high privacy standards.
+
+The platform integrates several anonymization methods, including suppression, masking, bucketing, pseudonymization, tokenization, and k-anonymity, among others, on a Shiny-based dashboard. It enables users to upload datasets and apply anonymization techniques through an intuitive point-and-click interface. It adapts the results based on the dataset’s structure and produces code in R, Stata, and Python to support reproducibility, transparency, and accountability.
+
+The platform then allows users to download the anonymized dataset upon completion. Unlike many existing anonymization tools that require advanced programming expertise or provide limited support for reproducible workflows, the platform combines an intuitive low-code interface, integrated disclosure-risk assessment, and automatic generation of reproducible R, Stata, and Python code within a single environment. By lowering technical barriers to advanced anonymization, it enables institutions in resource-constrained settings to implement privacy-preserving data sharing while aligning with international data governance standards.
+
+This platform is informed by the principles of data justice and equitable data governance, which emphasize fairness, inclusion, transparency, and the protection of individuals and communities throughout the data lifecycle. By lowering technical barriers to privacy-preserving data sharing, the platform seeks to reduce inequities in access to advanced anonymization technologies and promote context-sensitive anonymization practices, particularly for sensitive health, education, and community data in Africa. In doing so, it contributes to more trustworthy, accountable, and equitable data ecosystems.
+DA  - 2026///
+PY  - 2026
+DO  - 10.21203/rs.3.rs-10265338/v1
+UR  - https://www.researchsquare.com/article/rs-10265338/v1
+L1  - files/3320/A low-code data anonymization platform for achieving data privacy for research data.pdf
+L1  - files/3319/Spanish- A low-code data anonymization platform for achieving data privacy for research data.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Anonymization and Pseudonymization of FHIR Resources for Secondary Use of Healthcare Data
+AU  - Raso, E
+AU  - Loreti, P
+AU  - Ravaziol, M
+AU  - Bracciale, L
+T2  - IEEE Access
+AB  - Along with the creation of medical profiles of patients, Electronic Health Records have several secondary missions, such as health economy and research. The recent, increasing adoption of a common standard, i.e., the Fast Healthcare Interoperability Resources (FHIR), makes it easier to exchange medical data among the several parties involved, for example, in an epidemiological research activity. However, this exchange process is hindered by regulatory frameworks due to privacy issues related to the presence of personal information, which allows patients to be identified directly (or indirectly) from their medical data. When properly used, de-identification techniques can provide crucial support in overcoming these problems. FHIR-DIET aims to bring flexibility and concreteness to the implementation of de-identification of health data, supporting many customised data-processing behaviours that can be easily configured and tailored to match specific use case requirements. Our solution enables faster and easier cooperation between legal and IT professionals to establish and implement de-identification rules. The performance evaluation demonstrates the viability of processing hundreds of FHIR patient information data per second using standard hardware. We believe FHIR-DIET can be a valuable tool to satisfy the current regulation requirements and help to create added-value for the secondary use of healthcare data.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1109/ACCESS.2024.3381034
+VL  - 12
+SP  - 44929
+EP  - 44939
+L1  - files/3295/Anonymization and Pseudonymization of FHIR Resources for Secondary Use of Healthcare Data.pdf
+L1  - files/3286/Spanish - Anonymization and Pseudonymization of FHIR Resources for Secondary Use of Healthcare Data (1).pdf
+KW  - Electronic medical records
+KW  - privacy
+KW  - Data privacy
+KW  - Privacy
+KW  - de-identification
+KW  - Anonymisation
+KW  - Medical services
+KW  - Patient monitoring
+KW  - Information filtering
+KW  - Information integrity
+KW  - Biomedical imaging
+KW  - FHIR
+KW  - healthcare
+KW  - History
+KW  - Interoperability
+KW  - Legal factors
+KW  - Medical information systems
+KW  - Medical treatment
+KW  - pseudonymisation
+KW  - Standards
+ER  - 
+
+TY  - JOUR
+TI  - Confidential Data Anonymisation Using Trusted Execution Environments
+AU  - Basu, A
+AU  - Yoshino, M
+T2  - IEEE Access
+AB  - Data anonymisation is the process of transforming personal or sensitive information within a dataset to prevent the (re-)identification of individuals. By anonymising data, researchers and analysts can make use of statistical patterns in the data without compromising individual privacy. However, when handling large volumes of data, outsourcing the anonymisation process itself defeats the purpose of protecting sensitive information. To address this challenge, building from our existing work on confidential data cleaning [1], we propose the anonymisation of data, containing confidential information, inside a verifiable but outsourced trusted execution environment (TEE). The implementation of the proposed Confidential Data Anonymisation (CDA) system has a web interface, which accepts raw data securely–over secure Hypertext Transfer Protocol (HTTPS)–and transfers it into a remote, verified and attested trusted execution environment. Thereafter, the system performs the anonymisation in the secure environment, and allows the retrieval of the results securely over HTTPS. The implementation uses Intel Software Guard Extensions (SGX) as the confidential computing environment. The data anonymisation functionality is implemented using the Python programming language with no TEE-specific modifications. The code is deployed atop the Gramine library operating system (libOS) and containerised with Docker using the Gramine Shielded Containers (GSC). We demonstrate the practical feasibility of our proposal by presenting a performance evaluation of the work on two Intel SGX-enabled processors.
+DA  - 2026///
+PY  - 2026
+DO  - 10.1109/ACCESS.2026.3708867
+VL  - 14
+SP  - 100551
+EP  - 100560
+L1  - files/3267/Confidential Data Anonymisation Using Trusted Execution Environments.pdf
+L1  - files/3198/Spanish - Confidential Data Anonymisation Using Trusted Execution Environments.pdf
+KW  - Privacy
+KW  - confidentiality
+KW  - Containers
+KW  - data anonymisation
+KW  - Libraries
+KW  - Memory
+KW  - Modeling
+KW  - Operating systems
+KW  - Program processors
+KW  - Timing
+KW  - Trusted execution environments
+ER  - 
+
+TY  - JOUR
+TI  - TA_DA: Target-Aware Data Anonymization
+AU  - Barezzani, S
+AU  - Vimercati, S D C d.
+AU  - Foresti, S
+AU  - Ghirimoldi, V
+AU  - Samarati, P
+T2  - IEEE Transactions on Privacy
+AB  - More and more scenarios rely today on data analysis of massive amount of data, possibly contributed from multiple parties (data controllers). Data may, however, contain information that is sensitive, company-confidential, or that should be protected (e.g., since it exposes identities of the data subjects) and cannot simply be freely shared and used for analysis. Business rules, restrictions from individuals (data subjects to which data refer), as well as privacy regulations demand data to be sanitized before being released or shared with others. Unfortunately, such protection typically comes with a loss of utility of the released data, for analytics tasks operating on the data. In this paper, we present $\mathsf{TA\_DA}$, a target-aware data anonymization approach that aims at protecting (anonymizing) data while preserving as much as possible the utility of the released data for the data analytics task operating downstream. Our approach does not replace anonymization solutions, it operates prior to anonymization catering data for the anonymization process. The idea is to partition data in groups (constructed based on the data analytics task to which the data are fed) on which anonymization then operates. With anonymization achieved through data generalization (to provide $k$-anonymity and $\ell$-diversity guarantees), the goal of having anonymization operate independently on groups is to limit the impact of anonymization on the attributes and values that should be preserved for the downstream data analytics task. Our experimental evaluation confirms the effectiveness of our approach.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/TP.2025.3527461
+VL  - 2
+SP  - 15
+EP  - 26
+L1  - files/3151/Spanish - TA_DA_ Target-Aware Data Anonymization.pdf
+L1  - files/3216/TA_DA Target-Aware Data Anonymization.pdf
+KW  - Machine learning
+KW  - Data privacy
+KW  - Privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - Protection
+KW  - Business
+KW  - clustering
+KW  - Data analysis
+KW  - General Data Protection Regulation
+KW  - machine learning classifier
+KW  - Regulation
+KW  - Target-aware data anonymization
+ER  - 
+
+TY  - JOUR
+TI  - Privacy preservation of EHR by data anonymization and federated learning for IoT based smart city application in healthcare
+AU  - Shakeer, Shaik Mahamad
+AU  - Rajasekhara Babu, M.
+T2  - Scientific Reports
+AB  - This paper addresses privacy and security challenges in smart cities, particularly in IoT applications that process sensitive data in sectors like healthcare and agriculture. Traditional security solutions often fail to meet the energy and resource constraints of IoT devices, creating a significant gap in data protection. To address this, we propose a two-phase lightweight privacy-preserving approach. In the first phase, DIVersed and Anonymized Instances (DIVA) are used to anonymize and diversify sensitive data, ensuring privacy while enabling efficient processing. This approach mitigates the risks of identifying individuals through sensitive information. In the second phase, Federated Learning (FL) is employed, a decentralized machine learning technique that allows IoT devices to collaboratively train models without sharing raw data, thus preserving privacy. The proposed approach is evaluated based on information loss, execution time, and scalability, with experiments varying key parameters such as the number of Electronic Health Records (EHR) and the value of k. The results show that our method significantly reduces information loss, improves data utility, and maintains efficient execution, even as the number of devices and data points scale. This demonstrates the feasibility and effectiveness of our approach for privacy-preserving IoT applications in smart cities. Our solution ensures data privacy while enabling energy-efficient machine learning, making it suitable for IoT devices with limited resources. It provides a scalable, practical framework for applications in critical sectors like healthcare, where privacy and data utility are of utmost importance.
+DA  - 2026/05//
+PY  - 2026
+DO  - 10.1038/s41598-026-48031-2
+VL  - 16
+IS  - 1
+SP  - 24493
+EP  - 24493
+L1  - files/3228/Privacy preservation of EHR by data anonymization and federated learning for IoT based smart city application in healthcare.pdf
+L1  - files/3163/Spanish - Privacy preservation of EHR by data anonymization and federated learning for IoT based smart city application in healthcare.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A data anonymization methodology for security operations centers: Balancing data protection and security in industrial systems
+AU  - Longo, Giacomo
+AU  - Lupia, Francesco
+AU  - Merlo, Alessio
+AU  - Pagano, Francesco
+AU  - Russo, Enrico
+T2  - Information Sciences
+AB  - In an era where industrial Security Operations Centers (SOCs) are paramount to enabling cybersecurity, they can unintentionally become enablers of intellectual property theft through the data they analyze and retain. The above issue requires finding solutions to strike a balance between data protection and security. This paper proposes a real-time data anonymization framework designed to operate directly within network devices. Using an extensive case study, our approach demonstrates how valuable intellectual property associated with industrial processes can be protected without compromising the effectiveness of behavioral anomaly detection systems. The methodology is designed to be nonintrusive, reversible, and seamlessly portable on existing security solutions. We evaluated these properties through comprehensive experimental testing, which showed both the method's effectiveness in securing intellectual property and its suitability for continuous real-time operation.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1016/j.ins.2024.121534
+VL  - 690
+SP  - 121534
+EP  - 121534
+PB  - Elsevier
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025524014488
+L1  - files/3326/A data anonymization methodology for security operations centers Balancing data protection and security in industrial systems.pdf
+L1  - files/3325/Spanish - A data anonymization methodology for security operations centers Balancing data protection and security in industrial systems.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Scalable Distributed Data Anonymization for Large Datasets
+AU  - Vimercati, S De Capitani di
+AU  - Facchinetti, D
+AU  - Foresti, S
+AU  - Livraga, G
+AU  - Oldani, G
+AU  - Paraboschi, S
+AU  - Rossi, M
+AU  - Samarati, P
+T2  - IEEE Transactions on Big Data
+AB  - $k$k-Anonymity and $\ell$ℓ-diversity are two well-known privacy metrics that guarantee protection of the respondents of a dataset by obfuscating information that can disclose their identities and sensitive information. Existing solutions for enforcing them implicitly assume to operate in a centralized scenario, since they require complete visibility over the dataset to be anonymized, and can therefore have limited applicability in anonymizing large datasets. In this article, we propose a solution that extends Mondrian (an efficient and effective approach designed for achieving $k$k-anonymity) for enforcing both $k$k-anonymity and $\ell$ℓ-diversity over large datasets in a distributed manner, leveraging the parallel computation of multiple workers. Our approach efficiently distributes the computation among the workers, without requiring visibility over the dataset in its entirety. Our data partitioning limits the need for workers to exchange data, so that each worker can independently anonymize a portion of the dataset. We implemented our approach providing parallel execution on a dynamically chosen number of workers. The experimental evaluation shows that our solution provides scalability, while not affecting the quality of the resulting anonymization.
+DA  - 2023///
+PY  - 2023
+DO  - 10.1109/TBDATA.2022.3207521
+VL  - 9
+IS  - 3
+SP  - 818
+EP  - 831
+L1  - files/3221/Scalable Distributed Data Anonymization for Large Datasets.pdf
+L1  - files/3156/Spanish - Scalable Distributed Data Anonymization for Large Datasets.pdf
+KW  - Data privacy
+KW  - Information filtering
+KW  - Information integrity
+KW  - $\ell$     ℓ    -diversity
+KW  - $k$     k    -anonymity
+KW  - apache spark
+KW  - Big Data
+KW  - Distributed data anonymization
+KW  - Europe
+KW  - mondrian
+KW  - Scalability
+KW  - Soft sensors
+ER  - 
+
+TY  - JOUR
+TI  - Anonymization: Privacy-Preserving Data Publishing Algorithm Based on Multi-Dimensional Outlier Detection, k-Anonymity, and ε-Differential Privacy
+AU  - Kara, B C
+AU  - Eyupoglu, C
+AU  - Karakuş, O
+T2  - IEEE Access
+AB  - In recent years, there has been a tremendous rise in both the volume and variety of big data, providing enormous potential benefits to businesses that seek to utilize consumer experiences for research or commercial purposes. The general data protection regulation (GDPR) implementation, on the other hand, has introduced extensive control over the use of individuals’ personal information and placed many limits. Data anonymization technologies have become an important solution for businesses trying to generate value from data while adhering to GDPR limitations. To address these challenges, researchers have developed various methods, including k-anonymity and  $\varepsilon $ -differential privacy, offering solutions for both industry and academia. However, protecting individuals’ privacy against diverse attack attempts presents significant challenges for anonymization models that rely solely on a single technique, highlighting the need for more adaptable and hybrid approaches. In this study, a new hybrid anonymization algorithm called (r, k,  $\varepsilon $ )-anonymization has been proposed, which combines k-anonymity and  $\varepsilon $ -differential privacy models in a consistent framework and provides stronger privacy guarantees compared to existing privacy-preserving models. The proposed algorithm is capable of overcoming well-known shortcomings of the k-anonymity and  $\varepsilon $ -differential privacy models, and it has been confirmed by extensive tests on real-world datasets. The proposed (r, k,  $\varepsilon $ )-anonymization algorithm outperforms k-anonymity and  $\varepsilon $ -differential privacy in terms of the average error rate measure, achieving data utility increases of 31.74% and 26.99%, respectively.
+DA  - 2025///
+PY  - 2025
+DO  - 10.1109/ACCESS.2025.3559410
+VL  - 13
+SP  - 70422
+EP  - 70435
+L1  - files/3290/Anonymization Privacy-Preserving Data Publishing Algorithm Based on Multi-Dimensional Outlier Detection, k-Anonymity, and ε-Differential Privacy.pdf
+L1  - files/3281/Spanish - Anonymization_ Privacy-Preserving Data Publishing Algorithm Based on Multi-Dimensional Outlier Detection, k-Anonymity, and ε-Differential Privacy (1).pdf
+KW  - Differential privacy
+KW  - Privacy
+KW  - Internet of Things
+KW  - Information integrity
+KW  - data anonymity
+KW  - Information filters
+KW  - k-anonymity
+KW  - Noise
+KW  - Numerical models
+KW  - Perturbation methods
+KW  - Privacy-preserving data publishing
+KW  - Protection
+KW  - Publishing
+KW  - ε-differential privacy
+ER  - 
+
+TY  - THES
+TI  - Integration of Deep Computer Vision Foundation Models for Document Interpretation and Anonymisation
+AU  - Havrilla, Marc
+AB  - Visual Document Understanding (VDU) models, combined with Optical Character Recognition (OCR) or OCR-free, offer businesses and institutions a great opportunity to digitalise their processes and improve workflows. The digitalisation is progressing. However, challenges like sufficient knowhow to integrate VDU models, compliance with data protection regulations and identifying the processes, where VDU models offer the most significant benefit, have to be resolved. The main goal of the work is to analyse and evaluate the practicality and appropriateness of available VDU models for processing of documents (e.g. PDF of scanned documents) and to demonstrate these in a Proof-of-Concept (POC) application. Even though some regulatory aspects, especially regarding anonymisation, are discussed in the work, the developed application does not aspire to be regulatory compliant. During this work, two areas have been identified, where a tool to extract text from an image, identify relevant entities of personal information and anonymise these, is beneficial. First, the anonymisation of medical documents makes more data available for research and educational purposes. A second application is data leakage prevention, where detecting client data from screenshots would lower the risk of data breaches. Various tools exist to extract text from an image. In the scope of this project, three tools have been integrated i.e., Tesseract, Amazon Textract and OpenAI GPT-4V(ison). The application extracts the text of uploaded documents or images and provides the user with the resulting text from all three tools. The user will be able to select the text with the best quality. Afterwards, a Named Entity Recognition (NER) Transformer model (i.e., bert-base-NER model) is used to identify the names of persons in the extracted text. The last step is the pseudonymisation of the entities. A randomly generated unique string replaces the entities in the text, so that a person cannot be identified based on the name in the text. Another feature of the application is the evaluation of the OCR accuracy. The user is able to upload an additional ground truth file, which will then be compared with the output of the uploaded images. To calculate the OCR accuracy the Jaro Similarity string comparison algorithm is used. Furthermore, the NER model can also be tested by uploading the expected entities of the document in a separate file. The test will then show how many of the provided entities have been found in the extracted text. It is impressive how powerful today's text extraction and NER models have become. However, during the work, it was recognised that they are not yet off-the-shelf and just ready to use. Neither works each tool perfectly, so errors are propagated to subsequent processes nor are the outputs of each tool standardised. To overcome such limitations, the process of text extraction and entity recognition should be executed by one model, which is also fine-tuned on the specific document types.
+DA  - 2024///
+PY  - 2024
+PB  - OST-Ostschweizer Fachhochschule
+UR  - https://orix.ost.ch/entities/publication/9c57b295-fac2-4729-989a-90a4345b628e
+L1  - files/3243/Integration of Deep Computer Vision Foundation Models for Document Interpretation and Anonymisation.pdf
+L1  - files/3177/Spanish - Integration of Deep Computer Vision Foundation Models for Document Interpretation and Anonymisation.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Enhanced utility-driven data anonymization: Leveraging AI and machine learning for sensitive data privacy
+AU  - Yechuri, Saidaiah
+T2  - Journal of Artificial Intelligence General science (JAIGS) ISSN: 3006-4023
+AB  - As the transition to electronic data formats continues, ensuring privacy while maintaining the utility of sensitive data, such as medical records, remains a critical challenge. This paper introduces an enhanced utility-driven data anonymization method that leverages AI and machine learning techniques to optimize data utility during the anonymization process. Specifically, we propose integrating AI-driven feature selection to dynamically assign importance scores to attributes, improving upon traditional generalization and suppression techniques. Additionally, machine learning models are utilized to predict the impact of anonymization on data utility, enabling a more precise balance between privacy protection and research value. Our approach not only ensures compliance with k-anonymity but also integrates differential privacy mechanisms using AI to minimize information loss. Experimental results demonstrate that our method scales efficiently with large datasets, while ML-based evaluation consistently outperforms traditional methods in preserving critical data patterns essential for research and analytics. This fusion of AI and ML into the anonymization process promises a new frontier in privacy-preserving data sharing, particularly in domains like healthcare and public policy, where data utility is paramount.
+DA  - 2024///
+PY  - 2024
+DO  - 10/hcp9d3
+VL  - 1
+IS  - 1
+SP  - 229
+EP  - 232
+PB  - Open Knowledge
+UR  - https://ideas.repec.org/a/das/njaigs/v1y2024i1p229-232id229.html
+L1  - files/3255/Enhanced utility-driven data anonymization Leveraging AI and machine learning for sensitive data privacy.pdf
+L1  - files/3188/Spanish - Enhanced utility-driven data anonymization_ Leveraging AI and machine learning for sensitive data privacy.pdf
+ER  - 
+
+TY  - CONF
+TI  - Evaluating NER Approaches to Support Qualitative Educational Data Anonymization in the Greek Language: A Comparative Study
+AU  - Karousos, Nikos
+AU  - Vorvilas, George
+AU  - Pantazi, Despoina
+AU  - Verykios, Vassilios S.
+AB  - The present research focus on the use of Named Entity Recognition (NER) for the anonymization of qualitative educational data in Greek. More specifically, it investigates the effectiveness of NER models for the Greek language in identifying sensitive information, such as tutor names, within open-ended student responses collected from course evaluation surveys at the Hellenic Open University (HOU). Five different NER models were examined, both individually and in combinations, to determine their performance in identifying proper names. The findings show that while all models demonstrate high precision and recall for non-entity classes, however significant differences are found in their ability to identify named entities. The Toolkit model is the best performing model, achieving high recall and precision, with some combinations of NER models improving recall but resulting in lower precision. The findings underscore the criticality of choosing appropriate NER models, especially in cases that involve category imbalance, and presents several trade-offs between precision and recall that one should consider in NER and anonymization tasks.
+C3  - 2025 16th International Conference on Information, Intelligence, Systems & Applications (IISA)
+DA  - 2025///
+PY  - 2025
+DO  - 10.14279/depositonce-26056
+SP  - 1
+EP  - 8
+PB  - IEEE
+SN  - 979-8-3315-5636-5
+UR  - https://doi.org/10.1109/IISA66859.2025.11311218
+L1  - files/3251/Evaluating NER Approaches to Support Qualitative Educational Data Anonymization in the Greek Language A Comparative Study.pdf
+L1  - files/3185/Spanish - Evaluating NER Approaches to Support Qualitative Educational Data Anonymization in the Greek Language_ A Comparative Study.pdf
+ER  - 
+
+TY  - THES
+TI  - Enhancing Social Media User Privacy: Applying Machine Learning-Based Anonymization and Pseudonymization Techniques
+AU  - Alicea, Miguel Angel Acosta
+AB  - The accelerating collection and monetization of personal data on social-media and ecommerce platforms has intensified the tension between user privacy and the business value of fine-grained analytics. This study proposes and empirically validates a layered, machine-learning-driven framework that integrates high-recall Named Entity Recognition (SpaCy NER), cryptographically salted pseudonymization, and context-aware kanonymity to protect sensitive information while preserving analytical utility for targeted advertising. Two representative datasets were employed: (i) a 302 k-record retail-transactions corpus combining structured and free-text fields, and (ii) a 1 k-record ad-click dataset capturing user-engagement signals. After a 70/30 train–test split and domain-specific preprocessing, the SpaCy model achieved 0.96 precision, 0.94 recall, and a 0.95 F1 score in detecting personally identifiable information (PII), outperforming rule-based baselines. Tokenization plus SHA-256 hashing lowered empirical re-identification risk by ≈ 90 % (retail) and 88 % (ad-click) while retaining ≥ 94 % of statistical fidelity. Subsequent kanonymity (k = 5) with hierarchical generalization and selective suppression drove total risk reduction to 90 % and 88 %, respectively, with Aggregate Data Accuracy (ADA) of 95 % and 94 %. Predictive performance dropped by only 4 %–7 % (AUC/F1), confirming that strong privacy need not cripple marketing models. The work contributes: (1) a reproducible privacy–utility frontier across heterogeneous data scales; (2) a modular architecture that can be extended with differential privacy or post-quantum hashes; and (3) an interpretable dual-metric dashboard (Aggregate Risk Reduction vs. Aggregate Data Accuracy) that bridges legal requirements and practitioner VIII needs. The findings demonstrate that combining modern NLP with classical anonymization delivers regulator-ready protection, mitigates user-privacy fatigue, and sustains the commercial viability of data-driven personalization.
+DA  - 2025///
+PY  - 2025
+PB  - The George Washington University
+SN  - 9798290962634
+UR  - https://www.proquest.com/openview/4d6c6e6d8e25afd57b2d4dc3c2ae6c11/1?pq-origsite=gscholar&cbl=18750&diss=y
+L1  - files/3254/Enhancing Social Media User Privacy Applying Machine Learning-Based Anonymization and Pseudonymization Techniques.pdf
+L1  - files/3187/Spanish - Enhancing Social Media User Privacy_ Applying Machine Learning-Based Anonymization and Pseudonymization Techniques.pdf
+ER  - 
+
+TY  - THES
+TI  - Enabling Data Privacy Through Anonymization in Centralized and Distributed Environments to Securely Share Network Trace & Healthcare Data
+AU  - Xenakis, Antonios
+AB  - Privacy is the right to control sensitive information and protect it from unauthorized access or disclosure. Anonymization ensures privacy by removing or altering sensitive data, making it difficult to uncover the original information. This dissertation investigates anonymization techniques in both centralized and distributed environments and emphasizes on preserving the privacy of data in two different application domains, namely network trace data, and healthcare data. Organizations collect vast amounts of network trace data for purposes such as network optimization and user behavior analysis but are often hesitant to share this data due to privacy concerns and proprietary information. Existing anonymization tools have significant shortcomings: they lack provable protection and rely heavily on parameter settings without offering adequate guidance. This dissertation proposes a self-adaptive and secure approach for sharing network trace data in order to maintain privacy by removing or obfuscating sensitive information. Additionally, we investigate network trace data anonymization in distributed environments. Organizations often rely on integrating data from multiple sites, presenting challenges in anonymization due to the required communication. This dissertation introduces two new methods for cluster-based distributed anonymization: one based on distributed coordinated anonymization and the other on top-down distributed anonymization. These methods enable each site to anonymize its data in a coordinated manner, allowing the merged anonymized data to be centrally analyzed. Finally, this dissertation examines anonymization and integration of healthcare data. Anonymizing healthcare data is essential for protecting privacy, requiring the removal of personal identifiers while ensuring accurate integration and alignment of distributed patient information. In order to address the anonymization and integration challenge of distributed healthcare data, we introduce a novel approach to anonymize distributed data with limited communication, followed by an integration process for subsequent analysis. This approach ensures consistency across sources so that anonymized data can be directly integrated without expensive procedures. A hash-function generator is used to create consistent noise based on a locally generated seed, which also serves as a unique identifier for data integration. Our approaches overcome these limitations by providing provable protection and automatically optimizing parameter settings. The proposed solutions support differential privacy, k-anonymity and random response. Experimental evaluations demonstrate that the proposed techniques ensure privacy through anonymization, maintain data utility, and enable efficient integration of distributed anonymized data with minimal computational overhead.
+DA  - 2024///
+PY  - 2024
+DO  - 10.1145/3617181
+PB  - University of Maryland, Baltimore County
+SN  - 979-8-3468-6492-9
+UR  - https://www.proquest.com/openview/862693adfc64afa0fd4d0bf4b1551f67/1?pq-origsite=gscholar&cbl=18750&diss=y
+L1  - files/3256/Enabling Data Privacy Through Anonymization in Centralized and Distributed Environments to Securely Share Network Trace & Healthcare Data.pdf
+L1  - files/3189/Spanish - Enabling Data Privacy Through Anonymization in Centralized and Distributed Environments to Securely Share Network Trace & Healthcare Data.pdf
+ER  - 
+

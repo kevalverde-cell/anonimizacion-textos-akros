@@ -1,0 +1,27 @@
+### Antecedentes
+
+- Fernando reportó el 21 de septiembre de 2026 que el EQ-028 se apagaba solo (falla de encendido intermitente). Sofía Delgado diagnosticó el 21 y el 22 el equipo ingresó a mantenimiento.
+- Se presta el EQ-041 en préstamo para evitar la interrupción del trabajo de Fernando Acosta Véliz.
+- El día del reporte, se cumplió con el cronograma previsto según [PLA-03].
+
+### Actuaciones
+
+| Fecha | Persona | Acción |
+| --- | --- | --- |
+| 21 sep | Sofía Delgado Núñez | Diagnóstico de falla de encendido intermitente. |
+| 22 sep | Diego Romero Silva (Pasante) y Sofía Delgado Núñez | Ingreso a mantenimiento del EQ-028. |
+| 25 sep | Diego Romero Silva (Pasante) y Sofía Delgado Núñez | Pruebas de funcionamiento, revisión de la fuente de poder y ventilación, limpieza interna y actualización del sistema. |
+
+### Resultados
+
+- Se completaron las pruebas de funcionamiento sin incidentes.
+- El equipo EQ-028 se devolvió a su propietario.
+- Se entregó el EQ-041 al pasante Diego Romero Silva.
+
+### Limitaciones
+
+- No se presentaron problemas técnicos durante el mantenimiento ni las pruebas de funcionamiento.
+
+### Conclusiones
+
+El mantenimiento del equipo EQ-028 se realizó con éxito y no se presentaron inconvenientes. La continuidad del trabajo de Fernando Acosta Véliz fue garantizada a través del préstamo del equipo EQ-041.

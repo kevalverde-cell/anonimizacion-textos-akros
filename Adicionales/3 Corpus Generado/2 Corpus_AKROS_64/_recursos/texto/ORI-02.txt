@@ -1,0 +1,57 @@
+### 2.1 Objetivo
+
+El objetivo del Plan de Capacitación en Protección de Información es proporcionar a los participantes conocimientos básicos sobre la importancia de la protección de información y cómo utilizar herramientas de Inteligencia Artificial (IA) de manera segura.
+
+### 2.2 Conceptos
+
+#### 2.2.1 Qué es información sensible
+
+La información sensible se refiere a datos personales, financieros o confidenciales que pueden ser utilizados para comprometer la seguridad de individuos o organizaciones. Ejemplos de información sensible incluyen:
+
+- Números de identificación personal (cédula, pasaporte)
+- Información financiera (saldo bancario, tarjetas de crédito)
+- Datos médicos y de salud
+- Información de contacto personal
+
+#### 2.2.2 Buenas prácticas de contraseñas y correo
+
+Las buenas prácticas para contraseñas incluyen:
+
+- Utilizar contraseñas únicas y complejas
+- Evitar utilizar palabras o frases comunes
+- No compartir contraseñas con terceros
+- Utilizar autenticación de dos factores
+
+Para el correo electrónico, se recomienda:
+
+- Utilizar un servidor de correo seguro
+- No enviar información sensible por correo electrónico
+- Utilizar encriptación para proteger mensajes sensibles
+
+#### 2.2.3 Qué no pegar en una herramienta de IA (datos personales, datos de nómina, credenciales)
+
+No se deben compartir los siguientes tipos de datos en las herramientas de Inteligencia Artificial:
+
+- Datos personales
+- Números de identificación personal
+- Credenciales de acceso
+- Información financiera
+
+Estos datos pueden comprometer la seguridad y privacidad de individuos o organizaciones.
+
+#### 2.2.4 Ejemplos cotidianos
+
+Ejemplos cotidianos de cómo se puede comprometer la seguridad de información incluyen:
+
+- Utilizar la misma contraseña para múltiples cuentas
+- Dejar dispositivos electrónicos sin cerrar
+- No utilizar software de actualización de seguridad actualizado
+
+#### 2.2.5 Recomendaciones
+
+Se recomienda:
+
+- Realizar auditorías de seguridad regularmente
+- Implementar políticas de seguridad claras y concisas
+- Capacitar a los empleados sobre protección de información
+- Utilizar herramientas de IA seguras y actualizadas

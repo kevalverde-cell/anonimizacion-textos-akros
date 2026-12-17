@@ -1,0 +1,66 @@
+## 2. Objetivo
+El Manual de Gestión de Talento Humano de AKROS tiene como objetivo proporcionar una guía clara y concisa para la implementación de políticas y procedimientos en materia de selección, capacitación, novedades de personal y gestión de vacaciones, con el fin de garantizar un ambiente laboral eficiente y productivo.
+
+Al utilizar este manual, se logra una mayor coherencia y consistencia en la aplicación de las políticas, lo que contribuye a mejorar la calidad del servicio y aumentar la satisfacción de los empleados. Además, proporciona una base sólida para tomar decisiones informadas sobre la gestión del talento humano, lo que permite a AKROS aprovechar al máximo sus recursos humanos y alcanzar sus objetivos de crecimiento y desarrollo.
+
+## 3. Alcance
+El Manual de Gestión de Talento Humano de AKROS tiene como objetivo proporcionar una guía clara y concisa para la gestión del personal en todas las áreas de la empresa, cubriendo desde la selección de candidatos hasta la revisión de requisitos de nomina. Los procesos cubiertos incluyen:
+
+- Selección y contratación de personal en todas las áreas de TI, TH, Logística, Comercial y Finanzas.
+- Revisión y actualización de los requisitos de nomina para cada cargo y posición vacante.
+- Gestión de la novedad de personal, incluyendo cambios en la estructura organizacional, movimientos de personal y renuncias.
+- Planificación y coordinación de vacaciones y permisos laborales para todos los empleados.
+- Capacitación y desarrollo del personal a través de programas de capacitación internos y externos.
+
+En cuanto a las áreas que quedan fuera del alcance de este manual, se consideran procesos específicos de cada departamento o área de la empresa, como por ejemplo:
+- Procesos de compra y pago en Logística.
+- Desarrollo y implementación de tecnologías en TI.
+- Asesoramiento jurídico y consultoría legal para las áreas de TI y Finanzas.
+
+## 4. Definiciones
+- Candidato: persona que se postula para un puesto vacante en la empresa.
+- Contratación: proceso de selección y firma de contrato laboral con un nuevo empleado.
+- Requisito: característica o condición necesaria para un puesto vacante.
+- Revisión de candidatos: evaluación detallada de los antecedentes, habilidades y experiencia de los postulantes.
+- Vacaciones: período de descanso remunerado que se concede a los empleados según la legislación laboral aplicable.
+- Capacitación: formación o educación adicional proporcionada a los empleados para mejorar sus habilidades y conocimientos en su puesto de trabajo.
+- Nómina: lista de salarios y beneficios de los empleados.
+- Revisión de nómina: proceso de actualización y verificación de la información de salarios y beneficios de los empleados.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita a los empleados que presenten su solicitud de vacante en la plataforma de gestión de personal, indicando la posición que buscan y los requisitos mínimos para la misma.
+
+2. El Generalista de TH revisa la solicitud y verifica si el candidato cumple con los requisitos mínimos establecidos para la posición.
+
+3. Se procede a la creación del perfil del candidato en la plataforma, donde se almacena la información proporcionada por el solicitante.
+
+4. El Jefa de TH y el Generalista de TH revisan juntos el perfil del candidato y determinan si se debe realizar una entrevista con el solicitante.
+
+5. Se solicita a las áreas involucradas (TH, TI, Logística) que proporcionen información sobre la vacante y los requisitos para su llenado.
+
+6. El Analista de Nómina verifica la disponibilidad del cargo en la nómina actualizada y determina si se puede asignar el puesto al solicitante.
+
+7. Se procede a la creación del contrato laboral del candidato, donde se detallan las condiciones de trabajo y los beneficios correspondientes.
+
+[IMAGEN: captura_rrhh]
+
+## 7. Autorizaciones y excepciones
+El procedimiento de gestión del Talento Humano requiere varias autorizaciones para garantizar la transparencia y legalidad en las decisiones tomadas. Estas autorizaciones se otorgan por parte de los siguientes cargos:
+
+- El Gerente de TH
+- La Jefa de TH
+
+Estas autorizaciones son necesarias para realizar diversas acciones, como la selección de personal, la revisión de requisitos de candidatos y la aprobación de novedades en el personal. Se requieren las siguientes autorizaciones:
+
+| Autorización | Descripción |
+| --- | --- |
+| Aprobación de selección | Se requiere para aprobar la selección de un nuevo empleado, incluyendo la revisión de requisitos y la aprobación del contrato laboral. |
+| Revisión de novedades | Se requiere para revisar y aprobar las novedades en el personal, incluyendo cambios en la categoría salarial o la jubilación. |
+| Aprobación de vacaciones | Se requiere para aprobar las vacaciones del personal, incluyendo la planificación y coordinación con los departamentos relevantes. |
+
+Se admiten excepciones en casos de emergencia o imprevistos, como la ausencia del titular de un departamento por motivos médicos graves o la necesidad de reemplazar a un empleado que no puede trabajar debido a una situación familiar urgente. En estos casos, se documenta la razón y se solicita el visto previo del Gerente de TH o de la Jefa de TH.
+
+En caso de que se requiera una excepción, se debe presentar una solicitud con los detalles de la situación y las razones por las que se necesita la autorización. La solicitud debe ser firmada por el responsable del departamento afectado y presentada ante el Gerente de TH o la Jefa de TH para su consideración y aprobación.

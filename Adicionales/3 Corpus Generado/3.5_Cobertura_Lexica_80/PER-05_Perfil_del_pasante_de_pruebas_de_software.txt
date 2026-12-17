@@ -1,0 +1,44 @@
+PERFIL DEL PASANTE DE PRUEBAS DE SOFTWARE
+=========================================
+Código: PER-05
+Fecha: 4 de agosto de 2026
+Elaborado por: Valeria Paredes León, Jefa de TH
+Vacante: VAC-05
+Área: TI
+Supervisor: Paula Benítez Mora, Especialista en Automatización
+Estado: Vigente
+
+
+OBJETIVO DEL PUESTO
+Reforzar el soporte de TI, la gestión documental de TH y las automatizaciones de TI con apoyo de pasantes supervisados.
+
+FUNCIONES
+  - Diseñar y ejecutar casos de prueba sencillos sobre aplicaciones internas.
+  - Documentar los errores encontrados con los pasos para reproducirlos.
+  - Verificar las correcciones.
+  - Registrar las evidencias de cada prueba.
+
+FORMACIÓN Y CONOCIMIENTOS
+  - Estudiante de Sistemas, Software o afín, desde quinto semestre.
+  - Nociones de pruebas de software; documentación de errores; hojas de cálculo; Windows.
+  - No se exige experiencia laboral; cuenta la experiencia académica.
+
+HORARIO
+Día | Hora de inicio | Hora de fin
+Lunes a viernes | 09:00 | 13:00
+
+
+SUPERVISIÓN
+  - Supervisado por Paula Benítez Mora, Especialista en Automatización.
+  - Revisa y aprobación de los pasos y correcciones realizadas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Elabora (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Supervisor (firma simulada)
+

@@ -1,0 +1,32 @@
+## Perfil
+
+- Nacionalidad: Ecuadoriana
+- Edad: [edad no disponible]
+- Dirección: [dirección no disponible]
+- Teléfono: [teléfono no disponible]
+
+## Formación académica
+
+Estudios en curso:
+- Carrera de Sistemas, Universidad Ficticia del Pacífico (Sexto semestre)
+
+## Experiencia académica
+
+Programación y automatización:
+- Desarrollo de scripts en Python para tareas repetitivas
+- Proyecto de curso que automatiza la generación de reportes
+
+## Experiencia laboral
+
+No registra experiencia laboral formal.
+
+## Conocimientos
+
+- Lenguajes de programación: Python
+- Lógica de programación
+- Manejo de archivos CSV
+- Control de versiones básico
+
+## Disponibilidad
+
+Disponible para trabajar desde el 09 de agosto de 2026.

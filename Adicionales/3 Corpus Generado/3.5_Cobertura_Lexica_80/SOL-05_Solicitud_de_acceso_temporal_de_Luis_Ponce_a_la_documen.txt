@@ -1,0 +1,60 @@
+SOLICITUD DE ACCESO TEMPORAL DE LUIS PONCE A LA DOCUMENTACIÓN DE CAPACITACIÓN
+=============================================================================
+Código: SOL-05
+Fecha: 18 de septiembre de 2026
+Solicitante: Camila Vera Ríos, Generalista de TH
+Destinatario: Andrés Molina Castro, Gerente de TI
+Colaborador: Luis Ponce Arias, Pasante de gestión documental de TH
+Objeto: Acceso temporal a la carpeta de organización de la capacitación del 24 de septiembre de 2026
+Vigencia: Del 21 al 25 de septiembre de 2026; vence a las 13:00 del 25 de septiembre
+Confirmación de necesidad: Valeria Paredes León, 18 de septiembre de 2026
+Aprobación: Aprobada el 18 de septiembre de 2026 por Andrés Molina Castro
+Estado: Aprobada
+
+
+ALCANCE DEL ACCESO
+Elemento | Detalle
+Recurso | Carpeta de organización de la capacitación (documentos autorizados)
+Tipo de permiso | Lectura y edición de los documentos de esa carpeta, sin privilegios de administración
+Vigencia | 21 al 25 de septiembre de 2026; vence a las 13:00 del 25 de septiembre
+Excluido | Expedientes laborales completos, información de nómina y privilegios de administración
+Permisos habituales | Se conservan sin cambios
+Retiro | TI retira el acceso temporal al vencimiento y lo confirma por correo a TH
+
+
+SOLICITUD DE ACCESO TEMPORAL DE LUIS PONCE A LA DOCUMENTACIÓN DE CAPACITACIÓN
+
+OBJETIVO
+Se solicita el acceso temporal de Luis Ponce a la documentación de capacitación, con el fin de apoyar en la organización de la misma.
+
+JUSTIFICACIÓN
+La capacitación del 24 de septiembre de 2026 está prevista para ser llevada a cabo por los tres pasantes, incluyendo al propio Luis Ponce. Para garantizar su participación activa y eficiente en el proceso, se requiere acceso a la documentación relacionada con la capacitación. Este acceso estará limitado solo a la carpeta de organización de la capacitación, sin incluir expedientes laborales completos o información de nómina.
+
+ALCANCE
+  - El acceso rige del 21 al 25 de septiembre de 2026 y vence el 25 de septiembre a las 13:00.
+  - Solo se accederá a la carpeta de organización de la capacitación; no incluye expedientes laborales completos, información de nómina ni privilegios de administración.
+  - Sus permisos habituales no cambian.
+
+PROCEDIMIENTOS
+Se procede a utilizar los procedimientos MAN-04 y MAN-05 para el manejo de la documentación relacionada con la capacitación.
+
+AUTORIZACIÓN
+La solicitud ha sido aprobada por Camila Vera Ríos, supervisora de Luis Ponce, el mismo día en que se presentó. Andrés Molina Castro, Gerente de TI, autoriza el acceso temporal.
+
+VENCIMIENTO
+El acceso temporal vence el 25 de septiembre a las 13:00.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Solicita (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Confirma la necesidad (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+

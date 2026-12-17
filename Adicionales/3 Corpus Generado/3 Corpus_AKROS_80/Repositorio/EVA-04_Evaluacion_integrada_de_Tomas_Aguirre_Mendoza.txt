@@ -1,0 +1,64 @@
+EVALUACIÓN INTEGRADA DE TOMÁS AGUIRRE MENDOZA
+=============================================
+Código: EVA-04
+Fecha: 11 de agosto de 2026
+Evaluado: Tomás Aguirre Mendoza
+Fecha y hora: 11 de agosto de 2026, 10:30
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización); Esteban Andrade Solís (infraestructura)
+Vacantes consideradas: VAC-01, VAC-02, VAC-03 y VAC-04
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 78/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 66/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 70/100
+Infraestructura | redes, inventario y configuración de infraestructura | Esteban Andrade Solís | 92/100
+
+
+EVALUACIÓN INTEGRADA DE TOMÁS AGUIRRE MENDOZA - ENTREVISTA Y RESULTADOS POR ÁMBITO
+
+ENTREVISTA
+  - Presentación: La entrevista se llevó a cabo en la sala de reuniones del departamento de TI, presidida por Esteban Andrade Solís. Tomás Aguirre Mendoza presentó su CV y se identificó como estudiante de sexto semestre de la carrera de Redes del Instituto Universitario Ficticio de la Sierra.
+  - Preguntas: Se le hicieron preguntas sobre su experiencia laboral y académica, así como sobre sus conocimientos en redes. Tomás Aguirre Mendoza mencionó que no tiene experiencia laboral formal, pero ha participado en prácticas de configuración de equipos de red en el laboratorio.
+  - Respuestas: Las respuestas de Tomás Aguirre Mendoza fueron generalmente satisfactorias, aunque se destacó la necesidad de profundizar en algunas áreas. Esteban Andrade Solís y Camila Vera Ríos mostraron interés en su capacidad para aprender y adaptarse a nuevas situaciones.
+
+EVIDENCIAS DE LAS PRUEBAS
+Ámbito | Puntaje
+Soporte | 78/100
+Gestión documental | 66/100
+Automatización | 70/100
+Infraestructura | 92/100
+
+Se incluyen los resultados de las pruebas realizadas previamente a la entrevista.
+
+OBSERVACIONES
+  - Fortalezas: Se destacó la capacidad de Tomás Aguirre Mendoza para aprender y adaptarse rápidamente. Su conocimiento en infraestructura también se mostró excepcional.
+  - Debilidades: La falta de experiencia laboral formal fue mencionada como una debilidad, aunque se enfatizó su capacidad para aprender y crecer en el puesto.
+  - Perfil: El perfil de Tomás Aguirre Mendoza se ajusta a las necesidades del departamento de TI. Su experiencia académica y sus conocimientos en redes lo convierten en un candidato potencial.
+Firma:
+[Nombre del evaluador]
+[Fecha]
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (infraestructura) (firma simulada)
+
+  ______________________________
+  Tomás Aguirre Mendoza
+  Pasante de infraestructura de TI - Evaluado (firma simulada)
+

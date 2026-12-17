@@ -1,0 +1,27 @@
+### Evaluación Integrada de Mariana López Cárdenas (Evaluación)
+
+#### Entrevista
+
+Se procede a la entrevista con Mariana López Cárdenas, pasante para las vacantes de automatización en TI, gestión documental en TH y soporte en TI. La entrevista se llevó a cabo el 11 de agosto de 2026.
+
+Durante la entrevista, se abordaron los siguientes temas:
+
+*   Mariana expresó su interés por la vacante de automatización en TI debido a sus conocimientos previos en programación y lógica.
+*   Se discutió su experiencia como pasante en soporte y gestión documental, destacando las habilidades que adquirió durante su pasantía.
+
+#### Evidencias de las pruebas
+
+| Ámbito | Puntaje |
+| :----- | :------ |
+| Soporte | 80/100 |
+| Gestión Documental | 72/100 |
+| Automatización | 65/100 |
+
+Mariana obtuvo puntajes destacados en el soporte, demostrando su capacidad para resolver problemas técnicos de manera eficiente. En gestión documental, mostró habilidades organizativas y una buena comprensión del manejo de archivos. Sin embargo, en automatización, tuvo dificultades para resolver algunos ejercicios.
+
+#### Observaciones
+
+Se quedan pendientes algunas observaciones sobre el rendimiento de Mariana durante las pruebas, específicamente en la automatización. Se sugiere que se le brinde oportunidad adicional para practicar y mejorar sus habilidades en este área.
+
+Firma:
+\[Firma del evaluador]

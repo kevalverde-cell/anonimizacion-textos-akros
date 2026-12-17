@@ -1,0 +1,17 @@
+### Fundamento de la decisión
+
+La selección del pasante de soporte se basa en las evaluaciones realizadas a los tres candidatos que participaron en el proceso. Según las puntuaciones obtenidas, Mariana López Cárdenas obtuvo un puntaje superior al resto de los candidatos.
+
+Mariana López Cárdenas destacó por su alto puntaje en la evaluación de soporte, con un resultado del 80/100, lo que le permitió superar a sus compañeros de trabajo. Además, su rendimiento en la evaluación de gestión documental fue sólido, aunque no alcanzó el nivel más alto, lo cual no afectó su selección.
+
+Por otro lado, los resultados de Natalia Freire Soto y Luis Ponce Arias fueron menos destacados, con puntajes inferiores a los de Mariana López Cárdenas. Aunque ambos candidatos mostraron habilidades en áreas específicas, su conjunto de puntajes no alcanzó el nivel requerido para su selección.
+
+### Análisis por área
+
+| Candidato | Soporte | Gestión Documental | Automatización |
+|----------|---------|-------------------|---------------|
+| Mariana López Cárdenas | 80/100 | 72/100 | 65/100 |
+| Natalia Freire Soto | 68/100 | 85/100 | 60/100 |
+| Luis Ponce Arias | 75/100 | 70/100 | 90/100 |
+
+En resumen, la selección de Mariana López Cárdenas se basa en su alto puntaje en soporte y su rendimiento sólido en gestión documental. Aunque otros candidatos mostraron habilidades en áreas específicas, su conjunto de puntajes no alcanzó el nivel requerido para su selección.

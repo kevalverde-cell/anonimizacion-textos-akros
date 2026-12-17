@@ -1,0 +1,68 @@
+## 2. Objetivo
+El objetivo del Manual de Coordinación TH–TI es proporcionar una guía clara y concisa para la implementación de la coordinación entre el departamento de Talento Humano (TH) y el departamento de Tecnologías de la Información (TI), en relación con la incorporación y desvinculación de personal. A través de este manual, se busca lograr una mayor eficiencia y coherencia en las operaciones de gestión del talento humano y la tecnología.
+
+El Manual de Coordinación TH–TI brinda beneficios significativos a AKROS, permitiendo una mejor coordinación entre los departamentos, lo que resulta en una mayor precisión y calidad en la gestión de cuentas, accesos y equipos. Esto se traduce en una reducción de errores y conflictos, así como en un aumento de la productividad y eficiencia en la gestión del talento humano y la tecnología. Además, este manual facilita la implementación de procesos y procedimientos estándar, lo que permite a AKROS mantenerse competitiva en el mercado y alcanzar sus objetivos de crecimiento y desarrollo.
+
+## 3. Alcance
+La coordinación entre Talento Humano (TH) y Tecnologías de la Información (TI) se enfoca en la incorporación y desvinculación del personal en cuanto a cuentas, accesos y equipos. Este manual cubre los siguientes procesos:
+
+*   Incorporación de personal: se procede a la creación de cuentas y accesos para nuevos empleados, así como la asignación de equipos necesarios para su desempeño.
+*   Desvinculación del personal: se solicita la cancelación de cuentas y accesos cuando el empleado deja la empresa, y se procede a la devolución de los equipos correspondientes.
+
+Se quedan fuera de este alcance las siguientes áreas:
+
+*   Procesos de contratación y selección de personal.
+*   Gestión de la seguridad de la información y protección de datos.
+*   Mantenimiento y actualización del software utilizado por TI.
+
+## 4. Definiciones
+- Cuentas: Se refiere a las áreas de responsabilidad de un empleado dentro de la empresa, incluyendo los accesos y permisos necesarios para realizar tareas específicas.
+
+- Accesos: Son las autorizaciones concedidas a empleados o contratistas para acceder a sistemas, aplicaciones o información confidencial de la empresa.
+
+- Equipo: Se refiere a los dispositivos y herramientas tecnológicas utilizadas por los empleados para realizar sus tareas diarias.
+
+- Incorporación: Proceso mediante el cual un nuevo empleado se incorpora a la empresa, incluyendo la configuración de cuentas y accesos.
+
+- Desvinculación: Proceso mediante el cual un empleado deja de trabajar en la empresa, incluyendo la eliminación de cuentas y accesos.
+
+- Tecnologías de la Información (TI): Se refiere a las herramientas y sistemas tecnológicos utilizados por la empresa para realizar sus operaciones diarias.
+
+- Talento Humano (TH): Se refiere al departamento responsable de la gestión del personal y la gestión de los recursos humanos dentro de la empresa.
+
+- Contrato: Documento que establece las condiciones y términos de trabajo entre la empresa y el empleado o contratista.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita a la Jefa de TH que verifique si el personal en cuestión tiene un acceso válido en el sistema de TI y se procede a verificar los datos de cuenta del empleado en el registro de cuentas de AKROS.
+
+2. La Generalista de TH proporciona información sobre las necesidades técnicas del empleado, incluyendo el tipo de equipo requerido y la configuración de seguridad adecuada, y se procede a crear un plan de equipamiento para el personal.
+
+3. El Gerente de TI analiza el plan de equipamiento creado por la Generalista de TH y se asegura de que cumpla con los estándares de seguridad de AKROS, y se procede a asignar recursos técnicos según sea necesario.
+
+4. La Jefa de TH revisa el plan de equipamiento y se asegura de que coincida con las necesidades del empleado, y se procede a aprobar el plan para su implementación.
+
+5. El Especialista de TI responsable de la implementación del plan de equipamiento proporciona soporte técnico al personal durante la configuración de sus cuentas y equipos, y se procede a verificar que todo esté funcionando correctamente en el registro de cuentas de AKROS.
+
+6. Se verifica que el empleado tenga acceso a los sistemas necesarios para realizar su trabajo y se procede a actualizar los registros de cuenta para reflejar la nueva configuración.
+
+7. El Pasante de TI se supervisa durante toda la proceso para garantizar que comprenda las tareas asignadas, y se procede a verificar que todo esté funcionando correctamente en el registro de cuentas de AKROS.
+
+8. Se documenta el resultado del proceso en el registro de cuentas de AKROS y se procede a archivar los documentos relevantes.
+
+[IMAGEN: diagrama_flujo]
+
+## 7. Autorizaciones y excepciones
+- Se solicita la autorización para incorporar o desvincular personal en relación con cuentas, accesos y equipos, mediante la presentación de un requerimiento por escrito, firmado por el interesado o su representante legal.
+
+Se procede a emitir la autorización correspondiente cuando se cumplan los requisitos establecidos en el Manual. La autorización debe ser firmada por cualquiera de los siguientes cargos: Gerente de TH, Jefa de TH, Generalista de TH, Gerente de TI o Especialista de TI.
+
+Se admiten las siguientes excepciones:
+
+- Accesos temporales para realizar tareas de emergencia.
+- Uso de equipos prestados por terceros.
+- Cambios en la configuración de cuentas y accesos con el consentimiento del interesado.
+
+En estos casos, se documenta la solicitud y la autorización correspondiente, incluyendo la fecha y hora de solicitud, la fecha y hora de aprobación, y una descripción detallada de las excepciones admitidas.

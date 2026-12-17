@@ -1,0 +1,10 @@
+### Problema
+El equipo EQ-028 se apaga solo.
+
+### Acciones realizadas
+21 sep | Mateo Cabrera Flores registra el ticket TIC-01.
+22 sep | Sofía Delgado Núñez diagnostica falla de encendido intermitente y decide mantenimiento. Se presta el equipo EQ-041 (ACT-02) y se pasa a mantenimiento.
+25 sep | Sofía Delgado Núñez termina el mantenimiento, pruebas superadas. Se devuelve el equipo EQ-041 y se entrega el equipo EQ-028.
+
+### Resolución
+El problema del equipo EQ-028 ha sido resuelto mediante mantenimiento.

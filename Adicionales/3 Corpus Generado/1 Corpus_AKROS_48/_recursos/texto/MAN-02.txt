@@ -1,0 +1,62 @@
+## 2. Objetivo
+El objetivo del Manual de atención de TI de AKROS es proporcionar una guía clara y concisa para la atención de tickets, diagnóstico, mantenimiento, gestión de equipos y accesos en las áreas de Tecnologías de la Información (TI) y Talento Humano (TH). Este manual busca garantizar que los profesionales de TI y TH puedan realizar sus tareas de manera eficiente y efectiva, lo que contribuye a mejorar la calidad del servicio y reducir el tiempo de respuesta a los problemas.
+
+El Manual de atención de TI de AKROS ofrece una estructura organizada para la gestión de tickets, diagnóstico y mantenimiento de sistemas y equipos. Al seguir las instrucciones y procedimientos establecidos en este manual, los profesionales de TI y TH pueden asegurarse de que se resuelven problemas de manera oportuna y eficiente, lo que beneficia a AKROS en términos de productividad, seguridad y calidad general. Además, el uso de este manual facilita la capacitación y el desarrollo continuo de los profesionales de TI y TH, lo que contribuye a mejorar la calidad del servicio y reducir la complejidad de las tareas.
+
+## 3. Alcance
+El manual de atención de TI de AKROS abarca las siguientes áreas:
+
+- Tecnologías de la Información (TI): Cubre la gestión, mantenimiento y diagnóstico de sistemas informáticos, redes y dispositivos.
+- Talento Humano (TH): Incluye la atención a tickets relacionados con el uso de tecnologías de la información por parte del personal de AKROS.
+
+El manual cubre los siguientes procesos:
+
+- Registro y seguimiento de tickets para solicitudes de ayuda o reparación de dispositivos.
+- Diagnóstico y solución de problemas informáticos.
+- Mantenimiento programado y preventivo de sistemas informáticos.
+- Gestión de equipos y accesos, incluyendo la configuración y actualización de permisos.
+
+Las siguientes áreas no están cubiertas por este manual:
+
+- Asesoramiento técnico para proyectos o planes de implementación de nuevas tecnologías.
+- Desarrollo de software o aplicaciones.
+- Seguridad informática avanzada (cifrado, autenticación, etc.).
+- Gestión de datos y bases de datos.
+- Capacitación en uso de tecnologías de la información para el personal de AKROS.
+
+## 4. Definiciones
+- Acceso: se refiere a la capacidad de una persona para acceder a un sistema, aplicación o recurso informático con credenciales válidas.
+- Automatización: es el proceso de implementar procesos y tareas automatizadas utilizando tecnologías como scripts, macros o herramientas de automatización.
+- Diagnóstico: implica la identificación y análisis de problemas técnicos para determinar su causa raíz y encontrar soluciones efectivas.
+- Equipo: se refiere a cualquier dispositivo informático, hardware o software utilizado en el funcionamiento de un sistema o aplicación.
+- Gestión de accesos: es el proceso de control y supervisión del acceso a sistemas, aplicaciones y recursos informáticos para garantizar la seguridad y privacidad de la información.
+- Mantenimiento: implica la realización de tareas periódicas para asegurar que los equipos y sistemas estén funcionando correctamente y sin interrupciones.
+- Pasante: se refiere a un estudiante o persona en formación que realiza prácticas o trabajo remoto bajo supervisión de un profesional capacitado.
+- Ticket: es una solicitud formal de ayuda o soporte técnico para resolver problemas o inquietudes relacionadas con sistemas, aplicaciones o hardware.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita un ticket de atención de TI desde cualquier dispositivo conectado a la red de AKROS.
+2. El Pasante de TI o el Especialista de TI con acceso a la plataforma de gestión de tickets verifica la existencia y prioridad del ticket, y procede a asignar un número de referencia y una fecha de creación en el registro de tickets.
+3. Se procede a diagnosticar el problema reportado por el usuario, utilizando herramientas de diagnóstico previamente autorizadas por el Especialista de TI o Gerente de TI.
+4. El Especialista de TI o Pasante de TI crea un plan de trabajo y asigna una fecha de inicio para la atención del ticket en el registro de tickets.
+5. Se procede a realizar las reparaciones o soluciones necesarias, utilizando equipos y herramientas previamente autorizadas por el Gerente de TI o Especialista de Automatización.
+6. El Pasante de TI o Especialista de TI actualiza el estado del ticket en el registro de tickets según el progreso realizado, y se procede a notificar al usuario sobre la solución implementada.
+7. Se genera un informe de seguimiento del ticket, que se almacena en el registro de tickets, y se procede a cerrar el ticket una vez que el usuario confirma que el problema ha sido resuelto.
+
+[IMAGEN: captura_tickets]
+
+## 7. Autorizaciones y excepciones
+- Autorizaciones y excepciones
+
+El procedimiento de registro y atención de tickets requiere varias autorizaciones para garantizar la seguridad y eficiencia del sistema. Se solicita la siguiente autorización:
+
+  - Autorización de acceso a la plataforma de gestión de tickets, emitida por el Gerente de TI.
+  - Autorización de modificación de configuración del equipo, emitida por el Especialista en Automatización.
+  - Autorización de uso de herramientas de diagnóstico, emitida por el Especialista de TI.
+
+Se procede a la solicitud de estas autorizaciones mediante un formulario electrónico, que se debe completar con los datos requeridos y firmar con la firma digital del solicitante. En caso de no tener acceso a una de las herramientas o configuración necesaria, se solicita la emisión de la autorización correspondiente.
+
+Se admiten excepciones en casos de emergencia o imprevistos que impidan el acceso a estas autorizaciones. En estos casos, se debe documentar la situación y obtener la aprobación del Gerente de TI para proceder con la atención del ticket. Se requiere un informe detallado sobre la causa del imprevisto y las medidas tomadas para solucionarlo.

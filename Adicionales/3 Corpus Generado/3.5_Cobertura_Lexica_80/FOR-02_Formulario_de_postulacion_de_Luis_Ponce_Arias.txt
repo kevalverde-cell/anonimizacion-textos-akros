@@ -1,0 +1,33 @@
+FORMULARIO DE POSTULACIÓN DE LUIS PONCE ARIAS
+=============================================
+Código: FOR-02
+Fecha: 6 de agosto de 2026
+Postulante: Luis Ponce Arias
+Fecha de postulación: 6 de agosto de 2026
+
+
+DATOS DE LA POSTULACIÓN
+Campo | Registro | Estado
+Nombre completo | Luis Ponce Arias | Registrado
+Correo de contacto | luis.ponce@correo-ficticio.example | Registrado
+Teléfono | 0990000002 | Registrado
+Formación en curso | Quinto semestre de la carrera de Sistemas, Instituto Universitario Ficticio Andino | Registrado
+VAC-01 - Pasante de soporte | Interés: sí | Registrado
+VAC-02 - Pasante de gestión documental | Interés: sí | Registrado
+VAC-03 - Pasante de automatización | Interés: sí | Registrado
+Disponibilidad | 09:00 a 13:00 | Registrado
+Experiencia laboral formal | - | No aplica
+Currículum adjunto | CV-02 | Registrado
+Cédula de identidad | Sin entregar a la fecha | Pendiente
+Referencia académica | Sin entregar a la fecha | Pendiente
+
+
+MOTIVACIÓN Y OBSERVACIONES
+Me interesa la oportunidad de trabajar en estas tres vacantes porque creo que mis habilidades académicas y experiencia pueden contribuir significativamente al equipo de AKROS. Estoy dispuesto a aprender y crecer en mi carrera, y creo que este paso es fundamental para lograrlo. Me gustaría destacar que estoy disponible para trabajar en horario flexibles, siempre que se ajuste a mis necesidades actuales.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Luis Ponce Arias
+  Pasante de gestión documental de TH - Postulante (firma simulada)
+

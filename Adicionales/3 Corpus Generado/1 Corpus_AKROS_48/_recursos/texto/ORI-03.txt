@@ -1,0 +1,26 @@
+### 2.1 Objetivo
+
+El objetivo de esta guía es proporcionar una guía clara y concisa para la reporte de incidentes relacionados con equipos y su uso, permitiendo a los usuarios de AKROS reportar fallas o problemas de manera eficiente y segura.
+
+### 2.2 Conceptos
+
+Para reportar un incidente, el usuario debe seguir los siguientes pasos:
+
+*   Identificar el equipo afectado y proporcionar su número de serie o código de identificación.
+*   Describir brevemente qué pasó con el equipo (por ejemplo, "no funciona" o "mostrará un error").
+*   Indicar la urgencia del incidente (si es necesario).
+*   Proporcionar cualquier información adicional relevante.
+
+### 2.3 Ejemplos
+
+| Categoría | Descripción |
+| :-------- | :---------- |
+| Equipo    | Número de serie o código de identificación |
+| Incidente | Breve descripción del problema (por ejemplo, "no funciona" o "mostrará un error") |
+| Urgencia  | Indicar si el incidente es urgente o no |
+
+### 2.4 Recomendaciones
+
+*   Siempre reportar un incidente a la mesa de ayuda de TI antes de intentar solucionarlo por cuenta propia.
+*   Proporcionar información precisa y completa para facilitar el diagnóstico y la solución del problema.
+*   Seguir las instrucciones proporcionadas por el equipo de TI para la solución o reparación del incidente.

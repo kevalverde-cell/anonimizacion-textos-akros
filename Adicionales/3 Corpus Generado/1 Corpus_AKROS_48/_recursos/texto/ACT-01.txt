@@ -1,0 +1,37 @@
+### Acta Conjunta de Entrega de Equipos
+
+#### Operación Realizada
+
+El día 17 de agosto de 2026, a las 10:00 horas, se llevó a cabo la entrega conjunta de los equipos EQ-017 (Mariana), EQ-018 (Luis) y EQ-019 (Natalia) a los pasantes Diego Romero Silva y Andrés Molina Castro. Según el plan de inducción, esta entrega estaba prevista para el mismo día y hora.
+
+#### Antecedentes
+
+Se resumen los siguientes antecedentes previos:
+
+| Documento | Fecha de Creación | Fecha de Aprobación |
+|-----------|-------------------|--------------------|
+| SOL-02   | 13 de agosto de 2026 | 14 de agosto de 2026 |
+
+#### Procedimiento
+
+Se siguió el procedimiento MAN-03 para la solicitud de accesos para nuevos pasantes. Cada responsable aprobó los accesos de su pasante y se dio la autorización final por parte del departamento de TI.
+
+#### Conformidad Simulada
+
+La entrega de los equipos se realizó conforme al plan previamente acordado, sin incidentes ni problemas significativos.
+
+#### Entrega de Equipos
+
+- Mariana (EQ-017): Diego Romero Silva
+- Luis (EQ-018): Andrés Molina Castro
+- Natalia (EQ-019): [No disponible]
+
+#### Firma del Gerente de TI y Pasante |
+
+Firma: _
+Nombre: Andrés Molina Castro
+Cargo: Gerente de TI
+
+Firma: _
+Nombre: Diego Romero Silva
+Cargo: Pasante de TI

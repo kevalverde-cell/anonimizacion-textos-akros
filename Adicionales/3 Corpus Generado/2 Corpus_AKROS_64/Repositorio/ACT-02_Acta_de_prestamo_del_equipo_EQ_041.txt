@@ -1,0 +1,53 @@
+ACTA DE PRÉSTAMO DEL EQUIPO EQ-041
+==================================
+Código: ACT-02
+Fecha: 22 de septiembre de 2026
+Entrega: Diego Romero Silva, Pasante de TI
+Recibe: Fernando Acosta Véliz, Analista de Finanzas
+Autoriza: Andrés Molina Castro, Gerente de TI
+Estado: Préstamo vigente
+
+
+RECURSO PRESTADO
+Equipo | Motivo | Devolución prevista
+EQ-041 | Mantenimiento del EQ-028 (TIC-01) | 25 de septiembre de 2026
+
+
+ACTA DE PRÉSTAMO DEL EQUIPO EQ-041 (ACTA)
+Fecha: 22 de septiembre de 2026
+Préstamo del equipo EQ-041
+Se procede a la concesión de un préstamo temporal del equipo EQ-041 al Analista de Finanzas, Fernando Acosta Véliz, en virtud del Plan del 21 de septiembre de 2026.
+Antecedentes
+Se ha realizado el reporte previsto el día anterior (PLA-03), con el objetivo de garantizar la continuidad de trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento y reparación del equipo EQ-028. Se solicita a Diego Romero Silva, Pasante de TI, que realice las reparaciones necesarias para minimizar las interrupciones en el trabajo.
+Objetivo
+El objetivo del Plan de Mantenimiento del Equipo EQ-028 es garantizar la continuidad de trabajo de Fernando Acosta Véliz mientras se realiza el mantenimiento y reparación del equipo, minimizando las interrupciones en su labor.
+Condiciones del préstamo
+Se solicita a Fernando Acosta Véliz que devuelva el equipo EQ-041 al 25 de septiembre de 2026. Se queda pendiente la confirmación de esta fecha por parte de Diego Romero Silva, Pasante de TI.
+
+TABLA DE CONCESIÓN DEL PRÉSTAMO
+Fecha | Descripción
+22 de septiembre de 2026 | Concesión del préstamo del equipo EQ-041 a Fernando Acosta Véliz.
+
+
+FIRMA APARTE
+
+NOVEDADES
+Sin novedades en la entrega.
+
+CONFORMIDAD (SIMULADA)
+Fernando Acosta manifiesta su conformidad con el préstamo. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Entrega (firma simulada)
+
+  ______________________________
+  Fernando Acosta Véliz
+  Analista de Finanzas - Recibe (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+

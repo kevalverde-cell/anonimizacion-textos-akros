@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Diagrama de flujo PRISMA 2020</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 32px;
+    background: white;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* Permite desplazamiento horizontal en pantallas pequeñas. */
+  .diagram-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    padding: 16px;
+  }
+
+  #prisma {
+    position: relative;
+    display: grid;
+
+    /* Etiquetas laterales, columna principal y columna derecha. */
+    grid-template-columns: 48px 430px 480px;
+
+    /* Encabezado e identificación, cribado y elegibilidad. */
+    grid-template-rows: 64px 240px 100px 100px 220px 140px;
+
+    column-gap: 90px;
+    row-gap: 40px;
+
+    width: max-content;
+    margin: 0 auto;
+    padding: 12px;
+    background: white;
+  }
+
+  .header {
+    grid-column: 2 / 4;
+    grid-row: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px 24px;
+    border-radius: 15px;
+    background: #ffc125;
+
+    font-size: 17px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #b7d3eb;
+    border-radius: 14px;
+
+    font-size: 15px;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+  }
+
+  .identification {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .screening {
+    grid-column: 1;
+    grid-row: 3 / 6;
+  }
+
+  .included {
+    grid-column: 1;
+    grid-row: 6;
+  }
+
+  .box {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+    padding: 20px 24px;
+
+    border: 1.4px solid #222;
+    background: white;
+
+    font-size: 16px;
+    line-height: 1.45;
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .box p {
+    margin: 0;
+  }
+
+  .box p + p {
+    margin-top: 12px;
+  }
+
+  #identified {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  #removed {
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  #screened {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  #excluded {
+    grid-column: 3;
+    grid-row: 3;
+  }
+
+  #sought {
+    grid-column: 2;
+    grid-row: 4;
+  }
+
+  #not-retrieved {
+    grid-column: 3;
+    grid-row: 4;
+  }
+
+  #assessed {
+    grid-column: 2;
+    grid-row: 5;
+    align-self: center;
+    min-height: 110px;
+  }
+
+  #reasons {
+    grid-column: 3;
+    grid-row: 5;
+    align-items: stretch;
+    font-size: 15px;
+  }
+
+  #reasons .reason-title {
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  #reasons ul {
+    margin: 0;
+    padding-left: 21px;
+    text-align: left;
+  }
+
+  #reasons li + li {
+    margin-top: 9px;
+  }
+
+  #included-studies {
+    grid-column: 2;
+    grid-row: 6;
+  }
+
+  #connections {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  @media print {
+    @page {
+      size: A3 portrait;
+      margin: 10mm;
+    }
+
+    body {
+      padding: 0;
+    }
+
+    .diagram-wrapper {
+      overflow: visible;
+      padding: 0;
+    }
+
+    #prisma {
+      margin: 0 auto;
+    }
+
+    .header,
+    .stage {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="diagram-wrapper">
+
+  <main id="prisma" aria-label="Diagrama de flujo PRISMA">
+
+    <svg id="connections" aria-hidden="true">
+      <defs>
+        <marker
+          id="arrow"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="7"
+          markerHeight="7"
+          orient="auto"
+        >
+          <path d="M 0 0 L 10 5 L 0 10 Z" fill="#222"></path>
+        </marker>
+      </defs>
+
+      <g id="arrows"></g>
+    </svg>
+
+    <header class="header">
+      Identificación de nuevos estudios mediante bases de datos y registros
+    </header>
+
+    <div class="stage identification">Identificación</div>
+    <div class="stage screening">Cribado</div>
+    <div class="stage included">Incluidos</div>
+
+    <section class="box" id="identified">
+      <p>
+        Registros identificados a partir de:<br>
+        Bases de datos (n = 5)<br>
+        Google Académico (n = 268)<br>
+        IEEE Xplore (n = 15)<br>
+        ScienceDirect (n = 13)<br>
+        Scopus (n = 43)<br>
+        Springer Nature (n = 9)<br>
+        Registros (n = 0)<br>
+        Total (n = 348)
+      </p>
+    </section>
+
+    <section class="box" id="removed">
+      <p>Registros eliminados antes del cribado:</p>
+      <p>
+        Duplicados (n = 57)<br>
+        Registros marcados como no elegibles por herramientas
+        de automatización (n = 0)<br>
+        Registros eliminados por otras razones (n = 0)
+      </p>
+    </section>
+
+    <section class="box" id="screened">
+      <p>Registros examinados<br>(n = 291)</p>
+    </section>
+
+    <section class="box" id="excluded">
+      <p>Registros excluidos<br>(n = 157)</p>
+    </section>
+
+    <section class="box" id="sought">
+      <p>Reportes buscados para su recuperación<br>(n = 134)</p>
+    </section>
+
+    <section class="box" id="not-retrieved">
+      <p>Reportes no recuperados<br>(n = 39)</p>
+    </section>
+
+    <section class="box" id="assessed">
+      <p>
+        Reportes evaluados para determinar su elegibilidad<br>
+        (n = 96)
+      </p>
+    </section>
+
+    <section class="box" id="reasons">
+      <p class="reason-title">Reportes excluidos:</p>
+
+      <ul>
+        <li>
+          CE1: Tipo de dato distinto al estudiado (n = 38)
+        </li>
+        <li>
+          CE2: No aborda implementación o evaluación (n = 10)
+        </li>
+        <li>
+          CE3: Solución no disponible o procedimiento
+          no reproducible (n = 29)
+        </li>
+        <li>
+          CE4: Documento incompleto (n = 2)
+        </li>
+      </ul>
+    </section>
+
+    <section class="box" id="included-studies">
+      <p>
+        Estudios incluidos en la revisión<br>
+        (n = 16)
+      </p>
+      <p>
+        Reportes de los estudios incluidos<br>
+        (n = 16)
+      </p>
+    </section>
+
+  </main>
+
+</div>
+
+<script>
+  const diagram = document.getElementById("prisma");
+  const svg = document.getElementById("connections");
+  const arrows = document.getElementById("arrows");
+  const svgNS = "http://www.w3.org/2000/svg";
+
+  const connections = [
+    ["identified", "removed", "horizontal"],
+    ["identified", "screened", "vertical"],
+    ["screened", "excluded", "horizontal"],
+    ["screened", "sought", "vertical"],
+    ["sought", "not-retrieved", "horizontal"],
+    ["sought", "assessed", "vertical"],
+    ["assessed", "reasons", "horizontal"],
+    ["assessed", "included-studies", "vertical"]
+  ];
+
+  function drawConnections() {
+    const parent = diagram.getBoundingClientRect();
+
+    svg.setAttribute(
+      "viewBox",
+      `0 0 ${parent.width} ${parent.height}`
+    );
+
+    arrows.replaceChildren();
+
+    for (const [sourceId, targetId, direction] of connections) {
+      const source = document
+        .getElementById(sourceId)
+        .getBoundingClientRect();
+
+      const target = document
+        .getElementById(targetId)
+        .getBoundingClientRect();
+
+      let x1, y1, x2, y2;
+
+      if (direction === "horizontal") {
+        x1 = source.right - parent.left;
+        y1 = source.top - parent.top + source.height / 2;
+
+        x2 = target.left - parent.left;
+        y2 = target.top - parent.top + target.height / 2;
+      } else {
+        x1 = source.left - parent.left + source.width / 2;
+        y1 = source.bottom - parent.top;
+
+        x2 = target.left - parent.left + target.width / 2;
+        y2 = target.top - parent.top;
+      }
+
+      const line = document.createElementNS(svgNS, "line");
+
+      line.setAttribute("x1", x1);
+      line.setAttribute("y1", y1);
+      line.setAttribute("x2", x2);
+      line.setAttribute("y2", y2);
+      line.setAttribute("stroke", "#222");
+      line.setAttribute("stroke-width", "1.5");
+      line.setAttribute("marker-end", "url(#arrow)");
+
+      arrows.appendChild(line);
+    }
+  }
+
+  window.addEventListener("load", drawConnections);
+  window.addEventListener("resize", drawConnections);
+  window.addEventListener("beforeprint", drawConnections);
+  window.addEventListener("afterprint", drawConnections);
+
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(drawConnections).observe(diagram);
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(drawConnections);
+  }
+
+  drawConnections();
+</script>
+
+</body>
+</html>

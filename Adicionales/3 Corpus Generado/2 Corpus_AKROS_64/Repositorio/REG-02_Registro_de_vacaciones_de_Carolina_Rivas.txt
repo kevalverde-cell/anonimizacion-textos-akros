@@ -1,0 +1,24 @@
+REGISTRO DE VACACIONES DE CAROLINA RIVAS
+========================================
+Código: REG-02
+Fecha: 8 de septiembre de 2026
+Elaborado por: Nicolás Herrera Paz, Analista de Nómina
+Colaboradora: Carolina Rivas Ortega, Ejecutiva Comercial
+Corte: Al 8 de septiembre de 2026
+
+
+SEGUIMIENTO
+Elemento | Fecha | Responsable | Estado
+Solicitud presentada (SOL-03) | 7 de septiembre de 2026 | Carolina Rivas Ortega | Completado
+Revisión de novedades | 8 de septiembre de 2026 | Nicolás Herrera Paz | Completado
+Aprobación | 8 de septiembre de 2026 | Valeria Paredes León | Completado
+Periodo vigente de vacaciones | 12 al 16 de octubre de 2026 | Carolina Rivas Ortega | Pendiente (programado)
+Reincorporación | 19 de octubre de 2026 | Carolina Rivas Ortega | Pendiente
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Nicolás Herrera Paz
+  Analista de Nómina - Elaborado por (firma simulada)
+

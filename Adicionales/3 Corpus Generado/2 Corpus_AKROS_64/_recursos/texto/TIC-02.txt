@@ -1,0 +1,12 @@
+### Problema
+
+- 28 sep: Jorge reporta que su equipo no se conecta a la red de la oficina.
+
+### Acciones realizadas
+- 28 sep: Mateo Cabrera Flores, Pasante de TI, registra el ticket TIC-02 y hace comprobaciones básicas (cable, adaptador, reinicio) sin éxito.
+- 28 sep: Mateo Cabrera Flores, Pasante de TI, escala a Sofía Delgado Núñez, Especialista de TI.
+- 28 sep: Sofía Delgado Núñez, Especialista de TI, detecta una configuración de red incorrecta y la corrige.
+- 28 sep: Sofía Delgado Núñez, Especialista de TI, confirma con Jorge Medina López, Asistente de Logística, que ya navega y accede a sus aplicaciones.
+
+### Resolución
+El problema de conectividad se ha resuelto. La configuración de red incorrecta fue corregida por Sofía Delgado Núñez, Especialista de TI. Jorge Medina López, Asistente de Logística, reportó que ya puede navegar y acceder a sus aplicaciones.

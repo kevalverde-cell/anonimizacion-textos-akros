@@ -1,0 +1,31 @@
+GUÍA DE REPORTE DE INCIDENTES Y USO DE EQUIPOS
+==============================================
+Código: ORI-03
+Fecha: 17 de agosto de 2026
+Elaborado por: Sofía Delgado Núñez, Especialista de TI
+
+
+2.1 OBJETIVO
+El objetivo de esta Guía es proporcionar una guía clara y concisa para la reporte de incidentes y uso de equipos en AKROS, con el fin de garantizar la seguridad y eficiencia en el uso de tecnologías informáticas.
+
+2.2 CONCEPTOS
+  - La reporte de incidentes es un proceso formal que se utiliza para identificar y documentar problemas o fallas en los equipos y sistemas de AKROS.
+  - El uso de equipos se refiere a la gestión adecuada de los equipos asignados, incluyendo su mantenimiento, diagnóstico y devolución cuando sea necesario.
+
+2.3 EJEMPLOS
+  - Un ejemplo de reporte de incidente podría ser: "El equipo de computadora no funciona correctamente después de una actualización de software".
+  - Un ejemplo de uso adecuado del equipo podría ser: "Realizar un mantenimiento periódico en el equipo para garantizar su funcionamiento óptimo".
+
+2.4 RECOMENDACIONES
+  - Se solicita que los usuarios reporten cualquier incidente o problema con el equipo a la mesa de ayuda de TI, proporcionando al menos el siguiente información: equipo utilizado, descripción del problema y nivel de urgencia.
+  - La persona responsable de atender el incidente será Sofía Delgado Núñez, Especialista de TI.
+  - Mateo Cabrera Flores, Pasante de TI, estará presente para apoyar a la especialista en caso necesario.
+  - El usuario debe seguir las instrucciones proporcionadas por la especialista para solucionar el problema o devolver el equipo asignado.
+  - En caso de que se requiera el uso de un equipo prestado, se procede a solicitarlo y se informa al usuario sobre las condiciones de uso y devolución.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Elaborado por (firma simulada)
+

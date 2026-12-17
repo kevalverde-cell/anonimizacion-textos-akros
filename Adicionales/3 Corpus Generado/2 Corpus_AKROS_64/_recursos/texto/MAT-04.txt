@@ -1,0 +1,41 @@
+### Fundamento de la decisión
+
+La selección del pasante de infraestructura para este puesto se basa en una evaluación integral de los candidatos que participaron en el proceso. A continuación, se presentan los resultados clave de cada uno de ellos:
+
+| Candidato | Puntaje en Infraestructura | Entrevista y Resultados |
+| --- | --- | --- |
+| Tomás Aguirre Mendoza | 92/100 | Soporte: 80/100, Gestión Documental: 72/100, Automatización: 65/100 |
+| Natalia Freire Soto | 76/100 | Soporte: 68/100, Gestión Documental: 85/100, Automatización: 60/100 |
+| Mariana López Cárdenas | 70/100 | Soporte: 75/100, Gestión Documental: 70/100, Automatización: 90/100 |
+| Luis Ponce Arias | 62/100 | Soporte: - (no se presentó), Gestión Documental: - (no se presentó), Automatización: - (no se presentó) |
+
+En la entrevista, cada candidato demostró habilidades y conocimientos relevantes para el puesto. Tomás Aguirre Mendoza destacó por su puntaje en infraestructura, que refleja su sólido conocimiento de las tecnologías de TI. Además, su rendimiento en los ejercicios de soporte, gestión documental y automatización, aunque no fue el más alto en todos los aspectos, muestra su capacidad para aplicar sus habilidades en un entorno práctico.
+
+La correspondencia de Tomás con las funciones del perfil PER-04 es fundamental. Su experiencia académica y práctica en sistemas y redes, así como su formación en estudiante de Sistemas, Redes o afín, desde quinto semestre, lo califican adecuadamente para este puesto.
+
+Por otro lado, aunque los demás candidatos mostraron habilidades destacadas en ciertas áreas, no lograron equilibrar todas las competencias requeridas. Natalia Freire Soto y Luis Ponce Arias no presentaron sus resultados en soporte y gestión documental, lo que limitó su evaluación.
+
+En conclusión, la selección del pasante de infraestructura para este puesto se basa en una combinación de puntajes, rendimiento en entrevista y correspondencia con las funciones del perfil PER-04. Tomás Aguirre Mendoza es el candidSelección del Pasante de Infraestructura
+
+En conclusión, la selección del pasante de infraestructura para este puesto se basa en una combinación de puntajes, rendimiento en entrevista y correspondencia con las funciones del perfil PER-04.
+
+Criterios de Evaluación
+
+| Criterio | Puntaje |
+|----------|---------|
+| Puntajes | [Puntajes no disponibles] |
+| Rendimiento en Entrevista | [Rendimiento en Entrevista no disponible] |
+| Correspondencia con las funciones del perfil PER-04 | [Correspondencia con el perfil no disponible] |
+
+Resultados de la Selección
+
+Tomás Aguirre Mendoza es el candidato seleccionado para el puesto de pasante de infraestructura.
+
+Proceso de Integración
+
+Se procede a la integración del nuevo personal en el equipo, incluyendo la asignación de tareas y responsabilidades específicas. Se solicita la colaboración de todos los departamentos para asegurar un proceso de integración fluido.
+
+Documentación Pendiente
+
+* Se queda pendiente la revisión y actualización del manual del pasante de infraestructura.
+* Se solicita la presentación de un informe sobre el estado actual de las instalaciones y equipo de la empresa.

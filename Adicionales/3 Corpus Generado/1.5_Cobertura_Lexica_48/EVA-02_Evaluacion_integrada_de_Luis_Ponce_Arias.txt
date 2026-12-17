@@ -1,0 +1,55 @@
+EVALUACIÓN INTEGRADA DE LUIS PONCE ARIAS
+========================================
+Código: EVA-02
+Fecha: 12 de agosto de 2026
+Evaluado: Luis Ponce Arias
+Fecha y hora: 12 de agosto de 2026, 09:00
+Evaluadores: Esteban Andrade Solís (soporte); Camila Vera Ríos (gestión documental); Paula Benítez Mora (automatización)
+Vacantes consideradas: VAC-01, VAC-02 y VAC-03
+
+
+RESULTADOS POR ÁMBITO
+Ámbito | Criterios valorados | Evaluador | Puntaje
+Soporte | diagnóstico de fallas, atención al usuario y registro de tickets | Esteban Andrade Solís | 68/100
+Gestión documental | organización de archivos, uso de hojas de cálculo y orden documental | Camila Vera Ríos | 85/100
+Automatización | lógica de programación, scripts y documentación del código | Paula Benítez Mora | 60/100
+
+
+EVALUACIÓN INTEGRADA DE LUIS PONCE ARIAS
+Entrevista
+Se realizó una entrevista con Luis Ponce Arias el 12 de agosto de 2026, en la que se evaluaron sus conocimientos y habilidades en relación con las tres vacantes (VAC-01, VAC-02 y VAC-03). En la entrevista, Luis Ponce Arias presentó sus motivaciones para postularse a estas vacantes y compartió su experiencia académica y laboral.
+Luis Ponce Arias destacó que su formación en sistemas le permite contribuir valiosamente al equipo de TI. Aunque no tiene experiencia laboral formal, mencionó que ha participado en proyectos de curso con hojas de cálculo y organización de información, lo que le da una base sólida para apoyar el diagnóstico de fallas.
+Evidencias de las pruebas
+Ámbito | Puntaje
+Soporte | 68/100
+Gestión documental | 85/100
+Automatización | 60/100
+
+Luis Ponce Arias obtuvo los siguientes puntajes en las tres pruebas:
+  - Soporte: 68/100
+  - Gestión documental: 85/100
+  - Automatización: 60/100
+Se consideró que la mejor evaluación fue en el área de gestión documental, mientras que la peor evaluación fue en automatización.
+Observaciones
+En general, Luis Ponce Arias demostró una buena comprensión de los conceptos y habilidades necesarias para cada área. Sin embargo, se considera que necesita mejorar su conocimiento en automatización.
+Luis Ponce Arias es un estudiante de quinto semestre de la carrera de Sistemas del Instituto Universitario Ficticio Andino, sin experiencia laboral formal. A pesar de esto, ha demostrado una sólida base académica y habilidades prácticas en proyectos de curso.
+Se recomienda considerar su candidatura para alguna de las vacantes, especialmente en el área de gestión documental.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Esteban Andrade Solís
+  Especialista de TI - Evaluador (soporte) (firma simulada)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Evaluador (gestión documental) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Evaluador (automatización) (firma simulada)
+
+  ______________________________
+  Luis Ponce Arias
+  Pasante de gestión documental de TH - Evaluado (firma simulada)
+

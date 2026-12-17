@@ -1,0 +1,75 @@
+## 2. Objetivo
+El objetivo del Manual de Gestión de Talento Humano de AKROS es proporcionar una guía clara y concisa para la implementación y seguimiento de políticas y procedimientos relacionados con la gestión del personal, lo que permite una mejor selección de candidatos, un mejor manejo de las vacaciones y capacitaciones, así como la revisión de requisitos de personal. Con este manual se busca asegurar que AKROS tenga un personal calificado y comprometido que pueda contribuir al éxito de la empresa en todas sus áreas.
+
+Al utilizar este manual, AKROS puede lograr una mayor eficiencia en la gestión del talento humano, lo que conlleva a una mejor calidad del servicio y una reducción de costos. Además, el manual proporciona un marco claro para la comunicación y coordinación entre las diferentes áreas de la empresa, lo que permite una mejor alineación de objetivos y recursos. En última instancia, este manual contribuye a fortalecer la posición de AKROS en el mercado y garantizar su sostenibilidad a largo plazo.
+
+## 3. Alcance
+El Manual de Gestión de Talento Humano de AKROS cubre los siguientes procesos y áreas:
+
+*   Selección de personal: El manual aborda la selección de candidatos para todos los cargos disponibles, incluyendo Gerente de TH, Jefa de TH, Generalista de TH, Analista de Nómina, Pasante de TH y Asesor legal.
+*   Revisión de requisitos de candidatos: El manual describe el proceso de revisión de los requisitos mínimos y deseados para cada cargo, incluyendo las habilidades, competencias y experiencia necesarias.
+*   Novedades de personal: El manual establece el procedimiento para la comunicación de novedades relacionadas con el personal, como cambios en la estructura organizacional, promociones o despistajes.
+*   Vacaciones: El manual describe el proceso de solicitud y aprobación de vacaciones para los empleados.
+*   Capacitación: El manual establece el procedimiento para la planificación y ejecución de programas de capacitación para los empleados.
+
+El siguiente área no está cubierta por este manual:
+
+*   Procesos de TI.
+
+## 4. Definiciones
+- Candidato: Es la persona que postula para un cargo vacante dentro de AKROS y cuyo perfil se analiza para determinar su idoneidad para el puesto.
+
+- Contratación: El proceso mediante el cual se incorpora a AKROS a una persona que no era empleada previamente por la empresa, generalmente mediante un contrato laboral.
+
+- Requisito: Es la condición o característica necesaria que debe cumplir un candidato para ser considerado apto para un cargo vacante.
+
+- Vacación: Es el período de tiempo en el cual un empleado se ausenta de su puesto sin que ello afecte sus derechos salariales, generalmente con antelación previamente pactada.
+
+- Capacitación: Es la formación o educación profesional que se proporciona a los empleados para mejorar sus habilidades y conocimientos en el desempeño de sus tareas y responsabilidades.
+
+- Nominación: Es el proceso mediante el cual se identifica a un empleado como apto para realizar ciertas tareas o responsabilidades dentro de AKROS.
+
+- Paso de selección: Es la etapa del proceso de contratación en la que se evalúa y se compara al perfil del candidato con los requisitos del puesto vacante.
+
+- Contrato laboral: Es el acuerdo entre AKROS y un empleado, mediante el cual se establecen las condiciones y responsabilidades del trabajo, así como los derechos y obligaciones de cada parte.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita la creación de un nuevo cargo vacante en el sistema de gestión de personal, indicando la posición y las responsabilidades del puesto, y se procede a generar un documento de solicitud de personal (Formulario de solicitud de personal).
+
+2. El Gerente de TH o su designado revisa los requisitos de candidatos para el cargo vacante, asegurándose de que coincidan con las necesidades de la empresa, y se procede a crear un perfil de trabajo para el puesto en el sistema de gestión de talentos.
+
+3. Se solicita información sobre el candidato seleccionado, incluyendo su currículum, experiencia laboral y habilidades relevantes, y se procede a generar un contrato de trabajo (Contrato de trabajo).
+
+4. El Jefa de TH o su designado verifica la disponibilidad del personal para asumir nuevas responsabilidades, y se procede a actualizar el registro de personal en el sistema de gestión de talentos.
+
+5. Se solicita información sobre las vacaciones pendientes del personal seleccionado, y se procede a generar un aviso de vacaciones (Aviso de vacaciones).
+
+6. El Analista de Nómina o su designado verifica la cobertura de seguro social del personal seleccionado, y se procede a actualizar el registro de nóminas en el sistema de gestión de talentos.
+
+7. Se solicita información sobre las necesidades de capacitación para el personal seleccionado, y se procede a generar un plan de capacitación (Plan de capacitación).
+
+8. El Asesor legal o su designado revisa el contrato de trabajo y los documentos relacionados con el personal seleccionado, y se procede a firmar y enviarlos al personal y a la empresa correspondiente.
+
+[IMAGEN: captura_rrhh]
+
+## 7. Autorizaciones y excepciones
+- Autorizaciones y excepciones
+
+Se requieren las siguientes autorizaciones para realizar cambios en la información del personal:
+
+| Autorización | Descripción |
+| --- | --- |
+| Solicitud de selección de personal | Se solicita aprobación previa para contratar nuevos empleados. |
+| Revisión de requisitos de candidatos | Se requiere aprobación para realizar cambios en los requisitos de selección de personal. |
+| Novedades de personal | Se solicita aprobación para modificar la información del personal existente. |
+
+Se emiten las siguientes autorizaciones:
+
+- Gerente de TH
+- Jefa de TH
+- Generalista de TH
+
+Las excepciones admitidas son aquellas que requieren una justificación especial y se documentan mediante un informe detallado, acompañado de la firma del interesado y la aprobación del cargo competente.

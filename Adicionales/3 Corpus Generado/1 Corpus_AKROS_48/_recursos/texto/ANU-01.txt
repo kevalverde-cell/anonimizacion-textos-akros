@@ -1,0 +1,25 @@
+### Pasante de soporte en TI
+
+#### Funciones
+
+- Atender y registrar tickets de usuarios.
+- Hacer comprobaciones básicas de equipos y conectividad.
+- Apoyar el diagnóstico de fallas bajo supervisión.
+- Escalar lo que no pueda resolver.
+
+#### Requisitos
+
+- Estudiante de Sistemas o afín desde quinto semestre.
+- Conocimiento básico de Windows y paquete ofimático.
+- Nociones de redes.
+- Conocimientos básicos del hardware de equipos de oficina.
+
+#### Horario y modalidad
+
+| Fecha | Horario |
+|------|---------|
+| 5 de agosto de 2026 | 09:00 a 13:00 |
+
+#### Cómo postular
+
+Se solicita el envío del currículum y el formulario de postulación al correo simulado de TH hasta el 7 de agosto de 2026.

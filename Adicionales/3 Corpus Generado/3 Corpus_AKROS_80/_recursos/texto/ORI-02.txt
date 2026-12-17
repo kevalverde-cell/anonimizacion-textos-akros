@@ -1,0 +1,30 @@
+### 2.1 Objetivo
+
+El objetivo del Plan de Capacitación en Protección de Información es proporcionar a los participantes conocimientos y habilidades para proteger la información sensible de AKROS, incluyendo buenas prácticas de contraseñas y correo, y el uso seguro de herramientas de Inteligencia Artificial (IA).
+
+### 2.2 Conceptos
+
+- Qué es información sensible: Se refiere a datos personales, credenciales y otros datos confidenciales que pueden ser dañinos si caen en manos equivocadas.
+- Buenas prácticas de contraseñas y correo:
+  - Utilizar contraseñas complejas y únicas para cada cuenta.
+  - No compartir contraseñas ni información de acceso con terceros.
+  - Utilizar autenticación de dos factores cuando sea posible.
+  - Evitar el uso de correos electrónicos públicos o no seguros.
+
+- Qué no pegar en una herramienta de IA:
+  - Datos personales, incluyendo nombres, direcciones y números de teléfono.
+  - Datos de nómina, salarios y beneficios.
+  - Credenciales de acceso a sistemas y aplicaciones.
+
+### 2.3 Ejemplos Cotidianos
+
+- Un empleado recibe un correo electrónico con una solicitud de información personal para un proyecto. ¿Qué hace?
+- Un trabajador intenta acceder a su cuenta de correo electrónico desde un computadora pública.
+- Un empleado comparte su contraseña en un foro de discusión.
+
+### 2.4 Recomendaciones
+
+- Utilizar herramientas de seguridad como antivirus y firewall para proteger la información.
+- Implementar políticas claras sobre el uso de contraseñas y correo.
+- Realizar auditorías regulares para detectar vulnerabilidades en sistemas y aplicaciones.
+- Proporcionar capacitación continua sobre protección de información y uso seguro de herramientas de IA.

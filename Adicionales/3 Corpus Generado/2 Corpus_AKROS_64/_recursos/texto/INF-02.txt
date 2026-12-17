@@ -1,0 +1,26 @@
+### Antecedentes
+
+- Sofía Delgado Núñez diagnosticó falla de encendido intermitente en el EQ-028.
+- El 22 de septiembre, se presta el EQ-041 y el EQ-028 pasa a mantenimiento.
+- Fernando Acosta Véliz recibió el préstamo del EQ-041.
+- Se realizó mantenimiento: revisión de la fuente de poder y la ventilación, limpieza interna y actualización del sistema.
+
+### Actuaciones
+
+- Sofía Delgado Núñez realizó mantenimiento en el EQ-028.
+- Diego Romero Silva participó como pasante de TI durante el mantenimiento.
+- Fernando Acosta Véliz recibió el préstamo del EQ-041.
+- Se planificó el mantenimiento para minimizar la interrupción en el trabajo.
+
+### Resultados
+
+- El 25 de septiembre, se terminó el mantenimiento y se realizaron pruebas de funcionamiento.
+- Las pruebas superaron todas las condiciones: arranque repetido sin apagados, uso con carga normal durante una hora, conexión a red y a las aplicaciones habituales.
+
+### Limitaciones
+
+- No se reportaron problemas adicionales durante el mantenimiento ni después de la entrega del equipo.
+
+### Conclusiones
+
+El plan de mantenimiento del equipo EQ-028 fue exitoso en garantizar la continuidad de trabajo de Fernando Acosta Véliz. Las pruebas de funcionamiento superadas confirmaron que el equipo está funcionando correctamente.

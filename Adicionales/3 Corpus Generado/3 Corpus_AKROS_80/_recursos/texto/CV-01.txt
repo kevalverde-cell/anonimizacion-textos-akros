@@ -1,0 +1,27 @@
+## Perfil
+
+Estudiante en desarrollo con experiencia en mantenimiento y diagnóstico básico de equipos.
+
+## Formación académica
+
+- Carrera de Sistemas, Universidad Ficticia del Litoral
+  - Sexto semestre (2026 - [fecha de graduación])
+
+## Experiencia académica
+
+- Prácticas de mantenimiento y diagnóstico básico de equipos en el laboratorio de la carrera.
+- Atención de consultas técnicas de compañeros en proyectos de curso.
+
+## Experiencia laboral
+
+No tiene experiencia laboral formal.
+
+## Conocimientos
+
+- Windows
+- Paquete ofimático
+- Nociones básicas de redes y armado de equipos
+
+## Disponibilidad
+
+- 09:00 a 13:00

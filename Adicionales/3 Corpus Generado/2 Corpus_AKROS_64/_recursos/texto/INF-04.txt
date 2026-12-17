@@ -1,0 +1,22 @@
+### 2.1 Objetivo
+
+El objetivo del Plan de Capacitación en Protección de Información es proporcionar a los pasantes y al personal que convoque TH, información relevante sobre la protección de datos personales y confidenciales.
+
+### Antecedentes
+La capacitación está prevista para el 24 de septiembre de 2026. Participan los tres pasantes (Sebastián Rojas Medina, Lucía Zambrano Ruiz y Jorge Medina López) y el personal que convoque TH. Coordina Valeria Paredes León; el material lo prepara Paula Benítez Mora.
+
+### Actuaciones
+
+- Se llevó a cabo la capacitación presencial del 24 de septiembre de 2026, coordinada por Valeria Paredes León y dictada por Paula Benítez Mora.
+- Asistieron 19 convocados (EMP-001 a EMP-013 y EMP-015 a EMP-022) y 2 personas quedaron pendientes (Lucía Zambrano Ruiz y Jorge Medina López).
+- Se desarrollaron contenidos sobre qué es información sensible, buenas prácticas de contraseñas y correo, qué no pegar en una herramienta de IA (datos personales, datos de nómina, credenciales), ejemplos cotidianos y recomendaciones.
+
+### Resultados
+No hay resultados de aprendizaje ni mejoras medidas a reportar. La asistencia se registró mediante el documento REG-04.
+
+### Limitaciones
+- Esta versión del informe no incluye una prueba de aprendizaje.
+- No se ha puesto el material a disposición de las personas ausentes (Lucía Zambrano Ruiz y Jorge Medina López).
+
+### Conclusiones
+La capacitación en protección de información fue exitosa en términos de asistencia. Se desarrollaron contenidos relevantes sobre la importancia de la protección de datos personales y confidenciales. Sin embargo, se requiere seguir trabajando en la inclusión de las personas pendientes con el material a disposición.

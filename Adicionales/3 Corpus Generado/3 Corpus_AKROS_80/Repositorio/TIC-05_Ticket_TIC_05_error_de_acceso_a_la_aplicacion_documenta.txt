@@ -1,0 +1,38 @@
+TICKET TIC-05: ERROR DE ACCESO A LA APLICACIÓN DOCUMENTAL EN EQ-018
+===================================================================
+ID: TIC-05
+Solicitante: Luis Ponce Arias, Pasante de gestión documental de TH
+Fecha de reporte: 19 de agosto de 2026
+Recurso: EQ-018
+Prioridad: Media
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 19 de agosto de 2026
+
+
+PROBLEMA
+Luis reporta que la aplicación documental del repositorio de TH le muestra un error de acceso y no puede abrir los documentos en EQ-018.
+
+ACCIONES REALIZADAS
+19 ago | Sofía Delgado Núñez: detecta que el perfil de la aplicación no quedó vinculado correctamente a su sesión en el equipo.
+19 ago | Mateo Cabrera Flores: comprueba que ese acceso está entre los aprobados para su puesto (SOL-02, COR-04).
+19 ago | Sofía Delgado Núñez: corrige dentro de los accesos ya autorizados.
+19 ago | Luis Ponce Arias: confirma que ya abre los documentos.
+
+RESOLUCIÓN
+El error de acceso ha sido resuelto. Se ha verificado que el perfil de la aplicación se había vinculado incorrectamente a la sesión del equipo, y se corrigió este problema. Además, se confirmó que los accesos autorizados para Luis Ponce Arias están correctos.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Luis Ponce Arias
+  Pasante de gestión documental de TH - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

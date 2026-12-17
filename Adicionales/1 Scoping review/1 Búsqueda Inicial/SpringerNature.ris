@@ -1,0 +1,150 @@
+TY  - JOUR
+TI  - Reversible anonymization for privacy of facial biometrics via cyclic learning
+AU  - Xu, Shuying
+AU  - Chang, Ching-Chun
+AU  - Nguyen, Huy H.
+AU  - Echizen, Isao
+T2  - EURASIP Journal on Information Security
+AB  - Facial recognition systems have emerged as indispensable components in identity verification. These systems heavily rely on facial data, which is stored in a biometric database. However, storing such data in a database raises concerns about privacy breaches. To address this issue, several technologies have been proposed for protecting facial biometrics. Unfortunately, many of these methods can cause irreversible damage to the data, rendering it unusable for other purposes. In this paper, we propose a novel reversible anonymization scheme for face images via cyclic learning. In our scheme, face images can be de-identified for privacy protection and reidentified when necessary. To achieve this, we employ generative adversarial networks with a cycle consistency loss function to learn the bidirectional transformation between the de-identified and re-identified domains. Experimental results demonstrate that our scheme performs well in terms of both de-identification and reidentification. Furthermore, a security analysis validates the effectiveness of our system in mitigating potential attacks.
+DA  - 2024/08//
+PY  - 2024
+DO  - 10.1186/s13635-024-00174-3
+VL  - 2024
+IS  - 1
+SP  - 24
+EP  - 24
+ER  - 
+
+TY  - JOUR
+TI  - A comprehensive bibliometric analysis on social network anonymization: current approaches and future directions
+AU  - Yazdanjue, Navid
+AU  - Yazdanjouei, Hossein
+AU  - Gharoun, Hassan
+AU  - Khorshidi, Mohammad Sadegh
+AU  - Rakhshaninejad, Morteza
+AU  - Amiri, Babak
+AU  - Gandomi, Amir H.
+T2  - Knowledge and Information Systems
+AB  - In recent decades, social network anonymization has become a crucial research field due to its pivotal role in preserving users' privacy. However, the high diversity of approaches introduced in relevant studies poses a challenge to gaining a profound understanding of the field. In response to this, the current study presents an exhaustive and well-structured bibliometric analysis of the social network anonymization field. To begin our research, related studies from the period of 2007–2022 were collected from the Scopus Database and then preprocessed. Following this, the VOSviewer was used to visualize the network of authors’ keywords. Subsequently, extensive statistical and network analyses were performed to identify the most prominent keywords and trending topics. Additionally, the application of co-word analysis through SciMAT and the Alluvial diagram allowed us to explore the themes of social network anonymization and scrutinize their evolution over time. These analyses culminated in an innovative taxonomy of the existing approaches and anticipation of potential trends in this domain. To the best of our knowledge, this is the first bibliometric analysis in the social network anonymization field, which offers a deeper understanding of the current state and an insightful roadmap for future research in this domain.
+DA  - 2025/01//
+PY  - 2025
+DO  - 10.1007/s10115-024-02289-y
+VL  - 67
+IS  - 1
+SP  - 29
+EP  - 108
+ER  - 
+
+TY  - JOUR
+TI  - A textual dataset of de-identified health records in Spanish and Catalan for medical entity recognition and anonymization
+AU  - Lima-López, Salvador
+AU  - Farré-Maduell, Eulàlia
+AU  - Gasco, Luis
+AU  - Rodríguez-Miret, Jan
+AU  - Frid, Santiago
+AU  - Pastor, Xavier
+AU  - Borrat, Xavier
+AU  - Krallinger, Martin
+T2  - Scientific Data
+AB  - The advancement of clinical natural language processing systems is crucial to exploit the wealth of textual data contained in medical records. Diverse data sources are required in different languages and from different sites to represent global health services. To this end, we have released CARMEN-I, a corpus of anonymized clinical records from the Hospital Clinic of Barcelona written during the COVID-19 pandemic spanning a period of two years. In addition to COVID-19 cases of adult patients, CARMEN-I features multiple comorbidities such as cardiovascular conditions, oncology treatments, post-transplant complications, and infectious diseases. This resource is publicly accessible together with detailed annotation guidelines and granular text-bound annotations generated in a collaborative effort between clinicians, linguists, and engineers to enable training and evaluation of automatic anonymization systems. Moreover, for information extraction purposes, a subset of 500 records is annotated with six relevant clinical concept classes: diseases, symptoms, procedures, medications, pathogens and humans.
+DA  - 2025/07//
+PY  - 2025
+DO  - 10.1038/s41597-025-05320-1
+VL  - 12
+IS  - 1
+SP  - 1088
+EP  - 1088
+ER  - 
+
+TY  - JOUR
+TI  - A hybrid rule-based NLP and machine learning approach for PII detection and anonymization in financial documents
+AU  - Mishra, Kushagra
+AU  - Pagare, Harsh
+AU  - Sharma, Kanhaiya
+T2  - Scientific Reports
+AB  - Safeguarding Personally Identifiable Information (PII) in financial documents is essential to prevent data breaches and maintain regulatory compliance. This research presents a scalable hybrid approach that integrates rule-based Natural Language Processing (NLP), Machine Learning (ML) approaches, and a custom Named Entity Recognition (NER) model for the accurate detection and anonymization of Personally Identifiable Information (PII). A varied and accurate synthetic dataset was created to replicate genuine financial document formats, enhancing model training and assessment. The model has attained a precision of 94.7%, a recall of 89.4%, an F1-score of 91.1%, and an overall accuracy of 89.4% on synthetic datasets. Additional validation on actual financial documents, such as audit reports and vendor bills, revealed a consistent performance with an accuracy of 93%. The study utilizes confusion matrices, ROC curves, and precision-recall curves to evaluate the model which further validates the model’s capabilities and generalization ability. The suggested approach provides a robust and efficient solution for protecting sensitive information in operational financial contexts, markedly enhancing current methods for PII protection.
+DA  - 2025/07//
+PY  - 2025
+DO  - 10.1038/s41598-025-04971-9
+VL  - 15
+IS  - 1
+SP  - 22729
+EP  - 22729
+ER  - 
+
+TY  - JOUR
+TI  - A comprehensive review of privacy challenges and anonymization strategies in online social networks
+AU  - Jethava, Gordhan
+AU  - Rao, Udai Pratap
+T2  - Discover Computing
+AB  - Online social networks (OSNs) have transformed how users share personal information, yet they also pose significant privacy risks due to the vast accumulation of sensitive data. Protecting user privacy is critical, as data exposure can lead to identity theft, unauthorized access, and misuse. While OSN data is valuable for businesses, governments, and researchers, its release in original form raises privacy concerns, as conventional anonymization techniques struggle to address the demographic richness of these networks. This paper presents a comprehensive review of privacy challenges and anonymization strategies in OSNs. We analyze state-of-the-art privacy-preserving mechanisms, explore common privacy breaches, and assess classical anonymization techniques along with their limitations. The review identifies specific privacy risks, such as data harvesting, cyberbullying, targeted profiling, and social engineering attacks. It also examines attacker methodologies leveraging background knowledge to breach privacy. Our key contributions include highlighting challenges in anonymizing OSN data, reviewing advancements in privacy preservation, and identifying open issues requiring further research.
+DA  - 2025/12//
+PY  - 2025
+DO  - 10.1007/s10791-025-09866-x
+VL  - 28
+IS  - 1
+SP  - 336
+EP  - 336
+ER  - 
+
+TY  - JOUR
+TI  - AI-driven anonymization for secure and privacy-preserving business intelligence cloud migration
+AU  - Khouibiri, Najia
+AU  - Farhaoui, Yousef
+AU  - El Allaoui, Ahmad
+T2  - Discover Computing
+AB  - Sensitive data protection is a key issue in the context of Business Intelligence (BI), especially considering the increasing emergence of outsourcing computing over cloud. This paper presents an AI-driven automated solution designed to conceal sensitive data while maintaining its integrity for analytical purposes. We developed an anonymization pipeline that applies technologies such as pseudonymization and data masking, supported by machine learning for sensitive data detection. Our experiments demonstrate that anonymized data retains its analytical value with minimal impact on performance and accuracy, providing a solid foundation for secure and efficient BI outsourcing computing over cloud.
+DA  - 2026/01//
+PY  - 2026
+DO  - 10.1007/s10791-025-09898-3
+VL  - 29
+IS  - 1
+SP  - 27
+EP  - 27
+ER  - 
+
+TY  - JOUR
+TI  - Anonymization and visualization of health data and biomarkers
+AU  - Vu, Minh H.
+AU  - Edler, Daniel
+AU  - Wibom, Carl
+AU  - Rosvall, Martin
+AU  - Melin, Beatrice
+T2  - npj Digital Medicine
+AB  - Access to large, diverse biomedical datasets is critical for advancing medical research, yet privacy regulations severely restrict data sharing. We present an end-to-end framework for privacy-preserving health data synthesis that integrates advanced deep generative models (DGMs) with robust preprocessing, formal differential privacy (DP) training for select DGMs, empirical privacy risk evaluation, data-sufficiency analysis, domain-guided quality control, and biobank visualization tools. Released as open-source containerized software, the framework ensures reproducible deployment while preserving statistical fidelity, machine learning (ML) utility, and privacy guarantees. Empirical evaluations across diverse biobank datasets demonstrate that —a transformer-based diffusion model–combined with our correlation—and distribution-aware loss function achieves superior performance balancing fidelity, privacy, and computational efficiency. The tailored preprocessing pipeline effectively handles high missingness rates, substantially improving distributional accuracy and clinical plausibility. Across 26 biobank datasets spanning three regulatory levels, the framework shows that with correlation- and distribution-aware loss function consistently achieves superior performance in terms of fidelity, privacy, and computational efficiency.
+DA  - 2026/05//
+PY  - 2026
+DO  - 10.1038/s41746-026-02662-x
+VL  - 9
+IS  - 1
+SP  - 347
+EP  - 347
+ER  - 
+
+TY  - JOUR
+TI  - SMOKE2.0 whitebox anonymization of sensitive information in Simulink with structure preservation
+AU  - Boll, Alexander
+AU  - Ohrndorf, Manuel
+AU  - Kehrer, Timo
+T2  - Software and Systems Modeling
+AB  - Simulink is widely used across various industries to model and simulate cyber-physical systems. Most industry-built models contain sensitive information, which prevents companies from sharing models with interested third parties, such as researchers or collaborating companies. However, advancing model-based engineering research requires access to such models—either to derive empirical insights or to evaluate new tools. While initiatives to replace industry-built models with open-source alternatives exist, they offer only a limited remedy. In this work, we present a novel approach with <sc>Smoke</sc> , a Simulink anonymization tool designed to selectively remove sensitive information within models. This allows companies to share relevant parts of their models with researchers or other third parties while safeguarding all sensitive information. <sc>Smoke</sc> ’s whitebox design preserves the model’s original format and structure, ensuring that meaningful insights remain accessible. We evaluated the tool on an extensive set of open-source models and found it successfully removes sensitive information, while preserving model structure. A video demonstration of <sc>Smoke</sc> is available online at <ext-link ext-link-type="uri" href="https://youtu.be/0i42BzgJAUA">https://youtu.be/0i42BzgJAUA</ext-link>
+DA  - 2026/05//
+PY  - 2026
+DO  - 10.1007/s10270-026-01381-x
+ER  - 
+
+TY  - JOUR
+TI  - Privacy preservation of EHR by data anonymization and federated learning for IoT based smart city application in healthcare
+AU  - Shakeer, Shaik Mahamad
+AU  - Rajasekhara Babu, M.
+T2  - Scientific Reports
+AB  - This paper addresses privacy and security challenges in smart cities, particularly in IoT applications that process sensitive data in sectors like healthcare and agriculture. Traditional security solutions often fail to meet the energy and resource constraints of IoT devices, creating a significant gap in data protection. To address this, we propose a two-phase lightweight privacy-preserving approach. In the first phase, DIVersed and Anonymized Instances (DIVA) are used to anonymize and diversify sensitive data, ensuring privacy while enabling efficient processing. This approach mitigates the risks of identifying individuals through sensitive information. In the second phase, Federated Learning (FL) is employed, a decentralized machine learning technique that allows IoT devices to collaboratively train models without sharing raw data, thus preserving privacy. The proposed approach is evaluated based on information loss, execution time, and scalability, with experiments varying key parameters such as the number of Electronic Health Records (EHR) and the value of k. The results show that our method significantly reduces information loss, improves data utility, and maintains efficient execution, even as the number of devices and data points scale. This demonstrates the feasibility and effectiveness of our approach for privacy-preserving IoT applications in smart cities. Our solution ensures data privacy while enabling energy-efficient machine learning, making it suitable for IoT devices with limited resources. It provides a scalable, practical framework for applications in critical sectors like healthcare, where privacy and data utility are of utmost importance.
+DA  - 2026/05//
+PY  - 2026
+DO  - 10.1038/s41598-026-48031-2
+VL  - 16
+IS  - 1
+SP  - 24493
+EP  - 24493
+ER  - 
+

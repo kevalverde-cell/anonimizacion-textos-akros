@@ -1,0 +1,13 @@
+### Problema
+
+- 29 sep: Carolina no puede ingresar a su cuenta (bloqueada tras varios intentos fallidos).
+
+### Acciones realizadas
+- 29 sep | Mateo Cabrera Flores, Pasante de TI | Registra el ticket TIC-03.
+- 29 sep | Sofía Delgado Núñez, Especialista de TI | Verifica el bloqueo y restablece el acceso a la cuenta de Carolina.
+- 29 sep | Carolina Rivas Ortega | Confirma el acceso a su cuenta.
+
+### Resolución
+
+- Se procede a desbloquear el acceso a la cuenta de Carolina tras varios intentos fallidos.
+- Se solicita a Carolina que cambie su clave al ingresar, para evitar problemas futuros.

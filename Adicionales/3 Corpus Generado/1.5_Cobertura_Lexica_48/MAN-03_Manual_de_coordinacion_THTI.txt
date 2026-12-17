@@ -1,0 +1,90 @@
+MANUAL DE COORDINACIÓN TH–TI
+============================
+
+1. IDENTIFICACIÓN
+Código: MAN-03
+Versión: 1.0
+Fecha de emisión: 31 de julio de 2026
+Fecha de última revisión: 31 de julio de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Aprobado por: Daniela Cedeño Vargas, Gerente de TH
+Área responsable: Talento Humano y Tecnologías de la Información
+
+
+2. OBJETIVO
+El objetivo del Manual de Coordinación TH-TI es proporcionar una guía clara y concisa para garantizar la coordinación efectiva entre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI) en la incorporación y desvinculación de personal, lo que permite una gestión eficiente de cuentas, accesos y equipos.
+El manual busca lograr un equilibrio perfecto entre las necesidades de TH y TI, asegurando que se puedan realizar cambios en la estructura organizacional de manera rápida y sin interrupciones significativas. Al seguir los procedimientos establecidos en este manual, AKROS puede beneficiarse de una mayor eficiencia en la gestión del personal, lo que conduce a una mejor satisfacción laboral y un aumento en la productividad.
+
+3. ALCANCE
+La coordinación entre Talento Humano (TH) y Tecnologías de la Información (TI) se enfoca en la gestión integral de los recursos humanos y tecnológicos de AKROS, con el objetivo de garantizar una integración óptima entre ambas áreas.
+  - Se cubren las siguientes áreas: Gerencia, Departamento de Talento Humano, Departamento de Tecnologías de la Información. Los procesos incluyen la incorporación y desvinculación de personal, gestión de cuentas, accesos y equipos.
+  - Se quedan fuera los siguientes procesos: Recursos Financieros, Logística, Comercial y Finanzas.
+
+4. DEFINICIONES
+  - Cuentas: Refiere a la gestión de información personal y profesional de los empleados, incluyendo datos demográficos, historial laboral y permisos de acceso.
+  - Accesos: Se refiere a las autorizaciones otorgadas para acceder a sistemas informáticos y aplicaciones corporativas.
+  - Equipo: En el contexto de Talento Humano y Tecnologías de la Información, se refiere a los recursos tecnológicos utilizados por los empleados, como computadoras, teléfonos móviles y otros dispositivos.
+  - Incorporación: Se refiere al proceso de incorporar nuevos empleados al equipo de Talento Humano y Tecnologías de la Información, incluyendo la configuración de cuentas y accesos.
+  - Desvinculación: Se refiere al proceso de eliminar a un empleado del equipo de Talento Humano y Tecnologías de la Información, incluyendo la eliminación de cuentas y accesos.
+  - Cuentas de personal: Son registros que contienen información personal y profesional de los empleados, utilizadas para gestionar sus permisos de acceso y autorizaciones.
+  - Permisos de acceso: Son autorizaciones otorgadas a los empleados para acceder a sistemas informáticos y aplicaciones corporativas.
+  - Automatización de procesos: Se refiere al uso de tecnologías informáticas para automatizar tareas y procesos, lo que mejora la eficiencia y reducción de errores en la gestión de Talento Humano y Tecnologías de la Información.
+
+5. RESPONSABLES
+Proceso | Autoriza | Ejecuta | Verifica
+Solicitud de cuentas y accesos | Gerente de TI | Especialista de TI | Generalista de TH
+Entrega de equipos al personal que ingresa | Gerente de TI | Pasante de TI | Especialista de TI
+Notificación de desvinculación | Jefa de TH | Generalista de TH | Gerente de TH
+Desactivación de cuentas | Jefa de TH | Especialista de TI | Gerente de TI
+Devolución de equipos | Jefa de TH | Pasante de TI | Generalista de TH
+Cierre y registro del proceso | Gerente de TH | Generalista de TH | Jefa de TH
+
+
+6. DESARROLLO DEL PROCEDIMIENTO
+1. Se solicita a la Jefa de TH que identifique las cuentas y accesos necesarios para la incorporación de un nuevo empleado en el sistema de gestión de personal, y se procede a actualizar los registros en el documento "Cuentas y Accesos de Personal" (DD-001).
+2. El Gerente de TI verifica que el equipo asignado al nuevo empleado cumpla con las especificaciones técnicas requeridas y se procede a configurar el equipo en el sistema de gestión de equipos (DD-002).
+3. Se solicita a la Generalista de TH que genere un documento "Registro de Incorporación de Personal" (DD-003) con los datos básicos del nuevo empleado, incluyendo su nombre, cargo y fecha de inicio.
+4. El Especialista de TI verifica que el sistema de gestión de personal esté actualizado con la información del nuevo empleado y se procede a enviar un correo electrónico de bienvenida al empleado.
+5. Se solicita a la Jefa de TH que envíe un correo electrónico de bienvenida al empleado y se procede a agregar el empleado como usuario en el sistema de gestión de accesos (DD-004).
+6. El Gerente de TI verifica que el sistema de gestión de equipos esté actualizado con la información del equipo asignado al nuevo empleado y se procede a enviar un correo electrónico de confirmación al empleado.
+7. Se solicita a la Generalista de TH que genere un documento "Registro de Desvinculación de Personal" (DD-005) cuando el empleado decida dejar su cargo en AKROS, y se procede a eliminar los registros del sistema de gestión de personal.
+
+7. AUTORIZACIONES Y EXCEPCIONES
+  - Autorizaciones y excepciones
+Se requieren las siguientes autorizaciones para proceder con la incorporación, desvinculación o modificación de cuentas, accesos y equipos:
+  - Autorización de incorporación o desvinculación de personal: se solicita a la Jefa de TH.
+  - Autorización de acceso a sistemas y aplicaciones: se solicita al Gerente de TI.
+  - Autorización de asignación o reasignación de equipos: se solicita al Gerente de TI.
+Se admiten excepciones en los siguientes casos:
+  - La desvinculación de un empleado que ha sido contratado por un período determinado y no ha cumplido con el plazo.
+  - La incorporación de un nuevo empleado sin necesidad de autorización previa si se trata de una contratación urgente debido a la falta de personal disponible.
+Las excepciones deben ser documentadas en un acuerdo escrito entre las partes interesadas y se debe justificar la razón por la cual se ha optado por esta vía.
+
+8. DOCUMENTOS ASOCIADOS
+Código | Documento | Descripción
+SOL-02 | Solicitud de accesos para nuevos pasantes | Solicitud de accesos de los tres incorporados, con permisos diferenciados y aprobación de responsables.
+PLA-01 | Plan de inducción para pasantes | Plan de inducción para los tres incorporados, con actividades comunes y específicas.
+ORI-01 | Orientación de incorporación | Orientación de incorporación: responsables, recursos y canales internos simulados.
+REG-01 | Registro de personal | Registro de personal: incorporaciones, supervisores, estado de requisitos y cambio de cargo de Jorge.
+ACT-01 | Acta de entrega de equipos a pasantes | Acta conjunta de entrega de EQ-017, EQ-018 y EQ-019, con apartados individuales.
+COR-03 | Notificación de desvinculación | Notificación de desvinculación de Carolina y autorización del momento de desactivación.
+REG-03 | Registro de activos | Registro de activos: asignaciones, mantenimiento, préstamo y devolución de Carolina.
+INF-03 | Informe de cierre de desvinculación de Carolina Rivas | Informe de cierre de desvinculación de Carolina: devolución, accesos y pendientes.
+
+
+9. CONTROL DE CAMBIOS
+Versión | Fecha | Autor | Descripción del cambio
+0.9 | 24 de julio de 2026 | Camila Vera Ríos | Borrador para revisión
+1.0 | 31 de julio de 2026 | Camila Vera Ríos | Versión aprobada por Daniela Cedeño Vargas
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elaborado por (firma simulada)
+
+  ______________________________
+  Daniela Cedeño Vargas
+  Gerente de TH - Aprobado por (firma simulada)
+

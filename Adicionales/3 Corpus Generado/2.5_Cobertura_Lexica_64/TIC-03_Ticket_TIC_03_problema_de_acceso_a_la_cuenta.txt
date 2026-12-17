@@ -1,0 +1,39 @@
+TICKET TIC-03: PROBLEMA DE ACCESO A LA CUENTA
+=============================================
+ID: TIC-03
+Solicitante: Carolina Rivas Ortega, Ejecutiva Comercial
+Fecha de reporte: 29 de septiembre de 2026
+Recurso: Cuenta de usuario corporativa
+Prioridad: Media
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 29 de septiembre de 2026
+
+
+PROBLEMA
+  - 29 sep: Carolina no puede ingresar a su cuenta (bloqueada tras varios intentos fallidos).
+
+ACCIONES REALIZADAS
+- 29 sep | Mateo Cabrera Flores, Pasante de TI | Registra el ticket TIC-03.
+- 29 sep | Sofía Delgado Núñez, Especialista de TI | Verifica el bloqueo y restablece el acceso a la cuenta de Carolina.
+- 29 sep | Carolina Rivas Ortega | Confirma el acceso a su cuenta.
+
+
+RESOLUCIÓN
+  - Se procede a desbloquear el acceso a la cuenta de Carolina tras varios intentos fallidos.
+  - Se solicita a Carolina que cambie su clave al ingresar, para evitar problemas futuros.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Carolina Rivas Ortega
+  Ejecutiva Comercial - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

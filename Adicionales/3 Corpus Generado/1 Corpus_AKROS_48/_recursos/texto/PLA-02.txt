@@ -1,0 +1,19 @@
+### 1. Antecedentes
+
+- Se solicita revisar [MAN-01] para asegurar que se cumplan los requisitos previstos en la capacitación.
+
+### 2. Objetivo
+
+El objetivo de esta capacitación es proporcionar a los pasantes y al personal involucrado en TH conocimientos básicos sobre protección de información, con el fin de mejorar la seguridad y la privacidad de la información confidencial de AKROS.
+
+### 3. Recursos
+
+| Recurso | Descripción |
+| --- | --- |
+| Personal capacitado | Los tres pasantes y el personal que convoque TH participarán en esta capacitación. |
+| Material | Paula Benítez Mora preparará el material necesario para la capacitación. |
+
+### 4. Observaciones
+
+- Se queda pendiente la evaluación de aprendizaje y el informe de ejecución de la capacitación.
+- Se procede a coordinar con Valeria Paredes León, Jefa de TH, para asegurar que se cumplan los objetivos previstos en este plan.

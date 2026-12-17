@@ -1,0 +1,40 @@
+TICKET TIC-02: PROBLEMA DE CONECTIVIDAD
+=======================================
+ID: TIC-02
+Solicitante: Jorge Medina López, Asistente de Logística
+Fecha de reporte: 28 de septiembre de 2026
+Recurso: Equipo de trabajo asignado y conexión de red
+Prioridad: Media
+Responsable: Sofía Delgado Núñez, Especialista de TI
+Registrado por: Mateo Cabrera Flores, Pasante de TI
+Estado: Resuelto el 28 de septiembre de 2026
+
+
+2.1 PROBLEMA
+El equipo de Jorge Medina López no se conecta a la red de la oficina.
+
+2.2 ACCIONES REALIZADAS
+28 sep | Mateo Cabrera Flores registra el ticket TIC-02 y realiza comprobaciones básicas (cable, adaptador, reinicio) sin éxito.
+28 sep | Mateo Cabrera Flores hace una llamada telefónica a Jorge Medina López para confirmar los síntomas del problema y obtener más información sobre el equipo que no se conecta a la red.
+
+2.3 ACCIONES REALIZADAS
+28 sep | Sofía Delgado Núñez asciende el ticket TIC-02 y realiza una revisión de la configuración de red para detectar posibles causas del problema.
+28 sep | Sofía Delgado Núñez ajusta la configuración de red incorrecta y confirma con Jorge Medina López que ya se puede acceder a sus aplicaciones.
+
+2.4 RESOLUCIÓN
+El ticket TIC-02 se cierra el día mismo de su reporte, después de que Sofía Delgado Núñez resolvió el problema de la configuración de red incorrecta.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Jorge Medina López
+  Asistente de Logística - Solicitante (firma simulada)
+
+  ______________________________
+  Sofía Delgado Núñez
+  Especialista de TI - Responsable (firma simulada)
+
+  ______________________________
+  Mateo Cabrera Flores
+  Pasante de TI - Registrado por (firma simulada)
+

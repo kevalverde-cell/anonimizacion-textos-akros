@@ -1,0 +1,45 @@
+PLAN DE INDUCCIÓN PARA PASANTES
+===============================
+Código: PLA-01
+Fecha: 14 de agosto de 2026
+Elaborado por: Camila Vera Ríos, Generalista de TH
+Participantes: Mariana López Cárdenas, Luis Ponce Arias, Natalia Freire Soto
+Periodo: 17 al 18 de agosto de 2026
+Estado: Planificado
+
+
+OBJETIVO
+El objetivo del Plan de Inducción para Pasantes es garantizar una transición suave y exitosa en la incorporación de los tres pasantes a las áreas de TH, TI y Logística.
+
+RECURSOS
+Persona | Descripción
+Valeria Paredes León | Jefa de TH y supervisora de Mariana López Cárdenas.
+Camila Vera Ríos | Generalista de TH y supervisora de Luis Ponce Arias y Natalia Freire Soto.
+
+
+OBSERVACIONES
+  - Se solicita a los pasantes que lleguen con sus documentos personales y cualquier otro material relevante para su incorporación.
+  - Se procede a la recepción de los pasantes en las áreas correspondientes, donde se les asignarán tareas específicas según sus funciones previamente definidas.
+  - Queda pendiente la planificación de actividades de formación adicional para cada pasante, según sea necesario.
+  - Se recomienda que los pasantes estén preparados para trabajar en equipo y recibir retroalimentación constructiva.
+
+ACTIVIDADES PROGRAMADAS
+Fecha y hora | Actividad | Responsable | Participantes
+17 ago, 09:00 | Bienvenida y presentación del equipo | Camila Vera Ríos | Los tres pasantes
+17 ago, 10:00 | Entrega de equipos y activación de cuentas | Diego Romero Silva y Mateo Cabrera Flores | Los tres pasantes
+17 ago, 11:30 | Recorrido por los procedimientos de TH y TI | Valeria Paredes León | Los tres pasantes
+18 ago, 09:00 | Inducción específica de soporte | Esteban Andrade Solís | Mariana López Cárdenas
+18 ago, 09:00 | Inducción específica de gestión documental | Camila Vera Ríos | Luis Ponce Arias
+18 ago, 09:00 | Inducción específica de automatización | Paula Benítez Mora | Natalia Freire Soto
+
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Camila Vera Ríos
+  Generalista de TH - Elabora (firma simulada)
+
+  ______________________________
+  Valeria Paredes León
+  Jefa de TH - Revisa (firma simulada)
+

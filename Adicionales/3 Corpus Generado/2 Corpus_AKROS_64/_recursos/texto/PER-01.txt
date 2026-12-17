@@ -1,0 +1,22 @@
+### Perfil del pasante de soporte (Perfil de puesto)
+
+#### Objetivo del puesto
+
+El objetivo principal de este pasante es apoyar al equipo de TI en la gestión y resolución de tickets de usuarios, realizando comprobaciones básicas de equipos y conectividad, así como ayudar en el diagnóstico de fallas bajo supervisión.
+
+#### Funciones
+- Atender y registrar tickets de usuarios.
+- Hacer comprobaciones básicas de equipos y conectividad.
+- Apoyar el diagnóstico de fallas bajo supervisión.
+- Escalar lo que no pueda resolver.
+
+#### Formación y conocimientos
+El pasante debe contar con una formación en Sistemas o afín, desde quinto semestre. Se espera conocer:
+- Windows y paquete ofimático.
+- Nociones básicas de redes.
+- Hardware de equipos de oficina.
+
+No se exige experiencia laboral; cuenta la experiencia académica.
+
+#### Horario
+La pasantía tendrá una jornada media, de 09:00 a 13:00, con incorporación prevista el 17 de agosto de 2026.

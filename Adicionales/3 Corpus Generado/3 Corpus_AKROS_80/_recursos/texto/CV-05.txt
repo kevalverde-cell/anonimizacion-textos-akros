@@ -1,0 +1,29 @@
+### Perfil
+
+Estudiante en desarrollo de software con experiencia en diseño de casos de prueba y documentación de errores.
+
+### Formación académica
+
+- Universidad Ficticia del Austro, Ecuador
+  - Carrera de Software, Sexto semestre (2025 - 2026)
+
+### Experiencia académica
+
+1. Diseño de casos de prueba para aplicaciones de proyectos de curso
+2. Registro de errores con los pasos para reproducirlos y verificación de aplicaciones desarrolladas por compañeros
+
+### Experiencia laboral
+
+No cuenta con experiencia laboral formal.
+
+### Conocimientos
+
+- Diseño de casos de prueba
+- Documentación de errores
+- Verificación de aplicaciones
+- Hojas de cálculo
+- Windows
+
+### Disponibilidad
+
+Disponible desde las 09:00 hasta las 13:00.

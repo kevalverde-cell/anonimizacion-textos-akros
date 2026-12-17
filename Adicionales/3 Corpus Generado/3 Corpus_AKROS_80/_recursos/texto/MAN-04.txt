@@ -1,0 +1,57 @@
+## 2. Objetivo
+El objetivo principal de este manual es proporcionar una guía clara y concisa para la implementación y mantenimiento del control de accesos y manejo de información en AKROS, lo que permitirá garantizar la seguridad y eficiencia en el uso de recursos y datos. Al seguir las instrucciones contenidas en este manual, los empleados de AKROS podrán acceder a la información y sistemas necesarios para realizar sus tareas de manera segura y efectiva.
+
+El objetivo también es asegurar que se cumplan los estándares y políticas establecidas por la empresa, lo que contribuirá a la confianza y credibilidad del cliente. Además, el manual ayudará a reducir riesgos y errores en el manejo de información, lo que permitirá ahorrar tiempo y recursos en el proceso de resolución de problemas. En última instancia, este manual será un elemento clave para garantizar la calidad y eficiencia en las operaciones diarias de AKROS.
+
+## 3. Alcance
+Este manual tiene como objetivo proporcionar una guía clara y concisa para el manejo de accesos y información en AKROS, enfocándose en la gestión de cuentas y permisos, así como el manejo de archivos e información de trabajo. Cubre las áreas de Talento Humano (TH) y Tecnologías de la Información (TI), abordando los procesos de autorización, asignación, revisión y retiro de cuentas y permisos, así como la gestión de archivos e información de trabajo.
+
+Este manual se aplica a todos los cargos de AKROS, incluyendo Gerente de TH, Jefa de TH, Generalista de TH, Gerente de TI, Especialista de TI, Pasante de TI, entre otros. Cubre los siguientes procesos y áreas:
+
+- Autorización y asignación de cuentas y permisos para acceso a sistemas y información confidencial.
+- Revisión y actualización de perfiles y roles de usuarios en el sistema de gestión de recursos humanos.
+- Retiro de cuentas y permisos cuando no se requieren más, con la debida justificación y aprobación.
+- Manejo de archivos e información de trabajo, incluyendo creación, actualización y eliminación de registros.
+- Gestión de acceso a sistemas y aplicaciones para TI.
+
+## 4. Definiciones
+* Autorización: permiso otorgado a un empleado para realizar ciertas acciones o acceder a información específica dentro de la empresa.
+* Asignación: proceso de asignar tareas, responsabilidades y recursos a los empleados según las necesidades de la organización.
+* Revisión: proceso de evaluación y verificación de la información existente para asegurar su precisión y actualidad.
+* Retiro de cuenta o permiso: procedimiento para eliminar el acceso a una cuenta o permiso que ya no es necesario o que ha sido cancelado por cualquier razón.
+* Archivo: documento digital o físico que almacena información relevante para la empresa, como documentos, correos electrónicos y otros archivos de trabajo.
+* Perfil de usuario: configuración única de un empleado para acceder a la información y realizar acciones específicas dentro del sistema de gestión de acceso.
+* Cuenta: registro único de un empleado para acceder a la información y realizar acciones específicas dentro del sistema de gestión de acceso.
+
+## 5. Responsables
+(tabla)
+
+## 6. Desarrollo del procedimiento
+1. Se solicita a los empleados que soliciten un acceso o permiso para realizar una tarea específica, indicando la naturaleza de la tarea y el cargo que lo realiza.
+
+2. El solicitante presenta su solicitud en formato especificado, acompañada de la documentación requerida (por ejemplo, carta de presentación, certificado de antecedentes penales).
+
+3. Se procede a revisar la solicitud y determina si se requiere autorización previa de un supervisor o gerente.
+
+4. Si se requiere autorización, el solicitante debe presentar su solicitud ante el supervisor o gerente correspondiente, quien la revisará y emitirá una decisión.
+
+5. Se procede a asignar el acceso o permiso solicitado, y se actualiza el registro de accesos en el sistema de gestión de información.
+
+6. El empleado que ha solicitado el acceso o permiso debe firmar un contrato de uso de información y accesorios, que será archivado junto con la documentación del acceso.
+
+7. Se procede a revisar periódicamente los accesos y permisos para asegurarse de que se están utilizando de manera adecuada y segura.
+
+[IMAGEN: diagrama_accesos]
+
+## 7. Autorizaciones y excepciones
+- Requisitos de Autorización
+
+Se solicita una autorización para realizar cualquier acción que afecte a la información de trabajo o a los recursos de AKROS. Estas autorizaciones exigen la presentación de un requerimiento detallado, que incluya la descripción de la acción propuesta y el motivo por el cual se solicita.
+
+Se procede a emitir una autorización cuando el cargo competente (Gerente de TH, Jefa de TH, Generalista de TH o Gerente de TI) verifica que el requerimiento cumple con los requisitos establecidos en el manual. En caso de que la autorización sea necesaria para realizar una acción que afecte a la información de trabajo, se procederá a emitir un permiso de acceso.
+
+- Excepciones y Documentación
+
+Se admiten excepciones en casos de emergencia o incertidumbre, siempre y cuando se documente el motivo y las acciones tomadas. En estos casos, se debe presentar un informe detallado que justifique la necesidad de la autorización y se procederá a revisar y aprobar el requerimiento.
+
+Se requiere la firma del cargo competente en caso de que se emita una autorización para realizar una acción que afecte a la información de trabajo. En caso de que se solicite un permiso de acceso, se debe presentar un informe detallado que justifique la necesidad de la autorización y se procederá a revisar y aprobar el requerimiento.

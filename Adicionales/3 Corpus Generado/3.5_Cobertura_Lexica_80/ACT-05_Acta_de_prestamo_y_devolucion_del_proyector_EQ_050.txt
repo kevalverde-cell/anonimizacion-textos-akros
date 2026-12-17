@@ -1,0 +1,46 @@
+ACTA DE PRÉSTAMO Y DEVOLUCIÓN DEL PROYECTOR EQ-050
+==================================================
+Código: ACT-05
+Fecha: 24 de septiembre de 2026
+Entrega y recibe (TI): Diego Romero Silva, Pasante de TI
+Usuaria: Paula Benítez Mora, Especialista en Automatización
+Autoriza: Andrés Molina Castro, Gerente de TI
+Estado: Cerrada (devuelto el mismo día)
+
+
+APARTADOS
+Apartado | Operación | Hora | Entrega | Recibe | Estado
+A | Préstamo del EQ-050 (proyector) | 09:30 | Diego Romero Silva | Paula Benítez Mora | Prestado
+B | Devolución del EQ-050 (proyector) | 12:10 | Paula Benítez Mora | Diego Romero Silva | Devuelto sin daños
+
+
+A. PRÉSTAMO DEL PROYECTOR EQ-050 A PAULA BENÍTEZ MORA
+Se solicita la autorización para que se preste el proyector EQ-050 a Paula Benítez Mora durante la capacitación del 24 de septiembre de 2026, con inicio a las 09:30 y finalización a las 12:00. El mismo día, se procede a devolver el equipo al momento en que termine la sesión.
+Fecha | Hora de inicio | Hora de finalización
+24/09/2026 | 09:30 | 12:00
+
+El proyector EQ-050 fue recibido por Diego Romero Silva, Pasante de TI, quien informa que no presenta daños al equipo.
+
+B. DEVOLUCIÓN DEL PROYECTOR EQ-050
+Se procede a devolver el proyector EQ-050 a Paula Benítez Mora en las 12:10 del mismo día, sin presentar daños al equipo.
+
+NOVEDADES
+El proyector se recibe sin daños visibles ni accesorios faltantes. Sin otras novedades.
+
+CONFORMIDAD (SIMULADA)
+Paula Benítez manifiesta su conformidad con el préstamo y la devolución. Acta sin firmas auténticas.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Diego Romero Silva
+  Pasante de TI - Entrega y recibe (TI) (firma simulada)
+
+  ______________________________
+  Paula Benítez Mora
+  Especialista en Automatización - Usuaria (firma simulada)
+
+  ______________________________
+  Andrés Molina Castro
+  Gerente de TI - Autoriza (firma simulada)
+

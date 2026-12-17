@@ -1,0 +1,35 @@
+## Fundamento de la decisión
+
+La selección del pasante de pruebas de software se basa en un análisis detallado de los resultados de cada candidato, considerando tanto los puntajes obtenidos en las pruebas como las evaluaciones realizadas durante las entrevistas. En primer lugar, es importante destacar que la puntuación en las pruebas de software fue un factor clave en la selección, ya que Victoria Ponce Salinas obtuvo el mejor puntaje con 94/100, seguida de cerca por Natalia Freire Soto con 82/100.
+
+Sin embargo, la decisión no se limita únicamente a los resultados numéricos. Las entrevistas también jugaron un papel fundamental en la evaluación de cada candidato. En este sentido, es destacable que Victoria Ponce Salinas obtuvo el mejor puntaje en las entrevistas, con una puntuación promedio de 80/100, lo que refleja su capacidad para aplicar sus conocimientos técnicos en entornos prácticos.
+
+Además, la correspondencia de cada candidato con las funciones del perfil PER-05 también fue un factor importante en la selección. En este sentido, es destacable que Victoria Ponce Salinas demostró una clara comprensión de las responsabilidades y expectativas del puesto, lo que refleja su capacidad para adaptarse a las necesidades de la empresa.
+
+En conclusión, la decisión de seleccionar a Victoria Ponce Salinas como pasante de pruebas de software se basa en un análisis detallado de los resultados de cada candidato, considerando tanto los puntajes obtenidos en las pruebas como las evaluaciones realizadas durante las entrevistas. Su capacidad para aplicar sus conocimientos técnicos en entornos prácticos, su comprensión de las responsabilidades y expectativas del puesto, y su puntuación promedio en las entrevistas, la convierten en la candidata más adecuada para este papel.
+
+| Candidato | Puntaje en pruebas de software | Entrevista 1 | Entrevista 2 | Correspondencia con el perfil PER-05 |
+| --- | --- | --- | --- | --- |
+| Victoria Ponce Salinas | 94/100 | 80/100 | 85/100 | Excelente |
+| Natalia Freire Soto | 82/100 | 70/100 | 75/100 | Buena |
+| Tomás Aguirre Mendoza | 72/100 | 60/100 | 65/100 | Regular |
+| Mariana## Evaluación de Candidatos para el Puesto de Personal Administrativo
+
+### Entrevistas y Evaluaciones Iniciales
+
+- Se solicita a los candidatos que presenten su currículum actualizado y cualquier otro documento relevante.
+- Se procede a la evaluación de las entrevistas con un sistema de puntuación basado en criterios objetivos.
+
+### Resultados de las Entrevistas
+
+| Candidato | Puntuación en Entrevista 1 | Puntuación en Entrevista 2 | Puntuación en Correspondencia con el perfil PER-05 |
+| --- | --- | --- | --- |
+| Victoria Ponce Salinas | 94/100 | 80/100 | 85/100 |
+| Natalia Freire Soto | 82/100 | 70/100 | 75/100 |
+| Tomás Aguirre Mendoza | 72/100 | 60/100 | 65/100 |
+| Mariana García Zamora | [Dato no disponible] | [Dato no disponible] | [Dato no disponible] |
+
+### Observaciones Iniciales
+
+- Se queda pendiente la presentación de los documentos adicionales por parte de Mariana García Zamora.
+- Se solicita a Victoria Ponce Salinas y Natalia Freire Soto que proporcionen referencias laborales actualizadas.

@@ -1,0 +1,18 @@
+### Objetivo del puesto
+
+Reforzar el soporte técnico de TI, la gestión documental en TH y las automatizaciones de TI con apoyo de pasantes supervisados.
+
+### Funciones
+
+- Atender y registrar tickets de usuarios.
+- Hacer comprobaciones básicas de equipos y conectividad.
+- Apoyar el diagnóstico de fallas bajo supervisión.
+- Escalar lo que no pueda resolver.
+
+### Formación y conocimientos
+
+- Estudiante de Sistemas o afín, desde quinto semestre.
+- Conocimientos en:
+  - Windows y paquete ofimático.
+  - Nociones básicas de redes.
+  - Hardware de equipos de oficina.

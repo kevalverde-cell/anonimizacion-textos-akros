@@ -1,0 +1,38 @@
+CURRÍCULUM DE VICTORIA PONCE SALINAS
+====================================
+Nombre: Victoria Ponce Salinas
+Teléfono: 0990000005
+Correo: victoria.ponce@correo-ficticio.example
+Actualizado: 7 de agosto de 2026
+
+
+PERFIL
+Estudiante en desarrollo de software con experiencia en diseño de casos de prueba y documentación de errores.
+
+FORMACIÓN ACADÉMICA
+  - Universidad Ficticia del Austro, Ecuador
+  - Carrera de Software, Sexto semestre (2025 - 2026)
+
+EXPERIENCIA ACADÉMICA
+1. Diseño de casos de prueba para aplicaciones de proyectos de curso
+2. Registro de errores con los pasos para reproducirlos y verificación de aplicaciones desarrolladas por compañeros
+
+EXPERIENCIA LABORAL
+No cuenta con experiencia laboral formal.
+
+CONOCIMIENTOS
+  - Diseño de casos de prueba
+  - Documentación de errores
+  - Verificación de aplicaciones
+  - Hojas de cálculo
+  - Windows
+
+DISPONIBILIDAD
+Disponible desde las 09:00 hasta las 13:00.
+
+FIRMAS (SIMULADAS)
+
+  ______________________________
+  Victoria Ponce Salinas
+  Pasante de pruebas de software de TI - Postulante (firma simulada)
+

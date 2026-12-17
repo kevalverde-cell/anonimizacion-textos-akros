@@ -1,0 +1,12 @@
+### Problema
+
+Luis reporta que la aplicación documental del repositorio de TH le muestra un error de acceso y no puede abrir los documentos en EQ-018.
+
+### Acciones realizadas
+19 ago | Sofía Delgado Núñez: detecta que el perfil de la aplicación no quedó vinculado correctamente a su sesión en el equipo.
+19 ago | Mateo Cabrera Flores: comprueba que ese acceso está entre los aprobados para su puesto (SOL-02, COR-04).
+19 ago | Sofía Delgado Núñez: corrige dentro de los accesos ya autorizados.
+19 ago | Luis Ponce Arias: confirma que ya abre los documentos.
+
+### Resolución
+El error de acceso ha sido resuelto. Se ha verificado que el perfil de la aplicación se había vinculado incorrectamente a la sesión del equipo, y se corrigió este problema. Además, se confirmó que los accesos autorizados para Luis Ponce Arias están correctos.

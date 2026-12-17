@@ -1,0 +1,32 @@
+De: Valeria Paredes León <valeria.paredes@akros.example>
+Para: Esteban Andrade Solís <esteban.andrade@akros.example>, Camila Vera Ríos <camila.vera@akros.example>, Paula Benítez Mora <paula.benitez@akros.example>
+Cc: Daniela Cedeño Vargas <daniela.cedeno@akros.example>, Andrés Molina Castro <andres.molina@akros.example>
+Fecha: 14 de agosto de 2026
+Asunto: Resultados del proceso de selección de pasantes
+
+Asunto: Resultados de selección de pasantes - Fecha de ingreso 17 de agosto de 2026
+
+Estimados supervisores,
+
+Se solicita a ustedes proceder a la recepción de los tres pasantes seleccionados para el período correspondiente. Los resultados se resumen en las tablas adjuntas.
+
+| Código | Pasante | Ámbito | Fecha de ingreso |
+| --- | --- | --- | --- |
+| VAC-01 | Mariana López Cárdenas | Soporte | 17/08/2026 |
+| VAC-02 | Luis Ponce Arias | Gestión documental | 17/08/2026 |
+| VAC-03 | Natalia Freire Soto | Automatización | 17/08/2026 |
+
+Se pide a ustedes no des puntajes.
+
+Se quedan pendientes las siguientes acciones:
+
+* Mariana López Cárdenas: se le asignará el área de soporte, supervisada por Esteban Andrade Solís.
+* Luis Ponce Arias: se le asignará el área de gestión documental, supervisado por Camila Vera Ríos.
+* Natalia Freire Soto: se le asignará el área de automatización, supervisada por Paula Benítez Mora.
+
+Se solicita su atención a este asunto.
+
+Saludos cordiales,
+Valeria Paredes León
+Jefa de TH
+AKROS Cía. Ltda.
